@@ -1,6 +1,7 @@
+#include <algorithm>
 #include <array>
-#include <climits>
 #include <cmath>
+#include <limits>
 #include <utility>
 
 #include "Arduino.h"
@@ -10,20 +11,27 @@
 #include "./base-metrics.service.h"
 
 #include "../../../utils/enums.h"
-#include "../../../utils/macros.h"
 #include "../ble-metrics.model.h"
 #include "../ble.enums.h"
 #include "../callbacks/control-point.callbacks.h"
 #include "../callbacks/subscription-manager.callbacks.h"
 
-using std::array;
+namespace
+{
+    constexpr unsigned int cscWheelTicksPerSecond = 1'024U;
+    constexpr unsigned int cpsWheelTicksPerSecond = 2'048U;
+    constexpr unsigned int crankTicksPerSecond = 1'024U;
+
+    [[nodiscard]] constexpr unsigned short toBleEventTime(const unsigned long long timeUs, const unsigned int ticksPerSecond)
+    {
+        const auto secInMicroSec = 1'000'000ULL;
+
+        return static_cast<unsigned short>((timeUs * ticksPerSecond + secInMicroSec / 2U) / secInMicroSec);
+    }
+}
 
 BaseMetricsBleService::BaseMetricsBleService(ISettingsBleService &_settingsBleService, IEEPROMService &_eepromService) : controlPointCallbacks(_settingsBleService, _eepromService)
 {
-    broadcastTask = [](void *)
-    {
-        ASSERT_SETUP_FAILED(__CLASS_NAME__);
-    };
 }
 
 NimBLEService *BaseMetricsBleService::setup(NimBLEServer *const server, const BleServiceFlag bleServiceFlag)
@@ -65,35 +73,38 @@ void BaseMetricsBleService::broadcastBaseMetrics(const BleMetricsModel::BleMetri
 
     const auto coreStackSize = 2'528U;
 
-    xTaskCreatePinnedToCore(
-        BaseMetricsBleService::broadcastTask,
+    const auto result = xTaskCreatePinnedToCore(
+        broadcastTask,
         "notifyClients",
         coreStackSize,
         &parameters,
         1,
         nullptr,
         0);
+
+    if (result != pdPASS)
+    {
+        Log.warningln("Failed to start base metrics broadcast task");
+    }
 }
 
-const std::vector<unsigned char> &BaseMetricsBleService::getClientIds() const
+const std::vector<unsigned short> &BaseMetricsBleService::getClientIds() const
 {
     return connectionManager.getClientIds();
 }
-
-void (*BaseMetricsBleService::broadcastTask)(void *);
 
 void BaseMetricsBleService::cscTask(void *parameters)
 {
     {
         const auto *const params = static_cast<const BaseMetricsBleService::BaseMetricsParams *>(parameters);
+        // No copy needed, the shared parameters are only read before the first BLE call
 
-        const auto secInMicroSec = 1e6L;
-        const auto revTime = static_cast<unsigned short>(std::lroundl((params->data.revTime / secInMicroSec) * 1'024) % USHRT_MAX);
+        const auto revTime = toBleEventTime(params->data.revTime, cscWheelTicksPerSecond);
         const auto revCount = static_cast<unsigned int>(std::lround(params->data.distance));
-        const auto strokeTime = static_cast<unsigned short>(std::lroundl((params->data.strokeTime / secInMicroSec) * 1'024) % USHRT_MAX);
+        const auto strokeTime = toBleEventTime(params->data.strokeTime, crankTicksPerSecond);
 
         const auto length = 11U;
-        array<unsigned char, length> temp = {
+        std::array<unsigned char, length> temp = {
             CSCSensorBleFlags::cscMeasurementFeaturesFlag,
 
             static_cast<unsigned char>(revCount),
@@ -119,15 +130,15 @@ void BaseMetricsBleService::pscTask(void *parameters)
 {
     {
         const auto *const params = static_cast<const BaseMetricsBleService::BaseMetricsParams *>(parameters);
+        // No copy needed, the shared parameters are only read before the first BLE call
 
-        const auto secInMicroSec = 1e6L;
-        const auto revTime = static_cast<unsigned short>(std::lroundl((params->data.revTime / secInMicroSec) * 2'048) % USHRT_MAX);
+        const auto revTime = toBleEventTime(params->data.revTime, cpsWheelTicksPerSecond);
         const auto revCount = static_cast<unsigned int>(std::lround(params->data.distance));
-        const auto strokeTime = static_cast<unsigned short>(std::lroundl((params->data.strokeTime / secInMicroSec) * 1'024) % USHRT_MAX);
+        const auto strokeTime = toBleEventTime(params->data.strokeTime, crankTicksPerSecond);
         const auto avgStrokePower = static_cast<short>(std::lround(params->data.avgStrokePower));
 
         const auto length = 14U;
-        array<unsigned char, length> temp = {
+        std::array<unsigned char, length> temp = {
             static_cast<unsigned char>(PSCSensorBleFlags::pscMeasurementFeaturesFlag),
             static_cast<unsigned char>(PSCSensorBleFlags::pscMeasurementFeaturesFlag >> 8),
 
@@ -157,6 +168,7 @@ void BaseMetricsBleService::ftmsTask(void *parameters)
 {
     {
         const auto *const params = static_cast<const BaseMetricsBleService::BaseMetricsParams *>(parameters);
+        // No copy needed, the shared parameters are only read before the first BLE call
 
         const auto secInMicroSec = 1e6L;
         const auto dragFactor = static_cast<unsigned short>(std::lround(params->data.dragCoefficient * 1e6));
@@ -166,17 +178,17 @@ void BaseMetricsBleService::ftmsTask(void *parameters)
 
         const auto revTimeDelta = ((params->data.revTime - params->data.previousRevTime) / secInMicroSec);
         const auto distanceDelta = ((params->data.distance - params->data.previousDistance) / 100U);
-        const auto pace500m = static_cast<unsigned short>(distanceDelta > 0 ? std::lroundl(500U * (revTimeDelta / distanceDelta)) : 0);
+        const auto pace500m = static_cast<unsigned short>(distanceDelta > 0 ? std::lroundl(std::min<long double>(500U * (revTimeDelta / distanceDelta), std::numeric_limits<unsigned short>::max())) : 0);
         const auto distance = static_cast<unsigned int>(std::lround(params->data.distance / 100U));
         const auto avgStrokePower = static_cast<short>(std::lround(params->data.avgStrokePower));
 
         const auto length = 14U;
-        array<unsigned char, length> temp = {
+        std::array<unsigned char, length> temp = {
             static_cast<unsigned char>(FTMSSensorBleFlags::ftmsMeasurementFeaturesFlag),
             static_cast<unsigned char>(FTMSSensorBleFlags::ftmsMeasurementFeaturesFlag >> 8),
 
             // Stroke rate is with a resolution of 0.5. While this works for a rower it will not work for a kayak erg in all cases (as kayak stroke rate can be up to 160spm)
-            static_cast<unsigned char>(strokeRate * 2 > UCHAR_MAX ? UCHAR_MAX : strokeRate * 2),
+            static_cast<unsigned char>(std::min<int>(strokeRate * 2, std::numeric_limits<unsigned char>::max())),
             static_cast<unsigned char>(params->data.strokeCount),
             static_cast<unsigned char>(params->data.strokeCount >> 8),
 
@@ -253,7 +265,7 @@ NimBLEService *BaseMetricsBleService::setupFtmsServices(NimBLEServer *const serv
 
     statusCharacteristic = ftmsService->createCharacteristic(FTMSSensorBleFlags::ftmsStatusUuid, NIMBLE_PROPERTY::READ | NIMBLE_PROPERTY::NOTIFY);
     statusCharacteristic->setValue(FTMSSensorBleFlags::ftmsStatusStopped);
-    const array<unsigned char, 8U> featuresValue = {
+    const std::array<unsigned char, 8U> featuresValue = {
         static_cast<unsigned char>(FTMSSensorBleFlags::ftmsFeaturesFlag),
         static_cast<unsigned char>(FTMSSensorBleFlags::ftmsFeaturesFlag >> 8U),
         static_cast<unsigned char>(FTMSSensorBleFlags::ftmsFeaturesFlag >> 16U),

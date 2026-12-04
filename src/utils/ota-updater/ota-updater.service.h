@@ -1,12 +1,10 @@
 #pragma once
 
 #include <cstddef>
-#include <deque>
 #include <span>
+#include <vector>
 
 #include "./ota-updater.service.interface.h"
-
-using std::span;
 
 class NimBLECharacteristic;
 
@@ -16,18 +14,18 @@ class OtaUpdaterService final : public IOtaUpdaterService
 {
     NimBLECharacteristic *otaTxCharacteristic = nullptr;
 
-    std::deque<unsigned char> buffer;
+    std::vector<unsigned char> buffer;
     unsigned short mtu = 512;
     const unsigned char blePackageHeaderSize = 3;
     const unsigned char bufferCapacity = 40;
 
-    void handleBegin(const span<const unsigned char> &payload);
-    void handlePackage(const span<const unsigned char> &payload);
-    void handleEnd(const span<const unsigned char> &payload);
+    void handleBegin(std::span<const unsigned char> payload);
+    void handlePackage(std::span<const unsigned char> payload);
+    void handleEnd(std::span<const unsigned char> payload);
     void handleInstall();
     void handleError(OtaResponseOpCodes errorCode);
     void send(unsigned char head);
-    void send(const unsigned char *data, size_t messageLength);
+    void send(const unsigned char *data, std::size_t messageLength);
     void setMtu(unsigned short newMtu);
     void terminateUpload();
     void flushBuffer();

@@ -1,14 +1,14 @@
 #include <algorithm>
 #include <iterator>
 #include <ranges>
+#include <span>
 #include <vector>
 
 #include "./ts-linear-series.h"
 
 #include "../configuration.h"
+#include "./median.h"
 #include "./series.h"
-
-using std::vector;
 
 Configurations::precision TSLinearSeries::calculateSlope(const unsigned char pointOne, const unsigned char pointTwo) const
 {
@@ -46,7 +46,9 @@ Configurations::precision TSLinearSeries::coefficientA()
 {
     if (shouldRecalculateA)
     {
-        a = median();
+        medianBuffer.clear();
+        std::ranges::copy(slopes | std::views::join, std::back_inserter(medianBuffer));
+        a = medianInPlace(std::span(medianBuffer));
         shouldRecalculateA = false;
     }
 
@@ -62,53 +64,23 @@ Configurations::precision TSLinearSeries::coefficientB()
 
     if (shouldRecalculateB)
     {
-        a = median();
+        const auto slope = coefficientA();
 
-        const auto seriesXSize = seriesX.size() - 1;
-        Series intercepts(maxSeriesLength, initialCapacity, seriesXSize);
+        const auto interceptCount = seriesX.size() - 1;
+        medianBuffer.clear();
 
         auto i = 0U;
-        while (i < seriesXSize)
+        while (i < interceptCount)
         {
             // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-            intercepts.push((seriesY[i] - (a * seriesX[i])));
+            medianBuffer.push_back(seriesY[i] - (slope * seriesX[i]));
             ++i;
         }
-        b = intercepts.median();
+        b = medianInPlace(std::span(medianBuffer));
         shouldRecalculateB = false;
     }
 
     return b;
-}
-
-Configurations::precision TSLinearSeries::median() const
-{
-    if (slopes.empty())
-    {
-        return 0.0;
-    }
-
-    vector<Configurations::precision> flattened;
-    if (maxSlopeSeriesLength > 0)
-    {
-        flattened.reserve(maxSlopeSeriesLength);
-    }
-
-    std::ranges::copy(slopes | std::views::join, std::back_inserter(flattened));
-
-    const auto flattenedSize = flattened.size();
-    const unsigned int mid = flattenedSize / 2;
-
-    std::ranges::nth_element(flattened, begin(flattened) + mid);
-
-    // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-    const auto midValue = flattened[mid];
-
-    if ((flattenedSize & 1) != 0)
-    {
-        return midValue;
-    }
-    return (midValue + *std::ranges::max_element(cbegin(flattened), cbegin(flattened) + mid)) / 2;
 }
 
 void TSLinearSeries::push(const Configurations::precision pointX, const Configurations::precision pointY)
@@ -121,7 +93,7 @@ void TSLinearSeries::push(const Configurations::precision pointX, const Configur
     if (maxSeriesLength > 0 && slopes.size() >= maxSeriesLength)
     {
         // The maximum of the array has been reached, we have to create room in the 2D array by removing the first row from the table
-        slopes.erase(begin(slopes));
+        slopes.erase(std::begin(slopes));
     }
 
     // Invariant: the indices of the X and Y array now match up with the row numbers of the slopes array. So, the slope of (X[0],Y[0]) and (X[1],Y[1] will be stored in slopes[0][.].
@@ -155,15 +127,22 @@ void TSLinearSeries::reset()
 {
     seriesX.reset();
     seriesY.reset();
-
-    vector<vector<Configurations::precision>> clear;
-    clear.reserve(maxSeriesLength > 0 ? maxSeriesLength : slopes.size());
-    slopes.swap(clear);
-
     a = 0;
+    b = 0;
+
+    if (maxSeriesLength > 0)
+    {
+        slopes.clear();
+
+        return;
+    }
+
+    std::vector<std::vector<Configurations::precision>> released;
+    released.reserve(slopes.size());
+    slopes.swap(released);
 }
 
-size_t TSLinearSeries::size() const
+std::size_t TSLinearSeries::size() const
 {
     return seriesY.size();
 }

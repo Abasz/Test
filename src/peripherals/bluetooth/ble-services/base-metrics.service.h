@@ -24,6 +24,7 @@ class BaseMetricsBleService final : public IBaseMetricsBleService
     } parameters;
 
     NimBLECharacteristic *statusCharacteristic = nullptr;
+    void (*broadcastTask)(void *) = nullptr;
 
     NimBLEService *setupCscServices(NimBLEServer *server);
     NimBLEService *setupPscServices(NimBLEServer *server);
@@ -33,8 +34,6 @@ class BaseMetricsBleService final : public IBaseMetricsBleService
     static void cscTask(void *parameters);
     static void ftmsTask(void *parameters);
 
-    static void (*broadcastTask)(void *);
-
 public:
     explicit BaseMetricsBleService(ISettingsBleService &_settingsBleService, IEEPROMService &_eepromService);
 
@@ -42,5 +41,5 @@ public:
 
     void broadcastBaseMetrics(const BleMetricsModel::BleMetricsData &data) override;
 
-    [[nodiscard]] const std::vector<unsigned char> &getClientIds() const override;
+    [[nodiscard]] const std::vector<unsigned short> &getClientIds() const override;
 };

@@ -17,9 +17,7 @@
 #include "../ble-metrics.model.h"
 #include "../callbacks/subscription-manager.callbacks.h"
 
-using std::vector;
-
-void ExtendedMetricBleService::broadcastHandleForces(const vector<float> &handleForces)
+void ExtendedMetricBleService::broadcastHandleForces(const std::vector<float> &handleForces)
 {
     ASSERT_SETUP_CALLED(handleForcesParams.characteristic);
 
@@ -31,7 +29,7 @@ void ExtendedMetricBleService::broadcastHandleForces(const vector<float> &handle
     const auto coreStackSize = 2'240U;
     const auto variableStackSize = mtu > handleForcesParams.handleForces.size() * sizeof(float) ? handleForcesParams.handleForces.size() * sizeof(float) : mtu;
 
-    xTaskCreatePinnedToCore(
+    const auto result = xTaskCreatePinnedToCore(
         ExtendedMetricBleService::HandleForcesParams::task,
         "notifyHandleForces",
         coreStackSize + variableStackSize / 3,
@@ -39,9 +37,14 @@ void ExtendedMetricBleService::broadcastHandleForces(const vector<float> &handle
         1,
         nullptr,
         0);
+
+    if (result != pdPASS)
+    {
+        Log.warningln("Failed to start handle forces broadcast task");
+    }
 }
 
-void ExtendedMetricBleService::broadcastDeltaTimes(const vector<unsigned long> &deltaTimes)
+void ExtendedMetricBleService::broadcastDeltaTimes(const std::vector<unsigned long> &deltaTimes)
 {
     ASSERT_SETUP_CALLED(deltaTimesParams.characteristic);
 
@@ -49,7 +52,7 @@ void ExtendedMetricBleService::broadcastDeltaTimes(const vector<unsigned long> &
 
     const auto coreStackSize = 2'368U;
 
-    xTaskCreatePinnedToCore(
+    const auto result = xTaskCreatePinnedToCore(
         ExtendedMetricBleService::DeltaTimesParams::task,
         "notifyDeltaTimes",
         coreStackSize + deltaTimesParams.deltaTimes.size() * sizeof(unsigned long) / 3,
@@ -57,6 +60,11 @@ void ExtendedMetricBleService::broadcastDeltaTimes(const vector<unsigned long> &
         1,
         nullptr,
         0);
+
+    if (result != pdPASS)
+    {
+        Log.warningln("Failed to start delta times broadcast task");
+    }
 }
 
 void ExtendedMetricBleService::broadcastExtendedMetrics(const Configurations::precision avgStrokePower, const unsigned int recoveryDuration, const unsigned int driveDuration, const Configurations::precision dragCoefficient)
@@ -70,7 +78,7 @@ void ExtendedMetricBleService::broadcastExtendedMetrics(const Configurations::pr
 
     const auto coreStackSize = 2'368U;
 
-    xTaskCreatePinnedToCore(
+    const auto result = xTaskCreatePinnedToCore(
         ExtendedMetricBleService::ExtendedMetricsParams::task,
         "notifyExtendedMetrics",
         coreStackSize,
@@ -78,12 +86,18 @@ void ExtendedMetricBleService::broadcastExtendedMetrics(const Configurations::pr
         1,
         nullptr,
         0);
+
+    if (result != pdPASS)
+    {
+        Log.warningln("Failed to start extended metrics broadcast task");
+    }
 }
 
 void ExtendedMetricBleService::ExtendedMetricsParams::task(void *parameters)
 {
     {
         const auto *const params = static_cast<const ExtendedMetricBleService::ExtendedMetricsParams *>(parameters);
+        // No copy needed, the shared parameters are only read before the first BLE call
 
         const auto secInMicroSec = 1e6;
         const auto avgStrokePower = static_cast<short>(std::lround(params->avgStrokePower));
@@ -115,20 +129,22 @@ void ExtendedMetricBleService::HandleForcesParams::task(void *parameters)
 {
     {
         const auto *const params = static_cast<const ExtendedMetricBleService::HandleForcesParams *>(parameters);
+        // Copy before notifying in chunks, as the next broadcast overwrites the shared parameters
+        const auto handleForces = params->handleForces;
+        const auto chunkSize = params->chunkSize;
 
-        const std::span<const float> handleForces(params->handleForces);
-        const std::span<const std::byte> byteView = std::as_bytes(handleForces);
+        const std::span<const std::byte> byteView = std::as_bytes(std::span<const float>(handleForces));
 
-        const size_t chunkSizeInBytes = params->chunkSize * sizeof(float);
-        const size_t totalBytes = byteView.size_bytes();
-        const size_t split = (totalBytes + chunkSizeInBytes - 1) / chunkSizeInBytes;
+        const std::size_t chunkSizeInBytes = chunkSize * sizeof(float);
+        const std::size_t totalBytes = byteView.size_bytes();
+        const std::size_t split = (totalBytes + chunkSizeInBytes - 1) / chunkSizeInBytes;
 
         Log.verboseln("Chunk size(bytes): %u, number of chunks: %u", chunkSizeInBytes, split);
 
         std::vector<std::byte> buffer;
         buffer.reserve(chunkSizeInBytes + 2);
 
-        size_t chunkIndex = 1;
+        std::size_t chunkIndex = 1;
         for (const auto &chunk : byteView | std::views::chunk(chunkSizeInBytes))
         {
             buffer.clear();
@@ -136,7 +152,7 @@ void ExtendedMetricBleService::HandleForcesParams::task(void *parameters)
             buffer.push_back(static_cast<std::byte>(split));
             buffer.push_back(static_cast<std::byte>(chunkIndex++));
 
-            buffer.insert(cend(buffer), cbegin(chunk), cend(chunk));
+            buffer.insert(std::cend(buffer), std::cbegin(chunk), std::cend(chunk));
 
             params->characteristic->setValue(buffer);
             params->characteristic->notify();
@@ -149,8 +165,8 @@ void ExtendedMetricBleService::DeltaTimesParams::task(void *parameters)
 {
     {
         const auto *const params = static_cast<const ExtendedMetricBleService::DeltaTimesParams *>(parameters);
-
-        const std::span<const unsigned long> deltaTimes{params->deltaTimes};
+        // No copy needed, setValue copies the shared delta times before the notify
+        const std::span<const unsigned long> deltaTimes(params->deltaTimes);
         const auto bytes = std::as_bytes(deltaTimes);
         params->characteristic->setValue(bytes);
         params->characteristic->notify();

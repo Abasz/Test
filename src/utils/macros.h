@@ -1,6 +1,7 @@
 #pragma once
 
 #include <array>
+#include <limits>
 #include <string_view>
 #include <utility>
 
@@ -15,8 +16,6 @@
     #include "../default.settings.h"
 #endif
 #include "./enums.h"
-
-using std::string_view;
 
 // NOLINTBEGIN(cppcoreguidelines-macro-usage)
 consteval std::string_view getCompileMonth()
@@ -38,9 +37,9 @@ consteval std::string_view getCompileMonth()
 
 consteval std::array<char, 8> getCompileDate()
 {
-    constexpr auto day = string_view(__DATE__).substr(4, 2);
+    constexpr auto day = std::string_view(__DATE__).substr(4, 2);
     constexpr auto month = getCompileMonth();
-    constexpr auto year = string_view(__DATE__).substr(7, 4);
+    constexpr auto year = std::string_view(__DATE__).substr(7, 4);
 
     const char zeroChar = 48;
     const char spaceChar = 32;
@@ -157,11 +156,21 @@ consteval std::string_view getHardwareRevision()
 #endif
 
 #if !defined(LED_PIN)
-    #if defined(LED_BUILTIN)
+    // RGB_BUILTIN is a virtual rgbLedWrite() pin offset by SOC_GPIO_PIN_COUNT on most boards and the GPIO itself on a few, so derive the GPIO from it
+    #if defined(RGB_BUILTIN)
+        #define LED_PIN ((RGB_BUILTIN) >= SOC_GPIO_PIN_COUNT ? (RGB_BUILTIN) - SOC_GPIO_PIN_COUNT : (RGB_BUILTIN))
+        #if !defined(IS_RGB)
+            #define IS_RGB true
+        #endif
+    #elif defined(LED_BUILTIN)
         #define LED_PIN LED_BUILTIN
     #else
         #define LED_PIN GPIO_NUM_NC
     #endif
+#endif
+
+#if !defined(IS_RGB)
+    #define IS_RGB false
 #endif
 
 #if !defined(RGB_LED_COLOR_CHANNEL_ORDER)
@@ -182,9 +191,6 @@ consteval std::string_view getHardwareRevision()
 
 #if !defined(SERIAL_NUMBER)
     #define SERIAL_NUMBER ""
-    #define SERIAL_NUMBER_ERROR_MSG "123456"
-#else
-    #define SERIAL_NUMBER_ERROR_MSG SERIAL_NUMBER
 #endif
 
 #if !defined(ADD_BLE_SERVICE_TO_DEVICE_NAME)
@@ -193,31 +199,6 @@ consteval std::string_view getHardwareRevision()
 
 #if !defined(ADD_SERIAL_TO_DEVICE_NAME)
     #define ADD_SERIAL_TO_DEVICE_NAME false
-#endif
-
-// NOLINTBEGIN(cppcoreguidelines-macro-to-enum)
-#define MAX_DEVICE_NAME_LENGTH 18
-#define BLE_SERVICE_FLAG_LENGTH 7
-#define DEFAULT_SERIAL_LENGTH 7
-// NOLINTEND(cppcoreguidelines-macro-to-enum)
-
-#if !ADD_BLE_SERVICE_TO_DEVICE_NAME
-static_assert((sizeof(TOSTRING(DEVICE_NAME)) - 1) <= MAX_DEVICE_NAME_LENGTH, "Device name \"" TOSTRING(DEVICE_NAME) "\" is too long, please set it to fit in " TOSTRING(MAX_DEVICE_NAME_LENGTH) " characters");
-#endif
-
-#if ADD_BLE_SERVICE_TO_DEVICE_NAME
-static_assert(((sizeof(TOSTRING(DEVICE_NAME)) - 1) + BLE_SERVICE_FLAG_LENGTH) <= MAX_DEVICE_NAME_LENGTH, "Device name \"" TOSTRING(DEVICE_NAME) " (FTMS)\" is too long (max " TOSTRING(MAX_DEVICE_NAME_LENGTH) " characters)  please either disable ADD_BLE_SERVICE_TO_DEVICE_NAME or reduce DEVICE_NAME to " TOSTRING(MAX_DEVICE_NAME_LENGTH - BLE_SERVICE_FLAG_LENGTH) " characters");
-#endif
-
-#if !ADD_BLE_SERVICE_TO_DEVICE_NAME && ADD_SERIAL_TO_DEVICE_NAME
-static_assert(((sizeof(TOSTRING(DEVICE_NAME)) - 1) + (sizeof(SERIAL_NUMBER) - 1 > 0 ? DEFAULT_SERIAL_LENGTH : sizeof(SERIAL_NUMBER) - 1)) <= MAX_DEVICE_NAME_LENGTH, "Device name '" TOSTRING(DEVICE_NAME) "-" SERIAL_NUMBER_ERROR_MSG "' is too long (full name should fit in " TOSTRING(MAX_DEVICE_NAME_LENGTH) " characters), please either disable ADD_SERIAL_TO_DEVICE_NAME or reduce DEVICE_NAME length");
-#endif
-
-#if ADD_BLE_SERVICE_TO_DEVICE_NAME && ADD_SERIAL_TO_DEVICE_NAME
-    #if !defined(SERIAL_NUMBER_ERROR_MSG)
-        #define SERIAL_NUMBER_ERROR_MSG SERIAL_NUMBER
-    #endif
-static_assert(((sizeof(SERIAL_NUMBER) - 1 == 0 ? DEFAULT_SERIAL_LENGTH : sizeof(SERIAL_NUMBER)) + sizeof(TOSTRING(DEVICE_NAME)) - 1 + DEFAULT_SERIAL_LENGTH) <= MAX_DEVICE_NAME_LENGTH, "Device name '" TOSTRING(DEVICE_NAME) "-" SERIAL_NUMBER_ERROR_MSG " (FTMS)' is too long (full name should fit in " TOSTRING(MAX_DEVICE_NAME_LENGTH) " characters), please either change some settings (e.g. disable serial in device name or disable ble service flag) or reduce device name");
 #endif
 
 #if !defined(SENSOR_ON_SWITCH_PIN_NUMBER)
@@ -259,8 +240,25 @@ static_assert(((sizeof(SERIAL_NUMBER) - 1 == 0 ? DEFAULT_SERIAL_LENGTH : sizeof(
     #define CYCLIC_ERROR_AGGRESSIVENESS 1
 #endif
 
+// NOLINTBEGIN(cppcoreguidelines-macro-to-enum)
+#define MAX_IMPULSES_PER_REVOLUTION 12
+// NOLINTEND(cppcoreguidelines-macro-to-enum)
+
 // Sanity checks and validations
 static_assert(SUPPORT_SD_CARD_LOGGING == false || (SUPPORT_SD_CARD_LOGGING == true && SD_CARD_CHIP_SELECT_PIN != GPIO_NUM_NC), "SD Card chip select pin is not provided. Please define 'SD_CARD_CHIP_SELECT_PIN' with the GPIO to which chip select is connected");
+
+static_assert(ROTATION_DEBOUNCE_TIME_MIN > 0, "ROTATION_DEBOUNCE_TIME_MIN should be at least 1 millisecond");
+static_assert(ROTATION_DEBOUNCE_TIME_MIN * 1'000ULL <= std::numeric_limits<unsigned short>::max(), "ROTATION_DEBOUNCE_TIME_MIN should not exceed 65 milliseconds, as it is stored in microseconds in an unsigned short");
+
+static_assert(IMPULSES_PER_REVOLUTION > 0, "IMPULSES_PER_REVOLUTION should be at least 1");
+static_assert(IMPULSES_PER_REVOLUTION <= MAX_IMPULSES_PER_REVOLUTION, "IMPULSES_PER_REVOLUTION should not exceed " TOSTRING(MAX_IMPULSES_PER_REVOLUTION));
+static_assert(DRAG_COEFFICIENTS_ARRAY_LENGTH > 0, "DRAG_COEFFICIENTS_ARRAY_LENGTH should be at least 1");
+static_assert(DRAG_COEFFICIENTS_ARRAY_LENGTH <= std::numeric_limits<unsigned char>::max(), "DRAG_COEFFICIENTS_ARRAY_LENGTH should not exceed 255, as it is stored in an unsigned char");
+static_assert(VOLTAGE_DIVIDER_RATIO >= 1, "VOLTAGE_DIVIDER_RATIO should be at least 1");
+static_assert(BATTERY_LEVEL_ARRAY_LENGTH > 0, "BATTERY_LEVEL_ARRAY_LENGTH should be at least 1");
+static_assert(BATTERY_LEVEL_ARRAY_LENGTH <= std::numeric_limits<unsigned char>::max(), "BATTERY_LEVEL_ARRAY_LENGTH should not exceed 255, as it is stored in an unsigned char");
+static_assert(INITIAL_BATTERY_LEVEL_MEASUREMENT_COUNT > 0, "INITIAL_BATTERY_LEVEL_MEASUREMENT_COUNT should be at least 1");
+static_assert(INITIAL_BATTERY_LEVEL_MEASUREMENT_COUNT <= std::numeric_limits<unsigned char>::max(), "INITIAL_BATTERY_LEVEL_MEASUREMENT_COUNT should not exceed 255, as it is stored in an unsigned char");
 
 #if ROTATION_DEBOUNCE_TIME_MIN > 0
     #if (MAX_DRAG_FACTOR_RECOVERY_PERIOD) / (ROTATION_DEBOUNCE_TIME_MIN) > 1'250
@@ -271,7 +269,7 @@ static_assert(SUPPORT_SD_CARD_LOGGING == false || (SUPPORT_SD_CARD_LOGGING == tr
 #endif
 
 // NOLINTBEGIN(cppcoreguidelines-macro-to-enum)
-#define maxImpulseWhenDouble 15
+#define maxImpulseWhenDouble 16
 #define maxImpulseWhenFloat 18
 // NOLINTEND(cppcoreguidelines-macro-to-enum)
 
@@ -297,14 +295,14 @@ static_assert(SUPPORT_SD_CARD_LOGGING == false || (SUPPORT_SD_CARD_LOGGING == tr
         #define PRECISION float
     #elif defined(FLOATING_POINT_PRECISION)
         #if FLOATING_POINT_PRECISION == PRECISION_DOUBLE
-            #warning "Using too many data points (i.e. setting `IMPULSE_DATA_ARRAY_LENGTH` to a high number) will increase loop execution time. Using 15 and a precision of double would require around 3.4-4ms to complete all calculations. Hence impulses may be missed. So setting precision to float to save on execution time (but potentially loose some precision). Thus, consider changing precision from double to float. For further details please refer to [docs](docs/settings.md#impulse_data_array_length)"
+            #warning "Using too many data points (i.e. setting `IMPULSE_DATA_ARRAY_LENGTH` to a high number) will increase loop execution time. Using 16 and a precision of double would require around 2.6-3.3ms to complete all calculations. Hence impulses may be missed. So setting precision to float to save on execution time (but potentially loose some precision). Thus, consider changing precision from double to float. For further details please refer to [docs](docs/settings.md#impulse_data_array_length)"
         #endif
         #define PRECISION IF(FLOATING_POINT_PRECISION, double, float)
     #endif
 #endif
 #if IMPULSE_DATA_ARRAY_LENGTH > maxImpulseWhenDouble && IMPULSE_DATA_ARRAY_LENGTH < maxImpulseWhenFloat
     #if (FLOATING_POINT_PRECISION == PRECISION_DOUBLE)
-        #warning "Using too many data points (i.e. setting `IMPULSE_DATA_ARRAY_LENGTH` to a high number) will increase loop execution time. Using 16 and a precision of double would require 3.9-4.7ms to complete all calculation. Hence impulses may be missed. So setting precision to float to save on execution time (but potentially loose some precision). For further details please refer to [docs](docs/settings.md#impulse_data_array_length)"
+        #warning "Using too many data points (i.e. setting `IMPULSE_DATA_ARRAY_LENGTH` to a high number) will increase loop execution time. Using 17 and a precision of double would require 2.8-3.5ms to complete all calculation. Hence impulses may be missed. So setting precision to float to save on execution time (but potentially loose some precision). For further details please refer to [docs](docs/settings.md#impulse_data_array_length)"
     #endif
     #define PRECISION float
 #endif

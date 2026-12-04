@@ -1,14 +1,14 @@
 #include <algorithm>
 #include <iterator>
 #include <ranges>
+#include <span>
 
 #include "./ts-quadratic-series.h"
 
 #include "../configuration.h"
+#include "./median.h"
 #include "./series.h"
 #include "./ts-linear-series.h"
-
-using std::vector;
 
 Configurations::precision TSQuadraticSeries::firstDerivativeAtPosition(const unsigned char position) const
 {
@@ -38,7 +38,7 @@ void TSQuadraticSeries::push(const Configurations::precision pointX, const Confi
     if (maxSeriesLength > 0 && seriesX.size() >= maxSeriesLength)
     {
         // The maximum of the array has been reached, we have to create room in the 2D array by removing the first row from the A-table
-        seriesA.erase(begin(seriesA));
+        seriesA.erase(std::begin(seriesA));
     }
 
     seriesX.push(pointX);
@@ -81,9 +81,11 @@ void TSQuadraticSeries::push(const Configurations::precision pointX, const Confi
         }
         ++i;
     }
-    a = seriesAMedian();
+    medianBuffer.clear();
+    std::ranges::copy(seriesA | std::views::join, std::back_inserter(medianBuffer));
+    a = medianInPlace(std::span(medianBuffer));
 
-    TSLinearSeries linearResidue(maxSeriesLength, seriesXSize, maxAllocationCapacity);
+    linearResidue.reset();
     i = 0;
     while (i < seriesXSize)
     {
@@ -122,32 +124,6 @@ Configurations::precision TSQuadraticSeries::calculateA(const unsigned char poin
             (xPointThree * yPointTwo - xPointTwo * yPointThree)) /
            ((xPointOne - xPointTwo) * (xPointOne - xPointThree) * (xPointTwo - xPointThree));
     // NOLINTEND(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-}
-
-Configurations::precision TSQuadraticSeries::seriesAMedian() const
-{
-    vector<Configurations::precision> flattened;
-    if (maxSeriesALength > 0)
-    {
-        flattened.reserve(maxSeriesALength);
-    }
-
-    std::ranges::copy(seriesA | std::views::join, std::back_inserter(flattened));
-
-    const auto flattenedSize = flattened.size();
-    const unsigned int mid = flattenedSize / 2;
-
-    std::ranges::nth_element(flattened, begin(flattened) + mid);
-
-    // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-    const auto midValue = flattened[mid];
-
-    if ((flattenedSize & 1) != 0)
-    {
-        return midValue;
-    }
-
-    return (midValue + *std::ranges::max_element(cbegin(flattened), cbegin(flattened) + mid)) / 2;
 }
 
 // This function returns the R^2 as a goodness of fit indicator

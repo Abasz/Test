@@ -1,5 +1,7 @@
 #include <array>
 #include <cstring>
+#include <iterator>
+#include <limits>
 #include <ranges>
 #include <string>
 #include <utility>
@@ -18,23 +20,35 @@
 #include "../ble-services/settings.service.interface.h"
 #include "../ble.enums.h"
 
-using std::array;
-
 namespace
 {
+    constexpr unsigned long restartDelayMs = 100UL;
 
-    [[nodiscard]] auto makeResponse(
-        const SettingsOpCodes opCode,
+    [[nodiscard]] constexpr std::array<unsigned char, 3U> makeResponse(
+        const ControlPointResponseCodes responseCode,
         const SettingsOpCodes echoedOpCode,
-        const ResponseOpCodes result) noexcept -> array<unsigned char, 3U>
+        const ResponseOpCodes result) noexcept
     {
         return {
-            std::to_underlying(opCode),
+            std::to_underlying(responseCode),
             std::to_underlying(echoedOpCode),
             std::to_underlying(result),
         };
     }
 
+    [[nodiscard]] constexpr ControlPointResponseCodes standardResponseCode(const BleServiceFlag serviceFlag) noexcept
+    {
+        switch (serviceFlag)
+        {
+        case BleServiceFlag::CpsService:
+            return ControlPointResponseCodes::Cps;
+        case BleServiceFlag::CscService:
+            return ControlPointResponseCodes::Csc;
+        case BleServiceFlag::FtmsService:
+            return ControlPointResponseCodes::Ftms;
+        }
+        std::unreachable();
+    }
 }
 
 ControlPointCallbacks::ControlPointCallbacks(ISettingsBleService &_settingsBleService, IEEPROMService &_eepromService) : settingsBleService(_settingsBleService), eepromService(_eepromService)
@@ -47,10 +61,13 @@ void ControlPointCallbacks::onWrite(NimBLECharacteristic *const pCharacteristic,
 
     Log.verboseln("Incoming connection");
 
+    const auto serviceFlag = eepromService.getBleServiceFlag();
+    const auto responseCode = standardResponseCode(serviceFlag);
+
     if (message.size() == 0)
     {
         Log.infoln("Invalid request, no Op Code");
-        pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, SettingsOpCodes{0U}, ResponseOpCodes::OperationFailed));
+        pCharacteristic->setValue(makeResponse(responseCode, SettingsOpCodes{0U}, ResponseOpCodes::OperationFailed));
         pCharacteristic->indicate();
 
         return;
@@ -61,7 +78,7 @@ void ControlPointCallbacks::onWrite(NimBLECharacteristic *const pCharacteristic,
 
     Log.infoln("Op Code: %d; Length: %d", std::to_underlying(opCode), message.size());
 
-    const auto isFtms = eepromService.getBleServiceFlag() == BleServiceFlag::FtmsService;
+    const auto isFtms = serviceFlag == BleServiceFlag::FtmsService;
 
     switch (opCode)
     {
@@ -74,94 +91,78 @@ void ControlPointCallbacks::onWrite(NimBLECharacteristic *const pCharacteristic,
     {
         Log.infoln("%s Op Code: %d", isFtms ? "Control Not Permitted" : "Not Supported", std::to_underlying(opCode));
 
-        pCharacteristic->setValue(makeResponse(
-            isFtms ? SettingsOpCodes::ResponseCodeFtms : SettingsOpCodes::ResponseCode,
-            opCode,
-            isFtms ? ResponseOpCodes::ControlNotPermitted : ResponseOpCodes::UnsupportedOpCode));
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, isFtms ? ResponseOpCodes::ControlNotPermitted : ResponseOpCodes::UnsupportedOpCode));
     }
     break;
 
     case SettingsOpCodes::SetLogLevel:
     {
         Log.infoln("Set LogLevel");
-        pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, opCode, processLogLevel(message)));
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, processLogLevel(message)));
     }
     break;
 
     case SettingsOpCodes::ChangeBleService:
     {
         Log.infoln("Change BLE Service");
-
-        // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-        if (message.size() != 2 || !isInBounds(static_cast<unsigned int>(message[1]), 0U, 2U))
-        {
-            pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, opCode, ResponseOpCodes::InvalidParameter));
-
-            break;
-        }
-
-        processBleServiceChange(message, pCharacteristic);
-
-        return;
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, processBleServiceChange(message)));
     }
+    break;
 
     case SettingsOpCodes::SetSdCardLogging:
     {
         Log.infoln("Change Sd Card Logging");
-        pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, opCode, processSdCardLogging(message)));
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, processSdCardLogging(message)));
     }
     break;
 
     case SettingsOpCodes::SetDeltaTimeLogging:
     {
         Log.infoln("Change deltaTime logging");
-        pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, opCode, processDeltaTimeLogging(message)));
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, processDeltaTimeLogging(message)));
     }
     break;
 
     case SettingsOpCodes::SetMachineSettings:
     {
         Log.infoln("Change Machine Settings");
-        pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, opCode, processMachineSettingsChange(message)));
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, processMachineSettingsChange(message)));
     }
     break;
 
     case SettingsOpCodes::SetSensorSignalSettings:
     {
         Log.infoln("Change Sensor Signal Filter Settings");
-        pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, opCode, processSensorSignalSettingsChange(message)));
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, processSensorSignalSettingsChange(message)));
     }
     break;
 
     case SettingsOpCodes::SetDragFactorSettings:
     {
         Log.infoln("Change Drag Factor Settings");
-        pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, opCode, processDragFactorSettingsChange(message)));
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, processDragFactorSettingsChange(message)));
     }
     break;
 
     case SettingsOpCodes::SetStrokeDetectionSettings:
     {
         Log.infoln("Change Stroke Detection Settings");
-        pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, opCode, processStrokeDetectionSettingsChange(message)));
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, processStrokeDetectionSettingsChange(message)));
     }
     break;
 
     case SettingsOpCodes::RestartDevice:
     {
         Log.verboseln("Restarting device...");
-        pCharacteristic->setValue(makeResponse(SettingsOpCodes::ResponseCode, opCode, ResponseOpCodes::Successful));
-        restartWithDelay(100);
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, ResponseOpCodes::Successful));
+        restartWithDelay(restartDelayMs);
     }
     break;
 
     default:
     {
         Log.infoln("Not Supported Op Code: %d", std::to_underlying(opCode));
-        pCharacteristic->setValue(makeResponse(
-            isFtms ? SettingsOpCodes::ResponseCodeFtms : SettingsOpCodes::ResponseCode,
-            opCode,
-            ResponseOpCodes::UnsupportedOpCode));
+        pCharacteristic->setValue(makeResponse(responseCode, opCode, ResponseOpCodes::UnsupportedOpCode));
     }
     break;
     }
@@ -179,7 +180,7 @@ ResponseOpCodes ControlPointCallbacks::processLogLevel(const NimBLEAttValue &mes
 
     // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
     const auto logLevel = message[1];
-    if (!isInBounds(static_cast<unsigned int>(logLevel), 0U, 6U))
+    if (!isInBounds(logLevel, std::to_underlying(ArduinoLogLevel::LogLevelSilent), std::to_underlying(ArduinoLogLevel::LogLevelVerbose)))
     {
         return ResponseOpCodes::InvalidParameter;
     }
@@ -247,8 +248,14 @@ ResponseOpCodes ControlPointCallbacks::processDeltaTimeLogging(const NimBLEAttVa
     return ResponseOpCodes::Successful;
 }
 
-void ControlPointCallbacks::processBleServiceChange(const NimBLEAttValue &message, NimBLECharacteristic *const pCharacteristic)
+ResponseOpCodes ControlPointCallbacks::processBleServiceChange(const NimBLEAttValue &message)
 {
+    // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
+    if (message.size() != 2 || !isInBounds(message[1], std::to_underlying(BleServiceFlag::CpsService), std::to_underlying(BleServiceFlag::FtmsService)))
+    {
+        return ResponseOpCodes::InvalidParameter;
+    }
+
     // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
     const auto newServiceFlag = BleServiceFlag{message[1]};
 
@@ -270,18 +277,13 @@ void ControlPointCallbacks::processBleServiceChange(const NimBLEAttValue &messag
 
     Log.infoln("New BLE Service: %s", flagString.c_str());
     eepromService.setBleServiceFlag(newServiceFlag);
-    array<unsigned char, 3U> temp = {
-        std::to_underlying(SettingsOpCodes::ResponseCode),
-        // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-        message[0],
-        std::to_underlying(ResponseOpCodes::Successful)};
-    pCharacteristic->setValue(temp);
-    pCharacteristic->indicate();
 
     settingsBleService.broadcastSettings();
 
     Log.verboseln("Restarting device...");
-    restartWithDelay(100);
+    restartWithDelay(restartDelayMs);
+
+    return ResponseOpCodes::Successful;
 }
 
 ResponseOpCodes ControlPointCallbacks::processMachineSettingsChange(const NimBLEAttValue &message)
@@ -352,7 +354,14 @@ ResponseOpCodes ControlPointCallbacks::processSensorSignalSettingsChange(const N
     auto bytePosition = opCodePayloadSize;
 
     // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-    const unsigned short rotationDebounce = message[bytePosition] * static_cast<unsigned short>(ISettingsBleService::debounceTimeScale);
+    const auto scaledRotationDebounce = static_cast<unsigned int>(message[bytePosition]) * ISettingsBleService::debounceTimeScale;
+    if (!isInBounds(scaledRotationDebounce, 1U, static_cast<unsigned int>(std::numeric_limits<unsigned short>::max())))
+    {
+        Log.infoln("Invalid rotation debounce time, should be between 1ms and %dms", std::numeric_limits<unsigned short>::max() / ISettingsBleService::debounceTimeScale);
+
+        return ResponseOpCodes::InvalidParameter;
+    }
+    const auto rotationDebounce = static_cast<unsigned short>(scaledRotationDebounce);
     bytePosition += ISettingsBleService::rotationDebouncePayloadSize;
 
     // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
@@ -445,7 +454,7 @@ ResponseOpCodes ControlPointCallbacks::processStrokeDetectionSettingsChange(cons
 
     // NOLINTBEGIN(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
     const unsigned char impulseAndDetection = message[bytePosition];
-    const auto strokeDetectionType = static_cast<StrokeDetectionType>(impulseAndDetection & 0x03);
+    const auto strokeDetectionType = StrokeDetectionType{static_cast<unsigned char>(impulseAndDetection & 0x03)};
     const unsigned char impulseDataArrayLength = (impulseAndDetection >> 2U) & 0x1F;
     bytePosition += ISettingsBleService::impulseAndDetectionTypePayloadSize;
 

@@ -4,6 +4,7 @@
 #include <span>
 #include <string>
 #include <utility>
+#include <vector>
 
 #include "ArduinoLog.h"
 #include "NimBLEDevice.h"
@@ -14,8 +15,6 @@
 #include "./ota-updater.service.h"
 
 #include "../../peripherals/bluetooth/ble.enums.h"
-
-using std::span;
 
 bool OtaUpdaterService::isUpdating() const
 {
@@ -50,17 +49,17 @@ void OtaUpdaterService::onData(const NimBLEAttValue &data, const unsigned short 
     case OtaRequestOpCodes::Begin:
     {
         setMtu(newMtu);
-        handleBegin(span<const unsigned char>(data.data(), data.size()).subspan(1));
+        handleBegin(std::span<const unsigned char>(data.data(), data.size()).subspan(1));
     }
     break;
     case OtaRequestOpCodes::Package:
     {
-        handlePackage(span<const unsigned char>(data.data(), data.size()).subspan(1));
+        handlePackage(std::span<const unsigned char>(data.data(), data.size()).subspan(1));
     }
     break;
     case OtaRequestOpCodes::End:
     {
-        handleEnd(span<const unsigned char>(data.data(), data.size()).subspan(1));
+        handleEnd(std::span<const unsigned char>(data.data(), data.size()).subspan(1));
     }
     break;
     case OtaRequestOpCodes::Abort:
@@ -78,7 +77,7 @@ void OtaUpdaterService::begin(NimBLECharacteristic *newOtaTxCharacteristic)
     otaTxCharacteristic = newOtaTxCharacteristic;
 }
 
-void OtaUpdaterService::handleBegin(const span<const unsigned char> &payload)
+void OtaUpdaterService::handleBegin(const std::span<const unsigned char> payload)
 {
     if (isUpdating())
     {
@@ -122,6 +121,7 @@ void OtaUpdaterService::handleBegin(const span<const unsigned char> &payload)
     unsigned int bufferSize = perPackageDataSize * bufferCapacity;
 
     Log.verboseln("OTA MTU size: %d; Attribute size: %d; buffer size: %d", mtu, perPackageDataSize, bufferSize);
+    buffer.reserve(bufferSize);
 
     const auto length = 9U;
     std::array<unsigned char, length> response = {
@@ -143,7 +143,7 @@ void OtaUpdaterService::handleBegin(const span<const unsigned char> &payload)
     detachRotationInterrupt();
 }
 
-void OtaUpdaterService::handlePackage(const span<const unsigned char> &payload)
+void OtaUpdaterService::handlePackage(const std::span<const unsigned char> payload)
 {
     if (!isUpdating())
     {
@@ -157,7 +157,7 @@ void OtaUpdaterService::handlePackage(const span<const unsigned char> &payload)
     unsigned short perPackageDataSize = mtu - blePackageHeaderSize - sizeof(OtaRequestOpCodes);
     unsigned int bufferSize = perPackageDataSize * bufferCapacity;
 
-    buffer.insert(cend(buffer), cbegin(payload), cend(payload));
+    buffer.insert(std::cend(buffer), std::cbegin(payload), std::cend(payload));
 
     if (buffer.size() >= bufferSize)
     {
@@ -179,7 +179,7 @@ void OtaUpdaterService::handlePackage(const span<const unsigned char> &payload)
     }
 }
 
-void OtaUpdaterService::handleEnd(const span<const unsigned char> &payload)
+void OtaUpdaterService::handleEnd(const std::span<const unsigned char> payload)
 {
     if (!isUpdating())
     {
@@ -198,7 +198,7 @@ void OtaUpdaterService::handleEnd(const span<const unsigned char> &payload)
     const std::string hexChars = "0123456789abcdef";
 
     std::string md5Hex;
-    md5Hex.reserve(ESP_ROM_MD5_DIGEST_LEN * 2);
+    md5Hex.reserve(ESP_ROM_MD5_DIGEST_LEN * 2UL);
 
     for (unsigned char byte : payload)
     {
@@ -232,7 +232,8 @@ void OtaUpdaterService::handleInstall()
 
     Log.infoln("OTA installed, restarting device...");
 
-    restartWithDelay(500);
+    constexpr unsigned long restartDelayMs = 500UL;
+    restartWithDelay(restartDelayMs);
 }
 
 void OtaUpdaterService::handleError(OtaResponseOpCodes errorCode)
@@ -245,7 +246,7 @@ void OtaUpdaterService::send(unsigned char head)
     send(&head, 1);
 }
 
-void OtaUpdaterService::send(const unsigned char *data, size_t messageLength)
+void OtaUpdaterService::send(const unsigned char *data, std::size_t messageLength)
 {
     otaTxCharacteristic->setValue(data, messageLength);
     otaTxCharacteristic->notify();
@@ -265,7 +266,7 @@ void OtaUpdaterService::terminateUpload()
 {
     Log.infoln("Terminating OTA Update");
 
-    buffer.clear();
+    buffer = std::vector<unsigned char>();
     Update.abort();
 
     attachRotationInterrupt();
@@ -273,10 +274,11 @@ void OtaUpdaterService::terminateUpload()
 
 void OtaUpdaterService::flushBuffer()
 {
-    while (!buffer.empty())
+    if (buffer.empty())
     {
-        auto element = buffer.front();
-        Update.write(&element, 1);
-        buffer.pop_front();
+        return;
     }
+
+    Update.write(buffer.data(), buffer.size());
+    buffer.clear();
 }

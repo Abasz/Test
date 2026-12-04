@@ -78,7 +78,7 @@ void PeripheralsController::begin()
     bluetoothController.setup();
 }
 
-bool PeripheralsController::isAnyDeviceConnected()
+bool PeripheralsController::isAnyDeviceConnected() const
 {
     return bluetoothController.isAnyDeviceConnected();
 }
@@ -135,7 +135,7 @@ void PeripheralsController::updateData(const RowingDataModels::RowingMetrics &da
 
         if (!sdDeltaTimes.empty())
         {
-            vector<unsigned long> clear;
+            std::vector<unsigned long> clear;
             clear.reserve((minimumRecoveryTime + minimumDriveTime) / rotationDebounceTimeMin);
             sdDeltaTimes.swap(clear);
         }

@@ -5,25 +5,24 @@
 
 #include "../configuration.h"
 #include "./series.h"
-
-using std::vector;
+#include "./ts-linear-series.h"
 
 class TSQuadraticSeries
 {
     unsigned char maxSeriesLength;
     unsigned short maxSeriesAInnerLength = ((maxSeriesLength - 2U) * (maxSeriesLength - 1U)) / 2U;
     unsigned short maxSeriesALength;
-    unsigned short maxAllocationCapacity;
 
     Configurations::precision a = 0;
     Configurations::precision b = 0;
     Configurations::precision c = 0;
-    vector<vector<Configurations::precision>> seriesA;
+    std::vector<std::vector<Configurations::precision>> seriesA;
     Series seriesX;
     Series seriesY;
+    TSLinearSeries linearResidue;
+    std::vector<Configurations::precision> medianBuffer;
 
     [[nodiscard]] Configurations::precision calculateA(unsigned char pointOne, unsigned char pointTwo, unsigned char pointThree) const;
-    [[nodiscard]] Configurations::precision seriesAMedian() const;
 
     static constexpr unsigned short calculateMaxSeriesALength(const unsigned short seriesLength, const unsigned short seriesAInnerLength)
     {
@@ -46,13 +45,14 @@ public:
         const unsigned short _maxAllocationCapacity = 1'000)
         : maxSeriesLength(_maxSeriesLength),
           maxSeriesALength(calculateMaxSeriesALength(_maxSeriesLength, maxSeriesAInnerLength)),
-          maxAllocationCapacity(_maxAllocationCapacity),
           seriesX(_maxSeriesLength, _initialCapacity, _maxAllocationCapacity),
-          seriesY(_maxSeriesLength, _initialCapacity, _maxAllocationCapacity)
+          seriesY(_maxSeriesLength, _initialCapacity, _maxAllocationCapacity),
+          linearResidue(_maxSeriesLength, _initialCapacity, _maxAllocationCapacity)
     {
         if (_maxSeriesLength > 0)
         {
             seriesA.reserve(_maxSeriesLength - 3);
+            medianBuffer.reserve(maxSeriesALength);
         }
     }
 

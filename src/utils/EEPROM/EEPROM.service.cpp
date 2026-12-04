@@ -14,11 +14,9 @@
 #include "./EEPROM.service.h"
 
 #include "../configuration.h"
+#include "../enums.h"
 #include "../macros.h"
 #include "../settings.model.h"
-
-enum class BleServiceFlag : unsigned char;
-enum class StrokeDetectionType : unsigned char;
 
 EEPROMService::EEPROMService(Preferences &_preferences) : preferences(_preferences)
 {
@@ -48,15 +46,14 @@ void EEPROMService::setup()
 
 void EEPROMService::setLogLevel(const ArduinoLogLevel newLogLevel)
 {
-    const int intLogLevel = std::to_underlying(newLogLevel);
-    if (!isInBounds(intLogLevel, 0, 6))
+    if (!isInBounds(newLogLevel, ArduinoLogLevel::LogLevelSilent, ArduinoLogLevel::LogLevelVerbose))
     {
-        Log.errorln("Invalid LogLevel setting, should be between 0-6");
+        Log.errorln("Invalid LogLevel setting, should be between %d and %d", std::to_underlying(ArduinoLogLevel::LogLevelSilent), std::to_underlying(ArduinoLogLevel::LogLevelVerbose));
 
         return;
     }
 
-    preferences.putUChar(logLevelAddress, intLogLevel);
+    preferences.putUChar(logLevelAddress, std::to_underlying(newLogLevel));
     Log.setLevel(newLogLevel);
     logLevel = newLogLevel;
 }
@@ -95,16 +92,14 @@ void EEPROMService::setLogToSdCard(const bool shouldLogToSdCard)
 
 void EEPROMService::setBleServiceFlag(const BleServiceFlag newServiceFlag)
 {
-    const unsigned int intBleServiceFlag = std::to_underlying(newServiceFlag);
-    if (!isInBounds(intBleServiceFlag, 0U, 2U))
+    if (!isInBounds(newServiceFlag, BleServiceFlag::CpsService, BleServiceFlag::FtmsService))
     {
-        Log.errorln("Invalid BLE Service setting, should be between 0 or 2");
+        Log.errorln("Invalid BLE Service setting, should be between %d and %d", std::to_underlying(BleServiceFlag::CpsService), std::to_underlying(BleServiceFlag::FtmsService));
 
         return;
     }
 
-    bleServiceFlag = newServiceFlag;
-    preferences.putUChar(bleServiceFlagAddress, intBleServiceFlag);
+    preferences.putUChar(bleServiceFlagAddress, std::to_underlying(newServiceFlag));
 }
 
 void EEPROMService::setMachineSettings(const RowerProfile::MachineSettings newMachineSettings)
@@ -276,7 +271,7 @@ bool EEPROMService::validateMachineSettings(const RowerProfile::MachineSettings 
         return false;
     }
 
-    const unsigned char maxImpulsesPerRevolution = 12U;
+    constexpr unsigned char maxImpulsesPerRevolution = MAX_IMPULSES_PER_REVOLUTION;
     if (!isInBounds(newMachineSettings.impulsesPerRevolution, static_cast<unsigned char>(1U), maxImpulsesPerRevolution))
     {
         Log.errorln("Invalid impulses per revolution, should be between 1 and %d", maxImpulsesPerRevolution);
@@ -293,6 +288,13 @@ bool EEPROMService::validateSensorSignalSettings(const RowerProfile::SensorSigna
     if (!isInBounds(newSensorSignalSettings.rowingStoppedThresholdPeriod, minRowingStoppedThresholdPeriod, std::numeric_limits<unsigned int>::max()))
     {
         Log.errorln("Invalid rowing stopped threshold period, should be greater than 4 seconds");
+
+        return false;
+    }
+
+    if (!isInBounds(newSensorSignalSettings.rotationDebounceTimeMin, static_cast<unsigned short>(1U), std::numeric_limits<unsigned short>::max()))
+    {
+        Log.errorln("Invalid rotation debounce time, should be between 1us and %ums", std::numeric_limits<unsigned short>::max() / 1'000U);
 
         return false;
     }
@@ -357,6 +359,13 @@ bool EEPROMService::validateDragFactorSettings(const RowerProfile::DragFactorSet
 
 bool EEPROMService::validateStrokePhaseDetectionSettings(const RowerProfile::StrokePhaseDetectionSettings &newStrokePhaseDetectionSettings) const
 {
+    if (!isInBounds(newStrokePhaseDetectionSettings.strokeDetectionType, StrokeDetectionType::Torque, StrokeDetectionType::Both))
+    {
+        Log.errorln("Invalid stroke detection type, should be between %d and %d", std::to_underlying(StrokeDetectionType::Torque), std::to_underlying(StrokeDetectionType::Both));
+
+        return false;
+    }
+
     constexpr unsigned char maxImpulseLength = std::is_same_v<Configurations::precision, float> ? maxImpulseWhenFloat : maxImpulseWhenDouble;
     if (!isInBounds(newStrokePhaseDetectionSettings.impulseDataArrayLength, static_cast<unsigned char>(3U), maxImpulseLength))
     {
@@ -414,8 +423,8 @@ void EEPROMService::initializeBaseSettings()
     logLevel = ArduinoLogLevel{preferences.getUChar(logLevelAddress, std::to_underlying(Configurations::defaultLogLevel))};
     bleServiceFlag = BleServiceFlag{preferences.getUChar(bleServiceFlagAddress, std::to_underlying(Configurations::defaultBleServiceFlag))};
 
-    Log.verboseln("%s: %d", logLevelAddress, logLevel);
-    Log.verboseln("%s: %d", bleServiceFlagAddress, bleServiceFlag);
+    Log.verboseln("%s: %d", logLevelAddress, std::to_underlying(logLevel));
+    Log.verboseln("%s: %d", bleServiceFlagAddress, std::to_underlying(bleServiceFlag));
 }
 
 void EEPROMService::initializeMachineSettings()
@@ -454,7 +463,7 @@ void EEPROMService::initializeMachineSettings()
     inertiaFormatted.reserve(stringSize);
     // Workaround of ArduinoLog library float precision limitation and size issue with <format> header
     // NOLINTNEXTLINE(cppcoreguidelines-pro-type-vararg)
-    snprintf(inertiaFormatted.data(), stringSize, "%.5f", flywheelInertia);
+    std::snprintf(inertiaFormatted.data(), stringSize, "%.5f", flywheelInertia);
 
     Log.verboseln("%s: %s", flywheelInertiaAddress, inertiaFormatted.c_str());
     Log.verboseln("%s: %F", concept2MagicNumberAddress, concept2MagicNumber);
@@ -587,7 +596,7 @@ void EEPROMService::initializeStrokePhaseDetectionSettings()
     impulseDataArrayLength = preferences.getUChar(impulseDataArrayLengthAddress, RowerProfile::Defaults::impulseDataArrayLength);
     driveHandleForcesMaxCapacity = preferences.getUChar(driveHandleForcesMaxCapacityAddress, RowerProfile::Defaults::driveHandleForcesMaxCapacity);
 
-    Log.verboseln("%s: %d", strokeDetectionTypeAddress, strokeDetectionType);
+    Log.verboseln("%s: %d", strokeDetectionTypeAddress, std::to_underlying(strokeDetectionType));
     Log.verboseln("%s: %F", minimumPoweredTorqueAddress, minimumPoweredTorque);
     Log.verboseln("%s: %F", minimumDragTorqueAddress, minimumDragTorque);
     Log.verboseln("%s: %F", minimumRecoverySlopeAddress, minimumRecoverySlope);

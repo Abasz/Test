@@ -1,12 +1,13 @@
 #include <algorithm>
+#include <array>
 #include <cmath>
-#include <iterator>
-#include <ranges>
+#include <span>
 
 #include "./cyclic-error-filter.h"
 
 #include "../configuration.h"
 #include "./exponential-weighted-average.h"
+#include "./median.h"
 #include "./ols-linear-series.h"
 #include "./series.h"
 
@@ -34,20 +35,9 @@ void CyclicErrorFilter::SlotErrorTracker::push(const Configurations::precision d
 
 Configurations::precision CyclicErrorFilter::SlotErrorTracker::median() const
 {
-    std::array<Configurations::precision, bufferSize> sorted(buffer);
+    std::array<Configurations::precision, bufferSize> values(buffer);
 
-    const auto mid = count / 2;
-    std::ranges::nth_element(std::begin(sorted), std::ranges::next(std::begin(sorted), mid), std::ranges::next(std::cbegin(sorted), count));
-
-    // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-constant-array-index, cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-    const auto midValue = sorted[mid];
-
-    if ((count & 1) != 0)
-    {
-        return midValue;
-    }
-
-    return (midValue + *std::ranges::max_element(std::cbegin(sorted), std::ranges::next(std::cbegin(sorted), mid))) / 2;
+    return medianInPlace(std::span(values).first(count));
 }
 
 Configurations::precision CyclicErrorFilter::SlotErrorTracker::meanSign() const
@@ -162,9 +152,9 @@ void CyclicErrorFilter::restart()
         return;
     }
 
-    vector<unsigned long> clearRelativePosition;
-    vector<Configurations::precision> clearAbsolutePosition;
-    vector<Configurations::precision> clearRawValue;
+    std::vector<unsigned long> clearRelativePosition;
+    std::vector<Configurations::precision> clearAbsolutePosition;
+    std::vector<Configurations::precision> clearRawValue;
 
     const auto optimalCapacity = std::min<unsigned int>(recordedRelativePosition.size(), maxAllocationCapacity);
 
@@ -208,11 +198,11 @@ void CyclicErrorFilter::updateFilter(const unsigned long position, const Configu
     const auto correctionFactor = cleanValue / rawValue;
 
     // Clamp correctionFactor to reasonable range around current average
-    const auto absoluteMaxDeviation = 0.02;
+    constexpr Configurations::precision absoluteMaxDeviation = 0.02;
     // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-    const auto minCorrectionFactor = filterConfig[slot] * (1.0 - absoluteMaxDeviation);
+    const auto minCorrectionFactor = filterConfig[slot] * (1 - absoluteMaxDeviation);
     // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-avoid-unchecked-container-access)
-    const auto maxCorrectionFactor = filterConfig[slot] * (1.0 + absoluteMaxDeviation);
+    const auto maxCorrectionFactor = filterConfig[slot] * (1 + absoluteMaxDeviation);
     const auto clampedCorrectionFactor = std::clamp(correctionFactor, minCorrectionFactor, maxCorrectionFactor);
 
     const auto weightCorrectedCorrectionFactor = ((clampedCorrectionFactor - 1) * aggressiveness) + 1;

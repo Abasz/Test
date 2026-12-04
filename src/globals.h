@@ -1,7 +1,7 @@
 #pragma once
 
+#include <concepts>
 #include <string>
-#include <type_traits>
 
 #include "Arduino.h"
 #include "Preferences.h"
@@ -29,6 +29,7 @@ static constexpr unsigned long msecsPerSec = 1'000'000;
 static constexpr unsigned long secsPerMin = 60;
 static constexpr unsigned long secsPerHour = 3'600;
 static constexpr unsigned long secsPerDay = 86'400;
+static constexpr unsigned char generatedSerialLength = 6U;
 
 extern Preferences preferences;
 extern EEPROMService eepromService;
@@ -54,25 +55,19 @@ extern BluetoothController bleController;
 
 extern PeripheralsController peripheralController;
 
-void rotationInterrupt();
-
+void setupRotationCapture();
 void attachRotationInterrupt();
 void detachRotationInterrupt();
 
-void restartWithDelay(unsigned long millis = 0);
+void restartWithDelay(unsigned long delayMs);
 
 void printPrefix(Print *_logOutput, int logLevel);
 void printTimestamp(Print *_logOutput);
 
 std::string generateSerial();
 
-consteval bool isOdd(unsigned long number)
-{
-    return number % 2 != 0;
-};
-
 template <typename T>
-    requires std::is_arithmetic_v<T>
+    requires std::totally_ordered<T>
 constexpr bool
 isInBounds(const T &value, const T &lower, const T &upper)
 {

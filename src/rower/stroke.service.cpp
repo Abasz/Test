@@ -1,11 +1,11 @@
 #include <algorithm>
 #include <cmath>
 #include <iterator>
+#include <numbers>
 #include <ranges>
 #include <string>
 #include <utility>
 
-#include "Arduino.h"
 #include "ArduinoLog.h"
 
 #include "./stroke.service.h"
@@ -44,7 +44,7 @@ void StrokeService::setup(const RowerProfile::MachineSettings newMachineSettings
     strokePhaseDetectionSettings = newStrokeDetectionSettings;
 
     rowingStoppedThresholdPeriod = newSensorSignalSettings.rowingStoppedThresholdPeriod;
-    angularDisplacementPerImpulse = (2 * PI) / machineSettings.impulsesPerRevolution;
+    angularDisplacementPerImpulse = (2 * std::numbers::pi_v<Configurations::precision>) / machineSettings.impulsesPerRevolution;
     absoluteMinimumRecoveryDeltaTimesSize = std::max(newStrokeDetectionSettings.impulseDataArrayLength / 2 + 1, 3);
 
     dragCoefficients = WeightedAverageSeries(dragFactorSettings.dragCoefficientsArrayLength, Configurations::defaultAllocationCapacity);
@@ -273,7 +273,7 @@ void StrokeService::recoveryEnd()
     }
 }
 
-RowingDataModels::RowingMetrics StrokeService::getData()
+RowingDataModels::RowingMetrics StrokeService::getData() const
 {
     return RowingDataModels::RowingMetrics{
         .distance = distance,
@@ -307,11 +307,11 @@ void StrokeService::updateStrokeState(const RowingDataModels::FlywheelData data)
 
     if (angularVelocityMatrix.size() >= strokePhaseDetectionSettings.impulseDataArrayLength)
     {
-        angularVelocityMatrix.erase(begin(angularVelocityMatrix));
+        angularVelocityMatrix.erase(std::begin(angularVelocityMatrix));
     }
     if (angularAccelerationMatrix.size() >= strokePhaseDetectionSettings.impulseDataArrayLength)
     {
-        angularAccelerationMatrix.erase(begin(angularAccelerationMatrix));
+        angularAccelerationMatrix.erase(std::begin(angularAccelerationMatrix));
     }
 
     angularVelocityMatrix.emplace_back(strokePhaseDetectionSettings.impulseDataArrayLength, Configurations::defaultAllocationCapacity);

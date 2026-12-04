@@ -5,8 +5,6 @@
 #include "../utils/settings.model.h"
 #include "./peripherals.controller.interface.h"
 
-using std::vector;
-
 class IBluetoothController;
 class ISdCardService;
 class IEEPROMService;
@@ -26,7 +24,7 @@ class PeripheralsController final : public IPeripheralsController
 
     unsigned int lastConnectedDeviceCheckTime = 0;
 
-    vector<unsigned long> sdDeltaTimes;
+    std::vector<unsigned long> sdDeltaTimes;
 
     void updateLed(LedColor newLedColor);
 
@@ -38,5 +36,5 @@ public:
     void notifyBattery(unsigned char batteryLevel) override;
     void updateData(const RowingDataModels::RowingMetrics &data) override;
     void updateDeltaTime(unsigned long deltaTime) override;
-    bool isAnyDeviceConnected() override;
+    [[nodiscard]] bool isAnyDeviceConnected() const override;
 };

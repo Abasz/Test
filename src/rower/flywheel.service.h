@@ -1,6 +1,9 @@
 #pragma once
 
-#include "Arduino.h"
+#include <atomic>
+#include <numbers>
+
+#include "freertos/FreeRTOS.h"
 
 #include "../utils/configuration.h"
 #include "../utils/settings.model.h"
@@ -8,24 +11,25 @@
 
 class FlywheelService final : public IFlywheelService
 {
-    Configurations::precision angularDisplacementPerImpulse = (2 * PI) / RowerProfile::Defaults::impulsesPerRevolution;
+    Configurations::precision angularDisplacementPerImpulse = (2 * std::numbers::pi_v<Configurations::precision>) / RowerProfile::Defaults::impulsesPerRevolution;
 
     unsigned short rotationDebounceTimeMin = RowerProfile::Defaults::rotationDebounceTimeMin;
 
-    volatile unsigned long lastDeltaTime = 0;
-    volatile unsigned long cleanDeltaTime = 0;
-    volatile unsigned long lastRawImpulseTime = 0;
-    volatile unsigned long lastCleanImpulseTime = 0;
-    volatile double totalAngularDisplacement = 0;
+    unsigned long lastDeltaTime = 0;
+    unsigned long cleanDeltaTime = 0;
+    unsigned long lastRawImpulseTime = 0;
+    unsigned long lastCleanImpulseTime = 0;
 
-    volatile unsigned long impulseCount = 0UL;
-    volatile unsigned long long totalTime = 0ULL;
+    unsigned long impulseCount = 0UL;
+    unsigned long long totalTime = 0ULL;
 
-    volatile bool isDataChanged = false;
+    std::atomic<bool> isDataChanged = false;
+
+    portMUX_TYPE dataLock = portMUX_INITIALIZER_UNLOCKED;
 
 public:
     void setup(RowerProfile::MachineSettings newMachineSettings, RowerProfile::SensorSignalSettings newSensorSignalSettings) override;
     [[nodiscard]] bool hasDataChanged() const override;
-    RowingDataModels::FlywheelData getData() override;
+    [[nodiscard]] RowingDataModels::FlywheelData getData() override;
     void processRotation(unsigned long now) override;
 };

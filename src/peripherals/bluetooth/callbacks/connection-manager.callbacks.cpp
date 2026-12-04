@@ -1,3 +1,5 @@
+#include <atomic>
+
 #include "ArduinoLog.h"
 #include "NimBLEDevice.h"
 
@@ -7,25 +9,31 @@
 
 void ConnectionManagerCallbacks::onConnect(NimBLEServer *pServer, NimBLEConnInfo &connInfo)
 {
-    connectionCount = pServer->getConnectedCount();
-    Log.verboseln("Device connected, handle: %d, total connections: %d", connInfo.getConnHandle(), connectionCount);
+    const auto currentConnectionCount = pServer->getConnectedCount();
+    connectionCount.store(currentConnectionCount, std::memory_order_relaxed);
+    Log.verboseln("Device connected, handle: %d, total connections: %d", connInfo.getConnHandle(), currentConnectionCount);
 
-    if (connectionCount < Configurations::maxConnectionCount)
+    if (currentConnectionCount >= Configurations::maxConnectionCount)
     {
-        auto *const advertising = NimBLEDevice::getAdvertising();
-
-        Log.verboseln("Advertising restarted (stoped)%T, (started)%T", advertising->stop(), advertising->start());
+        return;
     }
+
+    auto *const advertising = NimBLEDevice::getAdvertising();
+    const auto isStopped = advertising->stop();
+    const auto isStarted = advertising->start();
+
+    Log.verboseln("Advertising restarted (stopped)%T, (started)%T", isStopped, isStarted);
 }
 
 void ConnectionManagerCallbacks::onDisconnect(NimBLEServer *pServer, NimBLEConnInfo &connInfo, [[maybe_unused]] int reason)
 {
-    connectionCount = pServer->getConnectedCount();
+    const auto currentConnectionCount = pServer->getConnectedCount();
+    connectionCount.store(currentConnectionCount, std::memory_order_relaxed);
 
-    Log.verboseln("Device disconnected, handle: %d, remaining connections: %d", connInfo.getConnHandle(), connectionCount);
+    Log.verboseln("Device disconnected, handle: %d, remaining connections: %d", connInfo.getConnHandle(), currentConnectionCount);
 }
 
 unsigned char ConnectionManagerCallbacks::getConnectionCount() const
 {
-    return connectionCount;
+    return connectionCount.load(std::memory_order_relaxed);
 }

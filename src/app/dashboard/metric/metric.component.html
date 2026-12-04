@@ -1,0 +1,16 @@
+<mat-card class="justify-center">
+    <ng-content />
+    <div class="flex-col justify-center metric">
+        @if (icon() === undefined) {
+            <span class="title">
+                {{ title() }}
+            </span>
+        }
+        @if (icon()) {
+            <mat-icon matTooltipPosition="above" [matTooltip]="title() ?? ''">{{ icon() }}</mat-icon>
+        }
+        <div class="value">
+            <span> {{ value() }} </span> <span class="unit"> {{ unit() }} </span>
+        </div>
+    </div>
+</mat-card>

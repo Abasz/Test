@@ -1,0 +1,26 @@
+<h4 mat-dialog-title>Export Rower Profile</h4>
+<div mat-dialog-content>
+    <form [formRoot]="exportForm">
+        <mat-form-field>
+            <mat-label>Device Name</mat-label>
+            <input matInput [formField]="exportForm.deviceName" />
+            @if (exportForm.deviceName().invalid()) {
+                <mat-error>{{ exportForm.deviceName().errors()[0]?.message ?? "Invalid value" }}</mat-error>
+            }
+        </mat-form-field>
+
+        <mat-form-field>
+            <mat-label>Model Number</mat-label>
+            <input matInput [formField]="exportForm.modelNumber" />
+            @if (exportForm.modelNumber().invalid()) {
+                <mat-error>{{ exportForm.modelNumber().errors()[0]?.message ?? "Invalid value" }}</mat-error>
+            }
+        </mat-form-field>
+    </form>
+</div>
+<div mat-dialog-actions align="end">
+    <button type="button" matButton="elevated" [disabled]="exportForm().invalid()" (click)="onExport()">
+        Export
+    </button>
+    <button type="button" matButton="elevated" (click)="onCancel()">Cancel</button>
+</div>

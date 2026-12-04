@@ -1,0 +1,393 @@
+import { ComponentFixture } from "@angular/core/testing";
+import { MatSnackBarRef, TextOnlySnackBar } from "@angular/material/snack-bar";
+import { firstValueFrom, of } from "rxjs";
+import { beforeEach, describe, expect, it, vi } from "vitest";
+
+import { LogLevel } from "../../../common/ble.interfaces";
+
+import { SettingsDialogComponent } from "./settings-dialog.component";
+import {
+    createSettingsDialogTestBed,
+    ISettingsDialogTestBedResult,
+    markFieldDirty,
+    markGeneralFormDirty,
+    setDialogFormsState,
+} from "./settings-dialog.test.helpers";
+
+describe("SettingsDialogComponent", (): void => {
+    let component: SettingsDialogComponent;
+    let fixture: ComponentFixture<SettingsDialogComponent>;
+    let mockMatDialogRef: ISettingsDialogTestBedResult["mockMatDialogRef"];
+    let mockErgSettingsService: ISettingsDialogTestBedResult["mockErgSettingsService"];
+    let mockSnackBar: ISettingsDialogTestBedResult["mockSnackBar"];
+    let mockUtilsService: ISettingsDialogTestBedResult["mockUtilsService"];
+    let breakpointSubject: ISettingsDialogTestBedResult["breakpointSubject"];
+
+    beforeEach(async (): Promise<void> => {
+        // eslint-disable-next-line @typescript-eslint/typedef -- There is a bug in ESLint wanting type annotation on this but that results in invalid TS syntax
+        ({
+            fixture,
+            component,
+            mockMatDialogRef,
+            mockErgSettingsService,
+            mockSnackBar,
+            mockUtilsService,
+            breakpointSubject,
+        } = await createSettingsDialogTestBed());
+    });
+
+    describe("as part of the initialization and layout management", (): void => {
+        it("should be created", (): void => {
+            expect(component).toBeTruthy();
+        });
+
+        it("should set disableClose to true on initialization", (): void => {
+            expect(mockMatDialogRef.disableClose).toBe(true);
+        });
+
+        it("should have the correct dialog title", async (): Promise<void> => {
+            const titleElement = fixture.debugElement.nativeElement.querySelector("[mat-dialog-title]");
+            expect(titleElement.textContent.trim()).toBe("Settings");
+        });
+
+        it("should call MatDialogRef.updateSize when breakpoint changes", (): void => {
+            expect(mockMatDialogRef.updateSize).toHaveBeenCalled();
+        });
+
+        it("should call UtilsService.breakpointHelper on initialization", (): void => {
+            expect(mockUtilsService.breakpointHelper).toHaveBeenCalledWith([[599, "max"]]);
+        });
+
+        it("should have breakPoints$ observable", (): void => {
+            expect(component.breakPoints$).toBeDefined();
+        });
+
+        describe("handle responsive layout", (): void => {
+            it("when big screen", async (): Promise<void> => {
+                breakpointSubject.next({ maxW599: false });
+
+                const isSmallScreen = await firstValueFrom(component.breakPoints$);
+
+                expect(isSmallScreen).toBe(false);
+                expect(mockMatDialogRef.updateSize).toHaveBeenCalledWith("100%");
+            });
+
+            it("when small screen", async (): Promise<void> => {
+                breakpointSubject.next({ maxW599: true });
+
+                const isSmallScreen = await firstValueFrom(component.breakPoints$);
+
+                expect(isSmallScreen).toBe(true);
+                expect(mockMatDialogRef.updateSize).toHaveBeenCalledWith("95vw");
+            });
+        });
+
+        it("should receive correct data from MAT_DIALOG_DATA injection", (): void => {
+            expect(component.data).toBeDefined();
+            expect(component.data.rowerSettings).toBeDefined();
+            expect(component.data.rowerSettings.generalSettings).toBeDefined();
+            expect(component.data.rowerSettings.rowingSettings).toBeDefined();
+            expect(component.data.ergConnectionStatus).toBeDefined();
+            expect(component.data.deviceInfo).toBeDefined();
+
+            expect(component.data.ergConnectionStatus.deviceName).toBe("Test Device");
+            expect(component.data.deviceInfo.modelNumber).toBe("Test Model");
+        });
+    });
+
+    describe("dialog actions", (): void => {
+        it("should have proper buttons with correct state", async (): Promise<void> => {
+            const dialogActions = fixture.debugElement.nativeElement.querySelector("[mat-dialog-actions]");
+            const buttons = dialogActions.querySelectorAll("button");
+            expect(buttons).toHaveLength(2);
+
+            const saveButton = dialogActions.querySelector("button[ng-reflect-disabled]") || buttons[0];
+            const cancelButton = buttons[1];
+
+            expect(saveButton.textContent.trim()).toBe("Save");
+            expect(cancelButton.textContent.trim()).toBe("Cancel");
+
+            setDialogFormsState(component, false, false, false);
+            await fixture.whenStable();
+
+            expect(saveButton.disabled).toBe(true);
+
+            setDialogFormsState(component, true, true, false);
+            await fixture.whenStable();
+
+            expect(saveButton.disabled).toBe(false);
+        });
+
+        it("should call MatDialogRef.close() when closeDialog method is called with no dirty forms", (): void => {
+            setDialogFormsState(component, false, false);
+
+            component.handleDialogClose();
+
+            expect(mockMatDialogRef.close).toHaveBeenCalled();
+        });
+
+        it("should display MatSnackBar confirmation when forms are dirty on close", async (): Promise<void> => {
+            setDialogFormsState(component, true, true);
+
+            component.handleDialogClose();
+
+            expect(mockSnackBar.openFromComponent).toHaveBeenCalled();
+        });
+
+        it("should handle snackbar dismissal without action in close dialog", async (): Promise<void> => {
+            const mockSnackBarRef = {
+                onAction: vi.fn().mockReturnValue(of()),
+            };
+            vi.mocked(mockSnackBar.openFromComponent).mockReturnValue(
+                mockSnackBarRef as unknown as MatSnackBarRef<TextOnlySnackBar>,
+            );
+
+            setDialogFormsState(component, true, true);
+
+            component.handleDialogClose();
+
+            expect(mockSnackBar.openFromComponent).toHaveBeenCalled();
+            expect(mockSnackBarRef.onAction).toHaveBeenCalled();
+            expect(mockMatDialogRef.close).not.toHaveBeenCalled();
+        });
+
+        it("should respond to ESC keydown events properly", (): void => {
+            expect(mockMatDialogRef.keydownEvents).toHaveBeenCalled();
+        });
+
+        it("should handle ESC key with clean forms", (): void => {
+            setDialogFormsState(component, false, false);
+
+            component.handleDialogClose();
+
+            expect(mockMatDialogRef.close).toHaveBeenCalled();
+            expect(mockSnackBar.openFromComponent).not.toHaveBeenCalled();
+        });
+
+        it("should handle ESC key with dirty forms showing confirmation", (): void => {
+            setDialogFormsState(component, true, true);
+
+            component.handleDialogClose();
+
+            expect(mockSnackBar.openFromComponent).toHaveBeenCalled();
+            expect(mockMatDialogRef.close).not.toHaveBeenCalled();
+        });
+
+        it("should respond to backdrop click events properly", (): void => {
+            expect(mockMatDialogRef.backdropClick).toHaveBeenCalled();
+        });
+
+        it("should handle backdrop click with clean forms", (): void => {
+            setDialogFormsState(component, false, false);
+
+            component.handleDialogClose();
+
+            expect(mockMatDialogRef.close).toHaveBeenCalled();
+            expect(mockSnackBar.openFromComponent).not.toHaveBeenCalled();
+        });
+
+        it("should handle backdrop click with dirty forms showing confirmation", (): void => {
+            setDialogFormsState(component, true, false);
+
+            component.handleDialogClose();
+
+            expect(mockSnackBar.openFromComponent).toHaveBeenCalled();
+            expect(mockMatDialogRef.close).not.toHaveBeenCalled();
+        });
+
+        it("should handle display form dirty state in close confirmation", (): void => {
+            setDialogFormsState(component, false, false, false, true);
+
+            component.handleDialogClose();
+
+            expect(mockSnackBar.openFromComponent).toHaveBeenCalled();
+            expect(mockMatDialogRef.close).not.toHaveBeenCalled();
+        });
+
+        it("should show confirmation when only the layout slice is dirty", (): void => {
+            markFieldDirty(component.settingsForm.display.layout.landscape, { tiles: [] });
+
+            component.handleDialogClose();
+
+            expect(mockSnackBar.openFromComponent).toHaveBeenCalled();
+            expect(mockMatDialogRef.close).not.toHaveBeenCalled();
+        });
+    });
+
+    describe("form validation state", (): void => {
+        it("should be disabled when the general form is valid but clean", (): void => {
+            expect(component.settingsForm.general().valid()).toBe(true);
+            expect(component.settingsForm.general().dirty()).toBe(false);
+            expect(component.isSaveButtonEnabled()).toBe(false);
+        });
+
+        it("should be disabled on the general tab when only the rowing form is saveable", (): void => {
+            setDialogFormsState(component, false, true, false);
+            component.currentTabIndex.set(0);
+
+            expect(component.isSaveButtonEnabled()).toBe(false);
+
+            component.currentTabIndex.set(2);
+
+            expect(component.isSaveButtonEnabled()).toBe(true);
+        });
+
+        it("should be enabled when both forms are saveable", (): void => {
+            setDialogFormsState(component, true, true, false);
+
+            component.currentTabIndex.set(0);
+            expect(component.isSaveButtonEnabled()).toBe(true);
+
+            component.currentTabIndex.set(2);
+            expect(component.isSaveButtonEnabled()).toBe(true);
+        });
+
+        describe("when toggling validity", (): void => {
+            it("should reflect changes in general form validity", (): void => {
+                setDialogFormsState(component, true, true, false);
+                component.currentTabIndex.set(0);
+
+                expect(component.isSaveButtonEnabled()).toBe(true);
+
+                component.settingsForm.general.logLevel().value.set(10 as LogLevel);
+                expect(component.isSaveButtonEnabled()).toBe(false);
+
+                component.settingsForm.general.logLevel().value.set(LogLevel.Info);
+                expect(component.isSaveButtonEnabled()).toBe(true);
+            });
+
+            it("should reflect changes in rowing form validity", (): void => {
+                setDialogFormsState(component, true, true, false);
+                component.currentTabIndex.set(2);
+                const flywheelInertia = component.settingsForm.rowing.machineSettings.flywheelInertia;
+
+                flywheelInertia().value.set(200);
+                expect(component.isSaveButtonEnabled()).toBe(false);
+
+                flywheelInertia().value.set(0.06);
+                expect(component.isSaveButtonEnabled()).toBe(true);
+
+                flywheelInertia().value.set(200);
+                expect(component.isSaveButtonEnabled()).toBe(false);
+            });
+        });
+
+        it("should enable save button when switching tabs based on tab-specific conditions", (): void => {
+            setDialogFormsState(component, true, true, false);
+
+            // start on general tab - should be enabled
+            component.currentTabIndex.set(0);
+            expect(component.isSaveButtonEnabled()).toBe(true);
+
+            // switch to rowing tab - should still be enabled
+            component.currentTabIndex.set(2);
+            expect(component.isSaveButtonEnabled()).toBe(true);
+
+            // now with profile loaded but clean forms
+            setDialogFormsState(component, false, false, true);
+
+            // general tab with clean forms - should be disabled
+            component.currentTabIndex.set(0);
+            expect(component.isSaveButtonEnabled()).toBe(false);
+
+            // rowing tab with clean forms but profile loaded - should be enabled
+            component.currentTabIndex.set(2);
+            expect(component.isSaveButtonEnabled()).toBe(true);
+        });
+
+        it("should disable save button when general form is invalid even when dirty", (): void => {
+            markGeneralFormDirty(component);
+            markFieldDirty(component.settingsForm.general.logLevel, 10 as LogLevel);
+            component.currentTabIndex.set(0);
+            expect(component.isSaveButtonEnabled()).toBe(false);
+        });
+
+        it("should disable save button when rowing form is invalid even when dirty", (): void => {
+            markFieldDirty(component.settingsForm.rowing.machineSettings.flywheelInertia, 200);
+            component.currentTabIndex.set(2);
+            expect(component.isSaveButtonEnabled()).toBe(false);
+        });
+
+        it("should handle forms becoming pristine after being dirty", (): void => {
+            setDialogFormsState(component, true, true);
+            component.handleDialogClose();
+            expect(mockSnackBar.openFromComponent).toHaveBeenCalled();
+
+            vi.mocked(mockSnackBar.openFromComponent).mockClear();
+
+            setDialogFormsState(component, false, false);
+            component.handleDialogClose();
+            expect(mockSnackBar.openFromComponent).not.toHaveBeenCalled();
+            expect(mockMatDialogRef.close).toHaveBeenCalled();
+        });
+    });
+
+    describe("when rowing profile is loaded", (): void => {
+        it("should enable save button on rowing tab even if form is pristine", (): void => {
+            setDialogFormsState(component, false, false, true);
+            component.currentTabIndex.set(2);
+
+            expect(component.isSaveButtonEnabled()).toBe(true);
+        });
+
+        it("should disable save on rowing tab when the loaded profile is edited into an invalid value", (): void => {
+            setDialogFormsState(component, false, false, true);
+            component.currentTabIndex.set(2);
+
+            component.settingsForm.rowing.machineSettings.flywheelInertia().value.set(200);
+
+            expect(component.isSaveButtonEnabled()).toBe(false);
+        });
+
+        it("should not enable save button on general tab", (): void => {
+            setDialogFormsState(component, false, false, true);
+            component.currentTabIndex.set(0);
+
+            expect(component.isSaveButtonEnabled()).toBe(false);
+        });
+
+        it("should enable save button on display tab when only the layout slice is dirty", (): void => {
+            markFieldDirty(component.settingsForm.display.layout.landscape, { tiles: [] });
+
+            component.currentTabIndex.set(1);
+
+            expect(component.isSaveButtonEnabled()).toBe(true);
+        });
+
+        it("should ask for confirmation before closing", (): void => {
+            setDialogFormsState(component, false, false, true);
+
+            component.handleDialogClose();
+
+            expect(mockSnackBar.openFromComponent).toHaveBeenCalled();
+            expect(mockMatDialogRef.close).not.toHaveBeenCalled();
+        });
+
+        it("should keep the dialog open when the close confirmation is dismissed", async (): Promise<void> => {
+            vi.mocked(mockSnackBar.openFromComponent).mockReturnValue({
+                onAction: vi.fn().mockReturnValue(of()),
+            } as unknown as MatSnackBarRef<TextOnlySnackBar>);
+            setDialogFormsState(component, false, false, true);
+
+            await component.handleDialogClose();
+
+            expect(mockMatDialogRef.close).not.toHaveBeenCalled();
+        });
+
+        it("should save rowing settings even if not dirty", async (): Promise<void> => {
+            component.settingsForm.rowing.machineSettings.flywheelInertia().value.set(0.06);
+            component.isRowingProfileLoaded.set(true);
+
+            component.currentTabIndex.set(2);
+
+            await component.saveSettings();
+
+            expect(mockErgSettingsService.changeMachineSettings).toHaveBeenCalledWith(
+                expect.objectContaining({
+                    flywheelInertia: 0.06,
+                }),
+            );
+            expect(mockMatDialogRef.close).toHaveBeenCalled();
+        });
+    });
+});

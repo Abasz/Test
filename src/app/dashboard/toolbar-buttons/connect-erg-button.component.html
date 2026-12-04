@@ -1,0 +1,13 @@
+@if (isBleAvailable) {
+    <button
+        type="button"
+        [matTooltip]="buttonLabel()"
+        [attr.aria-label]="buttonLabel()"
+        (click)="ergoMonitorDiscovery()"
+        matIconButton
+    >
+        <mat-icon [class]="ergConnectionStatus().status === 'connecting' ? 'blink' : ''">{{
+            BleConnectionStatusIcons[ergConnectionStatus().status]
+        }}</mat-icon>
+    </button>
+}

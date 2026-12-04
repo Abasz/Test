@@ -1,0 +1,369 @@
+<form [formRoot]="fields()" class="tab-content">
+    <div class="profile-selector-grid">
+        <mat-form-field subscriptSizing="dynamic">
+            <mat-select [(value)]="selectedProfileKey" placeholder="Select Profile">
+                @for (profile of availableProfiles | keyvalue: profileCompareFn; track profile.key) {
+                    <mat-option [value]="profile.key">{{ profile.value.name }}</mat-option>
+                }
+            </mat-select>
+        </mat-form-field>
+        <button
+            matButton="elevated"
+            type="button"
+            [disabled]="!selectedProfileKey || !rowerSettings().generalSettings.isRuntimeSettingsEnabled"
+            (click)="loadProfile(selectedProfileKey)"
+        >
+            Apply Profile
+        </button>
+    </div>
+
+    <mat-accordion>
+        <mat-expansion-panel>
+            <mat-expansion-panel-header>
+                <mat-panel-title>Machine</mat-panel-title>
+                @if (!isSmallScreen()) {
+                    <mat-panel-description> Physical parameters of the rowing machine </mat-panel-description>
+                }
+            </mat-expansion-panel-header>
+            <div class="expansion-content">
+                <mat-form-field>
+                    <mat-label>Flywheel Inertia</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().machineSettings.flywheelInertia"
+                        type="number"
+                        step="0.01"
+                    />
+                    @if (fields().machineSettings.flywheelInertia().invalid()) {
+                        <mat-error>{{
+                            fields().machineSettings.flywheelInertia().errors()[0]?.message ?? "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <mat-form-field>
+                    <mat-label>Sprocket Radius</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().machineSettings.sprocketRadius"
+                        type="number"
+                        step="0.001"
+                    />
+                    @if (fields().machineSettings.sprocketRadius().invalid()) {
+                        <mat-error>{{
+                            fields().machineSettings.sprocketRadius().errors()[0]?.message ?? "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <mat-form-field class="sm-grid-span-2">
+                    <mat-label>Magic Constant</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().machineSettings.magicConstant"
+                        type="number"
+                        step="0.01"
+                    />
+                    @if (fields().machineSettings.magicConstant().invalid()) {
+                        <mat-error>{{
+                            fields().machineSettings.magicConstant().errors()[0]?.message ?? "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <div class="slider-container">
+                    <span
+                        >Impulses Per Revolution ({{
+                            fields().machineSettings.impulsePerRevolution().value()
+                        }}):</span
+                    >
+                    <mat-slider min="1" max="12" step="1" discrete>
+                        <input matSliderThumb [formField]="fields().machineSettings.impulsePerRevolution" />
+                    </mat-slider>
+                </div>
+            </div>
+        </mat-expansion-panel>
+
+        <mat-expansion-panel>
+            <mat-expansion-panel-header>
+                <mat-panel-title>Sensor Signal</mat-panel-title>
+                @if (!isSmallScreen()) {
+                    <mat-panel-description>
+                        Configuration for sensor signal processing
+                    </mat-panel-description>
+                }
+            </mat-expansion-panel-header>
+            <div class="expansion-content">
+                <div
+                    class="slider-container"
+                    matTooltip="Minimum value depends on drag factor recovery period"
+                    [matTooltipDisabled]="!isRecoveryPeriodAtDebounceLimit()"
+                >
+                    <span
+                        >Rotation Debounce ({{
+                            fields().sensorSignalSettings.rotationDebounceTime().value()
+                        }}
+                        ms):</span
+                    >
+                    <mat-slider
+                        [min]="fields().dragFactorSettings.maxDragFactorRecoveryPeriod().value()"
+                        max="50"
+                        step="1"
+                        discrete
+                    >
+                        <input
+                            matSliderThumb
+                            [formField]="fields().sensorSignalSettings.rotationDebounceTime"
+                        />
+                    </mat-slider>
+                </div>
+
+                <div class="slider-container">
+                    <span
+                        >Rowing Stop Threshold ({{
+                            fields().sensorSignalSettings.rowingStoppedThreshold().value()
+                        }}
+                        sec):</span
+                    >
+                    <mat-slider min="4" max="20" step="1" discrete>
+                        <input
+                            matSliderThumb
+                            [formField]="fields().sensorSignalSettings.rowingStoppedThreshold"
+                        />
+                    </mat-slider>
+                </div>
+            </div>
+        </mat-expansion-panel>
+
+        <mat-expansion-panel>
+            <mat-expansion-panel-header>
+                <mat-panel-title>Drag Factor</mat-panel-title>
+                @if (!isSmallScreen()) {
+                    <mat-panel-description> Parameters for drag factor calculation </mat-panel-description>
+                }
+            </mat-expansion-panel-header>
+            <div class="expansion-content">
+                <mat-form-field>
+                    <mat-label>Drag Factor Lower Threshold</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().dragFactorSettings.dragFactorLowerThreshold"
+                        type="number"
+                    />
+                    @if (fields().dragFactorSettings.dragFactorLowerThreshold().invalid()) {
+                        <mat-error>{{
+                            fields().dragFactorSettings.dragFactorLowerThreshold().errors()[0]?.message ??
+                                "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <mat-form-field>
+                    <mat-label>Drag Factor Upper Threshold</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().dragFactorSettings.dragFactorUpperThreshold"
+                        type="number"
+                    />
+                    @if (fields().dragFactorSettings.dragFactorUpperThreshold().invalid()) {
+                        <mat-error>{{
+                            fields().dragFactorSettings.dragFactorUpperThreshold().errors()[0]?.message ??
+                                "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <div
+                    class="slider-container"
+                    matTooltip="Maximum value depends on the rotation debounce time"
+                    [matTooltipDisabled]="!isRecoveryPeriodAtDebounceLimit()"
+                >
+                    <span
+                        >Drag Factor Period ({{
+                            fields().dragFactorSettings.maxDragFactorRecoveryPeriod().value()
+                        }}
+                        sec):</span
+                    >
+                    <mat-slider
+                        min="1"
+                        [max]="fields().sensorSignalSettings.rotationDebounceTime().value()"
+                        step="1"
+                        discrete
+                    >
+                        <input
+                            matSliderThumb
+                            [formField]="fields().dragFactorSettings.maxDragFactorRecoveryPeriod"
+                        />
+                    </mat-slider>
+                    @if (recoveryDatapointsError(); as error) {
+                        <mat-error>{{ error.message }}</mat-error>
+                    }
+                </div>
+
+                <div class="slider-container">
+                    <span
+                        >Drag Coefficients Array Size ({{
+                            fields().dragFactorSettings.dragCoefficientsArrayLength().value()
+                        }}):</span
+                    >
+                    <mat-slider min="1" max="15" step="1" discrete>
+                        <input
+                            matSliderThumb
+                            [formField]="fields().dragFactorSettings.dragCoefficientsArrayLength"
+                        />
+                    </mat-slider>
+                </div>
+
+                <div class="slider-container gt-sm-grid-span-2">
+                    <span
+                        >Goodness of Fit Threshold ({{
+                            fields().dragFactorSettings.goodnessOfFitThreshold().value() | percent: "1.0-0"
+                        }}):</span
+                    >
+                    <mat-slider
+                        min="0"
+                        [max]="254 / 255"
+                        [step]="1 / 255"
+                        discrete
+                        [displayWith]="formatPercent"
+                    >
+                        <input
+                            matSliderThumb
+                            [formField]="fields().dragFactorSettings.goodnessOfFitThreshold"
+                        />
+                    </mat-slider>
+                </div>
+            </div>
+        </mat-expansion-panel>
+
+        <mat-expansion-panel>
+            <mat-expansion-panel-header>
+                <mat-panel-title>Stroke Detection</mat-panel-title>
+                @if (!isSmallScreen()) {
+                    <mat-panel-description> Parameters for stroke detection algorithm </mat-panel-description>
+                }
+            </mat-expansion-panel-header>
+            <div class="expansion-content">
+                <mat-form-field>
+                    <mat-label>Stroke Detection Type</mat-label>
+                    <mat-select [formField]="fields().strokeDetectionSettings.strokeDetectionType">
+                        @for (type of StrokeDetectionType | enumToArray; track $index) {
+                            <mat-option [value]="type.key">{{ type.value }}</mat-option>
+                        }
+                    </mat-select>
+                </mat-form-field>
+
+                <div class="slider-container impulse-array">
+                    <span
+                        >Impulse Data Array Size ({{
+                            fields().strokeDetectionSettings.impulseDataArrayLength().value()
+                        }}):</span
+                    >
+                    <mat-slider
+                        min="1"
+                        [max]="rowerSettings().generalSettings.isCompiledWithDouble ? 15 : 18"
+                        step="1"
+                        discrete
+                    >
+                        <input
+                            matSliderThumb
+                            [formField]="fields().strokeDetectionSettings.impulseDataArrayLength"
+                        />
+                    </mat-slider>
+                </div>
+
+                <mat-form-field>
+                    <mat-label>Minimum Powered Torque</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().strokeDetectionSettings.minimumPoweredTorque"
+                        type="number"
+                        step="0.01"
+                    />
+                    @if (fields().strokeDetectionSettings.minimumPoweredTorque().invalid()) {
+                        <mat-error>{{
+                            fields().strokeDetectionSettings.minimumPoweredTorque().errors()[0]?.message ??
+                                "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <mat-form-field>
+                    <mat-label>Minimum Drag Torque</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().strokeDetectionSettings.minimumDragTorque"
+                        type="number"
+                        step="0.01"
+                    />
+                    @if (fields().strokeDetectionSettings.minimumDragTorque().invalid()) {
+                        <mat-error>{{
+                            fields().strokeDetectionSettings.minimumDragTorque().errors()[0]?.message ??
+                                "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <mat-form-field>
+                    <mat-label>Minimum Recovery Slope</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().strokeDetectionSettings.minimumRecoverySlope"
+                        type="number"
+                        step="0.01"
+                    />
+                    @if (fields().strokeDetectionSettings.minimumRecoverySlope().invalid()) {
+                        <mat-error>{{
+                            fields().strokeDetectionSettings.minimumRecoverySlope().errors()[0]?.message ??
+                                "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <mat-form-field>
+                    <mat-label>Minimum Recovery Time</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().strokeDetectionSettings.minimumRecoveryTime"
+                        type="number"
+                    />
+                    @if (fields().strokeDetectionSettings.minimumRecoveryTime().invalid()) {
+                        <mat-error>{{
+                            fields().strokeDetectionSettings.minimumRecoveryTime().errors()[0]?.message ??
+                                "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <mat-form-field>
+                    <mat-label>Minimum Drive Time</mat-label>
+                    <input
+                        matInput
+                        [formField]="fields().strokeDetectionSettings.minimumDriveTime"
+                        type="number"
+                    />
+                    @if (fields().strokeDetectionSettings.minimumDriveTime().invalid()) {
+                        <mat-error>{{
+                            fields().strokeDetectionSettings.minimumDriveTime().errors()[0]?.message ??
+                                "Invalid value"
+                        }}</mat-error>
+                    }
+                </mat-form-field>
+
+                <div class="slider-container gt-sm-grid-span-2">
+                    <span
+                        >Drive Handle Forces Size ({{
+                            fields().strokeDetectionSettings.driveHandleForcesMaxCapacity().value()
+                        }}):</span
+                    >
+                    <mat-slider min="0" max="255" step="1" discrete>
+                        <input
+                            matSliderThumb
+                            [formField]="fields().strokeDetectionSettings.driveHandleForcesMaxCapacity"
+                        />
+                    </mat-slider>
+                </div>
+            </div>
+        </mat-expansion-panel>
+    </mat-accordion>
+</form>

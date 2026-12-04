@@ -1,0 +1,15 @@
+@if (isBleAvailable) {
+    @if (heartRateMonitorMode() !== "off") {
+        <button
+            type="button"
+            [matTooltip]="buttonLabel()"
+            [attr.aria-label]="buttonLabel()"
+            (click)="heartRateMonitorDiscovery()"
+            matIconButton
+        >
+            <mat-icon [class]="hrConnectionStatus().status === 'connecting' ? 'blink' : ''">{{
+                hrConnectionStatus().status === "disconnected" ? "favorite" : "ecg_heart"
+            }}</mat-icon>
+        </button>
+    }
+}

@@ -1,0 +1,7269 @@
+Running external file: /home/abayp/Adat/Documents/Visual Studio/www/esp-rowing-monitor/test/calibration/kayakFirst/open-fast-50-test.txt
+deltaTime: 37696121
+37696121.00,37696121.00
+deltaTime: 163071
+163071.00,163071.00
+deltaTime: 84941
+84941.00,84941.00
+deltaTime: 66699
+66699.00,66699.00
+deltaTime: 56447
+56447.00,56447.00
+deltaTime: 50048
+50048.00,50048.00
+deltaTime: 45667
+45667.00,45667.00
+deltaTime: 42043
+42043.00,42043.00
+deltaTime: 39155
+39155.00,39155.00
+deltaTime: 36988
+36988.00,36988.00
+deltaTime: 35046
+35046.00,35046.00
+deltaTime: 33654
+33654.00,33654.00
+deltaTime: 32580
+32580.00,32580.00
+deltaTime: 31525
+31525.00,31525.00
+deltaTime: 31027
+31027.00,31027.00
+deltaTime: 30904
+30904.00,30904.00
+deltaTime: 30783
+30783.00,30783.00
+deltaTime: 30973
+30973.00,30973.00
+deltaTime: 31325
+31325.00,31325.00
+deltaTime: 31397
+31397.00,31397.00
+deltaTime: 31630
+31630.00,31630.00
+deltaTime: 31987
+31987.00,31987.00
+deltaTime: 1
+handleForces: [0.820893,0.820893,29.760674,43.544380,64.341805,83.719666,83.435860,83.143494,81.926804,80.190079,77.212479,73.299240,67.129166,57.367722,45.612560,32.808556,20.138170]
+driveDuration: 0.596732
+recoveryDuration: 0.000000
+dragFactor: 0
+power: 0
+deltaTime: 32110
+32110.00,32110.00
+deltaTime: 32386
+32386.00,32386.00
+deltaTime: 32479
+32479.00,32479.00
+deltaTime: 31711
+31711.00,31711.00
+deltaTime: 30625
+30625.00,30625.00
+deltaTime: 29399
+29399.00,29399.00
+distance: 1.598347
+revCount: 160
+deltaTime: 28089
+28089.00,28092.57
+distance: 1.664944
+revCount: 166
+deltaTime: 27105
+27105.00,27109.94
+distance: 1.731542
+revCount: 173
+deltaTime: 26308
+26308.00,26299.86
+distance: 1.798140
+revCount: 180
+deltaTime: 25355
+25355.00,25358.22
+distance: 1.864738
+revCount: 186
+deltaTime: 24588
+24588.00,24592.48
+distance: 1.931335
+revCount: 193
+deltaTime: 24009
+24009.00,24001.57
+distance: 1.997933
+revCount: 200
+deltaTime: 23384
+23384.00,23386.97
+distance: 2.064531
+revCount: 206
+deltaTime: 22915
+22915.00,22919.17
+distance: 2.131129
+revCount: 213
+deltaTime: 22583
+22583.00,22576.02
+distance: 2.197727
+revCount: 220
+deltaTime: 22131
+22131.00,22133.81
+distance: 2.264324
+revCount: 226
+deltaTime: 21922
+21922.00,21925.99
+distance: 2.330922
+revCount: 233
+deltaTime: 21970
+21970.00,21963.21
+distance: 2.397520
+revCount: 240
+deltaTime: 21965
+21965.00,21967.79
+distance: 2.464118
+revCount: 246
+deltaTime: 22118
+22118.00,22122.03
+distance: 2.530715
+revCount: 253
+deltaTime: 22322
+22322.00,22315.10
+distance: 2.597313
+revCount: 260
+deltaTime: 22383
+22383.00,22385.85
+distance: 2.663911
+revCount: 266
+deltaTime: 22536
+22536.00,22540.11
+distance: 2.730509
+revCount: 273
+deltaTime: 22763
+22763.00,22755.96
+distance: 2.797106
+revCount: 280
+deltaTime: 22818
+22818.00,22820.90
+distance: 2.863704
+revCount: 286
+deltaTime: 22968
+22968.00,22972.18
+distance: 2.930302
+revCount: 293
+deltaTime: 23210
+23210.00,23202.82
+distance: 2.996900
+revCount: 300
+deltaTime: 23254
+23254.00,23256.96
+deltaTime: 2
+handleForces: [4.999684,33.897675,52.345730,70.987755,88.778008,102.556587,110.701530,114.176636,114.224335,113.121933,110.638535,106.764580,100.718941,90.129395,76.369148,61.134602,45.783421,30.766954,17.500290,9.565684,5.408908]
+distance: 3.063498
+revCount: 306
+driveDuration: 0.516687
+recoveryDuration: 0.188710
+dragFactor: 88
+power: 20
+deltaTime: 23367
+23367.00,23371.26
+distance: 3.130095
+revCount: 313
+deltaTime: 23248
+23248.00,23240.81
+distance: 3.196693
+revCount: 320
+deltaTime: 22759
+22759.00,22761.89
+distance: 3.263291
+revCount: 326
+deltaTime: 22348
+22348.00,22352.07
+distance: 3.329889
+revCount: 333
+deltaTime: 22020
+22020.00,22013.19
+distance: 3.396486
+revCount: 340
+deltaTime: 21496
+21496.00,21498.73
+distance: 3.463084
+revCount: 346
+deltaTime: 21152
+21152.00,21155.85
+distance: 3.529682
+revCount: 353
+deltaTime: 20901
+20901.00,20894.54
+distance: 3.596280
+revCount: 360
+deltaTime: 20474
+20474.00,20476.60
+distance: 3.662878
+revCount: 366
+deltaTime: 20196
+20196.00,20199.68
+distance: 3.729475
+revCount: 373
+deltaTime: 19997
+19997.00,19990.82
+distance: 3.796073
+revCount: 380
+deltaTime: 19630
+19630.00,19632.50
+distance: 3.862671
+revCount: 386
+deltaTime: 19420
+19420.00,19423.54
+distance: 3.929269
+revCount: 393
+deltaTime: 19319
+19319.00,19313.03
+distance: 3.995866
+revCount: 400
+deltaTime: 19092
+19092.00,19094.43
+distance: 4.062464
+revCount: 406
+deltaTime: 19035
+19035.00,19038.47
+distance: 4.129062
+revCount: 413
+deltaTime: 19119
+19119.00,19113.09
+distance: 4.195660
+revCount: 420
+deltaTime: 19116
+19116.00,19118.43
+distance: 4.262257
+revCount: 426
+deltaTime: 19246
+19246.00,19249.51
+distance: 4.328855
+revCount: 433
+deltaTime: 19422
+19422.00,19415.99
+distance: 4.395453
+revCount: 440
+deltaTime: 19468
+19468.00,19470.47
+distance: 4.462051
+revCount: 446
+deltaTime: 19598
+19598.00,19601.57
+distance: 4.528649
+revCount: 453
+deltaTime: 19790
+19790.00,19783.88
+distance: 4.595246
+revCount: 460
+deltaTime: 19843
+19843.00,19845.52
+distance: 4.661844
+revCount: 466
+deltaTime: 19969
+19969.00,19972.64
+distance: 4.728442
+revCount: 473
+deltaTime: 20164
+20164.00,20157.76
+distance: 4.795040
+revCount: 480
+deltaTime: 20198
+20198.00,20200.57
+distance: 4.861637
+revCount: 486
+deltaTime: 20337
+20337.00,20340.70
+distance: 4.928235
+revCount: 493
+deltaTime: 20538
+20538.00,20531.65
+distance: 4.994833
+revCount: 499
+deltaTime: 20570
+20570.00,20572.61
+distance: 5.061431
+revCount: 506
+deltaTime: 20710
+20710.00,20713.77
+distance: 5.128029
+revCount: 513
+deltaTime: 20835
+20835.00,20828.56
+distance: 5.194626
+revCount: 519
+deltaTime: 20630
+20630.00,20632.62
+distance: 5.261224
+revCount: 526
+deltaTime: 20380
+20380.00,20383.71
+deltaTime: 3
+handleForces: [21.225430,35.764336,51.963455,68.630997,83.831360,96.156044,101.445045,103.338478,103.836578,103.323555,102.566612,99.964996,96.470535,91.196686,81.136658,69.224937,55.578876,42.092304,29.308321,18.202431,11.810402,7.686756,5.488377,4.929889,4.832002,4.739147,4.799632,4.743840,5.367898]
+distance: 5.327822
+revCount: 533
+driveDuration: 0.580634
+recoveryDuration: 0.113737
+dragFactor: 88
+power: 64
+deltaTime: 20118
+20118.00,20111.78
+distance: 5.394420
+revCount: 539
+deltaTime: 19707
+19707.00,19709.51
+distance: 5.461017
+revCount: 546
+deltaTime: 19421
+19421.00,19424.54
+distance: 5.527615
+revCount: 553
+deltaTime: 19180
+19180.00,19174.07
+distance: 5.594213
+revCount: 559
+deltaTime: 18799
+18799.00,18801.39
+distance: 5.660811
+revCount: 566
+deltaTime: 18543
+18543.00,18546.38
+distance: 5.727408
+revCount: 573
+deltaTime: 18354
+18354.00,18348.32
+distance: 5.794006
+revCount: 579
+deltaTime: 18055
+18055.00,18057.30
+distance: 5.860604
+revCount: 586
+deltaTime: 17881
+17881.00,17884.26
+distance: 5.927202
+revCount: 593
+deltaTime: 17802
+17802.00,17796.49
+distance: 5.993800
+revCount: 599
+deltaTime: 17627
+17627.00,17629.24
+distance: 6.060397
+revCount: 606
+deltaTime: 17594
+17594.00,17597.20
+distance: 6.126995
+revCount: 613
+deltaTime: 17673
+17673.00,17667.53
+distance: 6.193593
+revCount: 619
+deltaTime: 17638
+17638.00,17640.24
+distance: 6.260191
+revCount: 626
+deltaTime: 17737
+17737.00,17740.23
+distance: 6.326788
+revCount: 633
+deltaTime: 17895
+17895.00,17889.47
+distance: 6.393386
+revCount: 639
+deltaTime: 17905
+17905.00,17907.28
+deltaTime: 4
+handleForces: [58.951309,70.975716,76.874817,80.069397,79.499786,77.952980,73.132759,66.439049,57.841919,45.018223,31.259989]
+distance: 6.459984
+revCount: 646
+driveDuration: 0.196154
+recoveryDuration: 0.115765
+dragFactor: 88
+power: 103
+deltaTime: 18017
+18017.00,18020.28
+distance: 6.526582
+revCount: 653
+deltaTime: 18204
+18204.00,18198.37
+distance: 6.593180
+revCount: 659
+deltaTime: 18235
+18235.00,18237.32
+distance: 6.659777
+revCount: 666
+deltaTime: 18346
+18346.00,18349.34
+distance: 6.726375
+revCount: 673
+deltaTime: 18518
+18518.00,18512.27
+distance: 6.792973
+revCount: 679
+deltaTime: 18569
+18569.00,18571.36
+distance: 6.859571
+revCount: 686
+deltaTime: 18700
+18700.00,18703.41
+distance: 6.926168
+revCount: 693
+deltaTime: 18871
+18871.00,18865.16
+distance: 6.992766
+revCount: 699
+deltaTime: 18912
+18912.00,18914.40
+distance: 7.059364
+revCount: 706
+deltaTime: 19030
+19030.00,19033.47
+distance: 7.125962
+revCount: 713
+deltaTime: 19029
+19029.00,19023.11
+distance: 7.192559
+revCount: 719
+deltaTime: 18747
+18747.00,18749.38
+distance: 7.259157
+revCount: 726
+deltaTime: 18555
+18555.00,18558.38
+distance: 7.325755
+revCount: 733
+deltaTime: 18406
+18406.00,18400.31
+distance: 7.392353
+revCount: 739
+deltaTime: 18106
+18106.00,18108.30
+distance: 7.367765
+revCount: 737
+deltaTime: 17925
+17925.00,17934.80
+distance: 7.428284
+revCount: 743
+deltaTime: 17794
+17794.00,17774.60
+distance: 7.488803
+revCount: 749
+deltaTime: 17520
+17520.00,17528.91
+distance: 7.549322
+revCount: 755
+deltaTime: 17367
+17367.00,17377.11
+distance: 7.609840
+revCount: 761
+deltaTime: 17255
+17255.00,17236.18
+distance: 7.670359
+revCount: 767
+deltaTime: 17034
+17034.00,17042.66
+distance: 7.730878
+revCount: 773
+deltaTime: 16941
+16941.00,16950.86
+distance: 7.791397
+revCount: 779
+deltaTime: 16897
+16897.00,16878.57
+distance: 7.851915
+revCount: 785
+deltaTime: 16761
+16761.00,16769.52
+distance: 7.912434
+revCount: 791
+deltaTime: 16734
+16734.00,16743.74
+distance: 7.972953
+revCount: 797
+deltaTime: 16842
+16842.00,16823.63
+distance: 8.033472
+revCount: 803
+deltaTime: 16859
+16859.00,16867.57
+distance: 8.093990
+revCount: 809
+deltaTime: 16972
+16972.00,16981.88
+distance: 8.154509
+revCount: 815
+deltaTime: 17137
+17137.00,17118.31
+distance: 8.215028
+revCount: 822
+deltaTime: 17150
+17150.00,17158.72
+distance: 8.275547
+revCount: 828
+deltaTime: 17281
+17281.00,17291.06
+distance: 8.336065
+revCount: 834
+deltaTime: 17444
+17444.00,17424.98
+distance: 8.396584
+revCount: 840
+deltaTime: 17457
+17457.00,17465.87
+deltaTime: 5
+handleForces: [15.191911,61.809326,77.334679,90.568184,96.265289,98.812294,99.437080,99.031235,97.623062,93.685295,88.927498,82.311104,71.089493,57.949627,43.621193,30.386301,17.769827]
+distance: 8.457103
+revCount: 846
+driveDuration: 0.309358
+recoveryDuration: 0.278240
+dragFactor: 66
+power: 100
+deltaTime: 17580
+17580.00,17590.24
+distance: 8.517622
+revCount: 852
+deltaTime: 17760
+17760.00,17740.63
+distance: 8.578140
+revCount: 858
+deltaTime: 17777
+17777.00,17786.04
+distance: 8.638659
+revCount: 864
+deltaTime: 17893
+17893.00,17903.42
+distance: 8.699178
+revCount: 870
+deltaTime: 18085
+18085.00,18065.28
+distance: 8.759697
+revCount: 876
+deltaTime: 18095
+18095.00,18104.20
+distance: 8.820215
+revCount: 882
+deltaTime: 18225
+18225.00,18235.61
+distance: 8.880734
+revCount: 888
+deltaTime: 18376
+18376.00,18355.96
+distance: 8.941253
+revCount: 894
+deltaTime: 18261
+18261.00,18270.28
+distance: 9.001772
+revCount: 900
+deltaTime: 18136
+18136.00,18146.56
+distance: 9.062290
+revCount: 906
+deltaTime: 18010
+18010.00,17990.36
+distance: 9.140999
+revCount: 914
+deltaTime: 17742
+17742.00,17758.73
+distance: 9.203171
+revCount: 920
+deltaTime: 17551
+17551.00,17565.53
+distance: 9.265343
+revCount: 927
+deltaTime: 17409
+17409.00,17378.17
+distance: 9.327516
+revCount: 933
+deltaTime: 17135
+17135.00,17151.16
+distance: 9.389688
+revCount: 939
+deltaTime: 16940
+16940.00,16954.02
+distance: 9.451860
+revCount: 945
+deltaTime: 16816
+16816.00,16786.22
+distance: 9.514033
+revCount: 951
+deltaTime: 16572
+16572.00,16587.63
+distance: 9.576205
+revCount: 958
+deltaTime: 16475
+16475.00,16488.64
+distance: 9.638377
+revCount: 964
+deltaTime: 16438
+16438.00,16408.89
+distance: 9.700550
+revCount: 970
+deltaTime: 16328
+16328.00,16343.40
+distance: 9.762722
+revCount: 976
+deltaTime: 16310
+16310.00,16323.50
+distance: 9.824895
+revCount: 982
+deltaTime: 16403
+16403.00,16373.95
+distance: 9.887067
+revCount: 989
+deltaTime: 16384
+16384.00,16399.45
+distance: 9.949239
+revCount: 995
+deltaTime: 16487
+16487.00,16500.65
+distance: 10.011412
+revCount: 1001
+deltaTime: 16643
+16643.00,16613.53
+distance: 10.073584
+revCount: 1007
+deltaTime: 16671
+16671.00,16686.72
+distance: 10.135756
+revCount: 1014
+deltaTime: 16779
+16779.00,16792.89
+distance: 10.197929
+revCount: 1020
+deltaTime: 16936
+16936.00,16906.01
+distance: 10.260101
+revCount: 1026
+deltaTime: 16969
+16969.00,16985.00
+distance: 10.322273
+revCount: 1032
+deltaTime: 17072
+17072.00,17086.13
+distance: 10.384446
+revCount: 1038
+deltaTime: 17237
+17237.00,17206.47
+deltaTime: 6
+handleForces: [2.989483,13.969653,30.270992,47.318245,65.144333,82.132820,96.581848,105.360344,111.454201,113.677727,113.330307,108.979797,102.280128,92.927895,79.826973,65.407379,50.399982,37.080120,24.537470,14.305078,7.735186]
+distance: 10.446618
+revCount: 1045
+driveDuration: 0.353287
+recoveryDuration: 0.198184
+dragFactor: 72
+power: 123
+deltaTime: 17268
+17268.00,17284.29
+distance: 10.508790
+revCount: 1051
+deltaTime: 17374
+17374.00,17388.38
+distance: 10.570963
+revCount: 1057
+deltaTime: 17550
+17550.00,17518.92
+distance: 10.633135
+revCount: 1063
+deltaTime: 17585
+17585.00,17601.59
+distance: 10.695307
+revCount: 1070
+deltaTime: 17694
+17694.00,17708.65
+distance: 10.757480
+revCount: 1076
+deltaTime: 17858
+17858.00,17826.37
+distance: 10.819652
+revCount: 1082
+deltaTime: 17745
+17745.00,17761.74
+distance: 10.881825
+revCount: 1088
+deltaTime: 17626
+17626.00,17640.59
+distance: 10.943997
+revCount: 1094
+deltaTime: 17524
+17524.00,17492.97
+distance: 11.005038
+revCount: 1101
+deltaTime: 17287
+17287.00,17305.49
+distance: 11.067085
+revCount: 1107
+deltaTime: 17133
+17133.00,17148.32
+distance: 11.129132
+revCount: 1113
+deltaTime: 17040
+17040.00,17006.54
+distance: 11.191178
+revCount: 1119
+deltaTime: 16779
+16779.00,16796.95
+distance: 11.253225
+revCount: 1125
+deltaTime: 16661
+16661.00,16675.89
+distance: 11.315272
+revCount: 1132
+deltaTime: 16567
+16567.00,16534.47
+distance: 11.377319
+revCount: 1138
+deltaTime: 16342
+16342.00,16359.48
+distance: 11.439365
+revCount: 1144
+deltaTime: 16233
+16233.00,16247.51
+distance: 11.501412
+revCount: 1150
+deltaTime: 16205
+16205.00,16173.18
+distance: 11.563459
+revCount: 1156
+deltaTime: 16059
+16059.00,16076.18
+distance: 11.625505
+revCount: 1163
+deltaTime: 16018
+16018.00,16032.32
+distance: 11.687552
+revCount: 1169
+deltaTime: 16026
+16026.00,15994.53
+distance: 11.749599
+revCount: 1175
+deltaTime: 15989
+15989.00,16006.10
+distance: 11.811645
+revCount: 1181
+deltaTime: 16050
+16050.00,16064.35
+distance: 11.873692
+revCount: 1187
+deltaTime: 16209
+16209.00,16177.17
+distance: 11.935739
+revCount: 1194
+deltaTime: 16229
+16229.00,16246.36
+distance: 11.997786
+revCount: 1200
+deltaTime: 16342
+16342.00,16356.61
+distance: 12.059832
+revCount: 1206
+deltaTime: 16487
+16487.00,16454.62
+distance: 12.121879
+revCount: 1212
+deltaTime: 16528
+16528.00,16545.68
+distance: 12.183926
+revCount: 1218
+deltaTime: 16625
+16625.00,16639.86
+distance: 12.245972
+revCount: 1225
+deltaTime: 16788
+16788.00,16755.03
+deltaTime: 7
+handleForces: [5.857129,16.649860,30.514723,46.847637,63.592422,79.854187,92.448647,98.928062,102.407463,103.451599,104.241478,102.067238,98.678009,94.231171,87.389999,78.390694,65.852226,52.498676,39.205791,26.328012,15.486806]
+distance: 12.308019
+revCount: 1231
+driveDuration: 0.345587
+recoveryDuration: 0.158218
+dragFactor: 72
+power: 133
+deltaTime: 16806
+16806.00,16823.98
+distance: 12.370066
+revCount: 1237
+deltaTime: 16916
+16916.00,16931.12
+distance: 12.432113
+revCount: 1243
+deltaTime: 17091
+17091.00,17057.44
+distance: 12.494159
+revCount: 1249
+deltaTime: 17109
+17109.00,17127.30
+distance: 12.556206
+revCount: 1256
+deltaTime: 17230
+17230.00,17245.40
+distance: 12.618253
+revCount: 1262
+deltaTime: 17402
+17402.00,17367.83
+distance: 12.680299
+revCount: 1268
+deltaTime: 17418
+17418.00,17436.63
+distance: 12.742346
+revCount: 1274
+deltaTime: 17550
+17550.00,17565.69
+distance: 12.804393
+revCount: 1280
+deltaTime: 17669
+17669.00,17634.30
+distance: 12.866439
+revCount: 1287
+deltaTime: 17525
+17525.00,17543.75
+distance: 12.928486
+revCount: 1293
+deltaTime: 17400
+17400.00,17415.55
+distance: 12.990533
+revCount: 1299
+deltaTime: 17298
+17298.00,17264.03
+distance: 13.052685
+revCount: 1305
+deltaTime: 17038
+17038.00,17057.89
+distance: 13.114741
+revCount: 1311
+deltaTime: 16892
+16892.00,16907.63
+distance: 13.176796
+revCount: 1318
+deltaTime: 16765
+16765.00,16729.66
+distance: 13.238852
+revCount: 1324
+deltaTime: 16527
+16527.00,16546.55
+distance: 13.300908
+revCount: 1330
+deltaTime: 16365
+16365.00,16380.14
+distance: 13.362963
+revCount: 1336
+deltaTime: 16243
+16243.00,16208.76
+distance: 13.425019
+revCount: 1343
+deltaTime: 16039
+16039.00,16057.97
+distance: 13.487074
+revCount: 1349
+deltaTime: 15967
+15967.00,15981.77
+distance: 13.549130
+revCount: 1355
+deltaTime: 15978
+15978.00,15944.32
+distance: 13.611185
+revCount: 1361
+deltaTime: 15933
+15933.00,15951.84
+distance: 13.673241
+revCount: 1367
+deltaTime: 15940
+15940.00,15954.75
+distance: 13.735296
+revCount: 1374
+deltaTime: 16061
+16061.00,16027.14
+distance: 13.797352
+revCount: 1380
+deltaTime: 16053
+16053.00,16071.99
+distance: 13.859407
+revCount: 1386
+deltaTime: 16148
+16148.00,16162.94
+distance: 13.921463
+revCount: 1392
+deltaTime: 16312
+16312.00,16277.61
+distance: 13.983518
+revCount: 1398
+deltaTime: 16321
+16321.00,16340.30
+distance: 14.045574
+revCount: 1405
+deltaTime: 16433
+16433.00,16448.21
+distance: 14.107629
+revCount: 1411
+deltaTime: 16582
+16582.00,16547.05
+distance: 14.169685
+revCount: 1417
+deltaTime: 16622
+16622.00,16641.66
+distance: 14.231740
+revCount: 1423
+deltaTime: 16718
+16718.00,16733.47
+deltaTime: 8
+handleForces: [8.148338,20.669607,35.697617,53.149548,71.010391,88.046715,100.559486,107.922234,112.583145,114.483292,112.751511,106.377602,96.527245,84.089729,69.110893,53.125244,38.511909,27.034279,18.016464,10.983195]
+distance: 14.293796
+revCount: 1429
+driveDuration: 0.326960
+recoveryDuration: 0.207407
+dragFactor: 72
+power: 140
+deltaTime: 16883
+16883.00,16847.41
+distance: 14.355852
+revCount: 1436
+deltaTime: 16908
+16908.00,16928.00
+distance: 14.417907
+revCount: 1442
+deltaTime: 17023
+17023.00,17038.75
+distance: 14.479963
+revCount: 1448
+deltaTime: 17169
+17169.00,17132.81
+distance: 14.542018
+revCount: 1454
+deltaTime: 17218
+17218.00,17238.36
+distance: 14.604074
+revCount: 1460
+deltaTime: 17319
+17319.00,17335.03
+distance: 14.666129
+revCount: 1467
+deltaTime: 17476
+17476.00,17439.16
+distance: 14.728185
+revCount: 1473
+deltaTime: 17385
+17385.00,17405.56
+distance: 14.790240
+revCount: 1479
+deltaTime: 17285
+17285.00,17300.99
+distance: 14.852296
+revCount: 1485
+deltaTime: 17192
+17192.00,17155.76
+distance: 14.909379
+revCount: 1491
+deltaTime: 16986
+16986.00,17007.08
+distance: 14.970937
+revCount: 1497
+deltaTime: 16841
+16841.00,16856.45
+distance: 15.032495
+revCount: 1503
+deltaTime: 16745
+16745.00,16708.85
+distance: 15.094054
+revCount: 1509
+deltaTime: 16530
+16530.00,16550.52
+distance: 15.155612
+revCount: 1516
+deltaTime: 16383
+16383.00,16398.03
+distance: 15.217170
+revCount: 1522
+deltaTime: 16320
+16320.00,16284.77
+distance: 15.278728
+revCount: 1528
+deltaTime: 16084
+16084.00,16103.96
+distance: 15.340287
+revCount: 1534
+deltaTime: 16013
+16013.00,16027.69
+distance: 15.401845
+revCount: 1540
+deltaTime: 15982
+15982.00,15947.50
+distance: 15.463403
+revCount: 1546
+deltaTime: 15840
+15840.00,15859.66
+distance: 15.524961
+revCount: 1552
+deltaTime: 15833
+15833.00,15847.53
+distance: 15.586520
+revCount: 1559
+deltaTime: 15844
+15844.00,15809.80
+distance: 15.648078
+revCount: 1565
+deltaTime: 15841
+15841.00,15860.66
+distance: 15.709636
+revCount: 1571
+deltaTime: 15896
+15896.00,15910.58
+distance: 15.771195
+revCount: 1577
+deltaTime: 16048
+16048.00,16013.36
+distance: 15.832753
+revCount: 1583
+deltaTime: 16076
+16076.00,16095.95
+distance: 15.894311
+revCount: 1589
+deltaTime: 16174
+16174.00,16188.84
+distance: 15.955869
+revCount: 1596
+deltaTime: 16340
+16340.00,16304.73
+distance: 16.017428
+revCount: 1602
+deltaTime: 16346
+16346.00,16366.29
+distance: 16.078986
+revCount: 1608
+deltaTime: 16470
+16470.00,16485.11
+distance: 16.140544
+revCount: 1614
+deltaTime: 16618
+16618.00,16582.13
+deltaTime: 9
+handleForces: [5.477880,15.358558,28.182682,43.988808,60.494225,77.131042,90.357292,97.854187,101.835861,103.557739,103.303185,101.151947,97.100700,91.347496,83.005455,72.392471,59.753906,46.599178,33.735012,21.791241,12.254764]
+distance: 16.202102
+revCount: 1620
+driveDuration: 0.341198
+recoveryDuration: 0.171816
+dragFactor: 70
+power: 140
+deltaTime: 16647
+16647.00,16667.66
+distance: 16.263661
+revCount: 1626
+deltaTime: 16762
+16762.00,16777.38
+distance: 16.325219
+revCount: 1633
+deltaTime: 16917
+16917.00,16880.48
+distance: 16.386777
+revCount: 1639
+deltaTime: 16949
+16949.00,16970.04
+distance: 16.448335
+revCount: 1645
+deltaTime: 17059
+17059.00,17074.65
+distance: 16.509894
+revCount: 1651
+deltaTime: 17224
+17224.00,17186.82
+distance: 16.571452
+revCount: 1657
+deltaTime: 17250
+17250.00,17271.41
+distance: 16.633010
+revCount: 1663
+deltaTime: 17371
+17371.00,17386.94
+distance: 16.694569
+revCount: 1669
+deltaTime: 17538
+17538.00,17500.14
+distance: 16.756127
+revCount: 1676
+deltaTime: 17470
+17470.00,17491.69
+distance: 16.817685
+revCount: 1682
+deltaTime: 17393
+17393.00,17408.96
+distance: 16.879243
+revCount: 1688
+deltaTime: 17313
+17313.00,17275.62
+distance: 16.940802
+revCount: 1694
+deltaTime: 17060
+17060.00,17081.18
+distance: 17.006980
+revCount: 1701
+deltaTime: 16913
+16913.00,16928.25
+distance: 17.068893
+revCount: 1707
+deltaTime: 16808
+16808.00,16769.88
+distance: 17.130807
+revCount: 1713
+deltaTime: 16558
+16558.00,16580.55
+distance: 17.192721
+revCount: 1719
+deltaTime: 16399
+16399.00,16413.86
+distance: 17.254634
+revCount: 1725
+deltaTime: 16274
+16274.00,16237.09
+distance: 17.316548
+revCount: 1732
+deltaTime: 16048
+16048.00,16069.86
+distance: 17.378462
+revCount: 1738
+deltaTime: 15913
+15913.00,15927.42
+distance: 17.440375
+revCount: 1744
+deltaTime: 15929
+15929.00,15892.87
+distance: 17.502289
+revCount: 1750
+deltaTime: 15832
+15832.00,15853.56
+distance: 17.564203
+revCount: 1756
+deltaTime: 15842
+15842.00,15856.36
+distance: 17.626116
+revCount: 1763
+deltaTime: 15960
+15960.00,15923.80
+distance: 17.688030
+revCount: 1769
+deltaTime: 15930
+15930.00,15951.70
+distance: 17.749944
+revCount: 1775
+deltaTime: 16014
+16014.00,16028.51
+distance: 17.811857
+revCount: 1781
+deltaTime: 16150
+16150.00,16113.37
+distance: 17.873771
+revCount: 1787
+deltaTime: 16184
+16184.00,16206.04
+distance: 17.935685
+revCount: 1794
+deltaTime: 16282
+16282.00,16296.76
+distance: 17.997598
+revCount: 1800
+deltaTime: 16443
+16443.00,16405.70
+distance: 18.059512
+revCount: 1806
+deltaTime: 16462
+16462.00,16484.42
+distance: 18.121425
+revCount: 1812
+deltaTime: 16581
+16581.00,16596.03
+distance: 18.183339
+revCount: 1818
+deltaTime: 16733
+16733.00,16695.05
+deltaTime: 10
+handleForces: [11.408472,24.321115,41.330479,58.921196,76.555031,92.077209,102.935371,110.003593,113.602058,115.316086,112.261696,104.463982,93.733856,79.120926,63.096706,46.687031,33.017342,22.744841,14.243755,8.909874]
+distance: 18.245253
+revCount: 1825
+driveDuration: 0.325221
+recoveryDuration: 0.222966
+dragFactor: 71
+power: 143
+deltaTime: 16768
+16768.00,16790.84
+distance: 18.307166
+revCount: 1831
+deltaTime: 16877
+16877.00,16892.29
+distance: 18.369080
+revCount: 1837
+deltaTime: 17031
+17031.00,16992.37
+distance: 18.430994
+revCount: 1843
+deltaTime: 17070
+17070.00,17093.25
+distance: 18.492907
+revCount: 1849
+deltaTime: 17185
+17185.00,17200.57
+distance: 18.554821
+revCount: 1855
+deltaTime: 17342
+17342.00,17302.67
+distance: 18.616735
+revCount: 1862
+deltaTime: 17353
+17353.00,17376.63
+distance: 18.678648
+revCount: 1868
+deltaTime: 17316
+17316.00,17331.69
+distance: 18.740562
+revCount: 1874
+deltaTime: 17242
+17242.00,17202.89
+distance: 18.802476
+revCount: 1880
+deltaTime: 17024
+17024.00,17047.19
+distance: 18.865576
+revCount: 1887
+deltaTime: 16886
+16886.00,16901.28
+distance: 18.927608
+revCount: 1893
+deltaTime: 16778
+16778.00,16739.34
+distance: 18.989641
+revCount: 1899
+deltaTime: 16560
+16560.00,16583.16
+distance: 19.051673
+revCount: 1905
+deltaTime: 16405
+16405.00,16419.85
+distance: 19.113705
+revCount: 1911
+deltaTime: 16346
+16346.00,16308.34
+distance: 19.175738
+revCount: 1918
+deltaTime: 16115
+16115.00,16137.54
+distance: 19.237770
+revCount: 1924
+deltaTime: 16053
+16053.00,16067.53
+distance: 19.299802
+revCount: 1930
+deltaTime: 15917
+15917.00,15880.33
+distance: 19.361835
+revCount: 1936
+deltaTime: 15825
+15825.00,15847.14
+distance: 19.423867
+revCount: 1942
+deltaTime: 15722
+15722.00,15736.23
+distance: 19.485899
+revCount: 1949
+deltaTime: 15763
+15763.00,15726.68
+distance: 19.547932
+revCount: 1955
+deltaTime: 15774
+15774.00,15796.07
+distance: 19.609964
+revCount: 1961
+deltaTime: 15810
+15810.00,15824.31
+distance: 19.671996
+revCount: 1967
+deltaTime: 15984
+15984.00,15947.17
+distance: 19.734029
+revCount: 1973
+deltaTime: 15990
+15990.00,16012.37
+distance: 19.796061
+revCount: 1980
+deltaTime: 16097
+16097.00,16111.57
+distance: 19.858093
+revCount: 1986
+deltaTime: 16258
+16258.00,16220.54
+distance: 19.920125
+revCount: 1992
+deltaTime: 16278
+16278.00,16300.77
+distance: 19.982158
+revCount: 1998
+deltaTime: 16396
+16396.00,16410.84
+distance: 20.044190
+revCount: 2004
+deltaTime: 16548
+16548.00,16509.87
+deltaTime: 11
+handleForces: [6.702889,17.919703,33.235188,49.824944,67.116196,83.866318,96.291855,103.012306,105.200439,106.040466,106.009872,103.815842,100.166237,93.472687,82.715561,69.010178,53.889359,38.824406,24.259212,12.951932]
+distance: 20.106222
+revCount: 2011
+driveDuration: 0.323472
+recoveryDuration: 0.171225
+dragFactor: 71
+power: 145
+deltaTime: 16585
+16585.00,16608.20
+distance: 20.168255
+revCount: 2017
+deltaTime: 16694
+16694.00,16709.11
+distance: 20.230287
+revCount: 2023
+deltaTime: 16857
+16857.00,16818.16
+distance: 20.292319
+revCount: 2029
+deltaTime: 16887
+16887.00,16910.62
+distance: 20.354352
+revCount: 2035
+deltaTime: 17011
+17011.00,17026.40
+distance: 20.416384
+revCount: 2042
+deltaTime: 17164
+17164.00,17124.46
+distance: 20.478416
+revCount: 2048
+deltaTime: 17187
+17187.00,17211.04
+distance: 20.540449
+revCount: 2054
+deltaTime: 17305
+17305.00,17320.66
+distance: 20.602481
+revCount: 2060
+deltaTime: 17433
+17433.00,17392.84
+distance: 20.664513
+revCount: 2066
+deltaTime: 17347
+17347.00,17371.27
+distance: 20.726546
+revCount: 2073
+deltaTime: 17271
+17271.00,17286.63
+distance: 20.788578
+revCount: 2079
+deltaTime: 17200
+17200.00,17160.37
+distance: 20.857189
+revCount: 2086
+deltaTime: 16965
+16965.00,16989.79
+distance: 20.919770
+revCount: 2092
+deltaTime: 16819
+16819.00,16833.92
+distance: 20.982351
+revCount: 2098
+deltaTime: 16710
+16710.00,16670.77
+distance: 21.044931
+revCount: 2104
+deltaTime: 16481
+16481.00,16505.07
+distance: 21.107512
+revCount: 2111
+deltaTime: 16325
+16325.00,16339.49
+distance: 21.170092
+revCount: 2117
+deltaTime: 16233
+16233.00,16194.89
+distance: 21.232673
+revCount: 2123
+deltaTime: 15985
+15985.00,16008.35
+distance: 21.295254
+revCount: 2130
+deltaTime: 15914
+15914.00,15928.12
+distance: 21.357834
+revCount: 2136
+deltaTime: 15902
+15902.00,15864.67
+distance: 21.420415
+revCount: 2142
+deltaTime: 15849
+15849.00,15872.15
+distance: 21.482995
+revCount: 2148
+deltaTime: 15862
+15862.00,15876.08
+distance: 21.545576
+revCount: 2155
+deltaTime: 15933
+15933.00,15895.59
+distance: 21.608157
+revCount: 2161
+deltaTime: 15914
+15914.00,15937.24
+distance: 21.670737
+revCount: 2167
+deltaTime: 15963
+15963.00,15977.16
+distance: 21.733318
+revCount: 2173
+deltaTime: 16112
+16112.00,16074.17
+distance: 21.795898
+revCount: 2180
+deltaTime: 16120
+16120.00,16143.54
+distance: 21.858479
+revCount: 2186
+deltaTime: 16232
+16232.00,16246.40
+distance: 21.921059
+revCount: 2192
+deltaTime: 16371
+16371.00,16332.56
+distance: 21.983640
+revCount: 2198
+deltaTime: 16411
+16411.00,16434.97
+distance: 22.046221
+revCount: 2205
+deltaTime: 16512
+16512.00,16526.65
+distance: 22.108801
+revCount: 2211
+deltaTime: 16664
+16664.00,16624.88
+distance: 22.171382
+revCount: 2217
+deltaTime: 16702
+16702.00,16726.39
+distance: 22.233962
+revCount: 2223
+deltaTime: 16807
+16807.00,16821.91
+deltaTime: 12
+handleForces: [6.562854,16.155016,30.192587,45.829369,62.700470,79.311661,93.056038,102.549156,108.882675,112.178780,112.579018,108.290619,100.045296,88.720268,75.917404,62.018654,48.488586,37.290924,28.440525,21.559734,15.326236,10.101070,5.912865]
+distance: 22.296543
+revCount: 2230
+driveDuration: 0.374813
+recoveryDuration: 0.204935
+dragFactor: 73
+power: 150
+deltaTime: 16960
+16960.00,16920.18
+distance: 22.359124
+revCount: 2236
+deltaTime: 17003
+17003.00,17027.83
+distance: 22.421704
+revCount: 2242
+deltaTime: 17100
+17100.00,17115.17
+distance: 22.484285
+revCount: 2248
+deltaTime: 17277
+17277.00,17236.44
+distance: 22.546865
+revCount: 2255
+deltaTime: 17301
+17301.00,17326.27
+distance: 22.609446
+revCount: 2261
+deltaTime: 17319
+17319.00,17334.37
+distance: 22.672026
+revCount: 2267
+deltaTime: 17290
+17290.00,17249.41
+distance: 22.734607
+revCount: 2273
+deltaTime: 17061
+17061.00,17085.92
+distance: 22.797188
+revCount: 2280
+deltaTime: 16906
+16906.00,16921.00
+distance: 22.852795
+revCount: 2285
+deltaTime: 16823
+16823.00,16783.68
+distance: 22.914600
+revCount: 2291
+deltaTime: 16571
+16571.00,16594.48
+distance: 22.976406
+revCount: 2298
+deltaTime: 16448
+16448.00,16463.14
+distance: 23.038212
+revCount: 2304
+deltaTime: 16354
+16354.00,16315.78
+distance: 23.100018
+revCount: 2310
+deltaTime: 16156
+16156.00,16178.89
+distance: 23.161823
+revCount: 2316
+deltaTime: 16062
+16062.00,16076.78
+distance: 23.223629
+revCount: 2322
+deltaTime: 16008
+16008.00,15970.59
+distance: 23.285435
+revCount: 2329
+deltaTime: 15811
+15811.00,15833.40
+distance: 23.347241
+revCount: 2335
+deltaTime: 15782
+15782.00,15796.52
+distance: 23.409046
+revCount: 2341
+deltaTime: 15755
+15755.00,15718.18
+distance: 23.470852
+revCount: 2347
+deltaTime: 15739
+15739.00,15761.30
+distance: 23.532658
+revCount: 2353
+deltaTime: 15812
+15812.00,15826.55
+distance: 23.594464
+revCount: 2359
+deltaTime: 15937
+15937.00,15899.75
+distance: 23.656269
+revCount: 2366
+deltaTime: 15986
+15986.00,16008.65
+distance: 23.718075
+revCount: 2372
+deltaTime: 16063
+16063.00,16077.78
+distance: 23.779881
+revCount: 2378
+deltaTime: 16240
+16240.00,16202.04
+distance: 23.841687
+revCount: 2384
+deltaTime: 16246
+16246.00,16269.02
+distance: 23.903492
+revCount: 2390
+deltaTime: 16382
+16382.00,16397.08
+distance: 23.965298
+revCount: 2397
+deltaTime: 16509
+16509.00,16470.42
+deltaTime: 13
+handleForces: [14.000305,27.626472,42.539806,60.097404,77.237709,91.549873,100.739502,104.193657,104.439873,103.523827,101.876900,98.939285,93.302780,84.901810,72.343071,57.879448,42.943356,28.219969,15.894999]
+distance: 24.027104
+revCount: 2403
+driveDuration: 0.306635
+recoveryDuration: 0.154213
+dragFactor: 71
+power: 144
+deltaTime: 16570
+16570.00,16593.48
+distance: 24.088910
+revCount: 2409
+deltaTime: 16646
+16646.00,16661.32
+distance: 24.150715
+revCount: 2415
+deltaTime: 16829
+16829.00,16789.67
+distance: 24.212521
+revCount: 2421
+deltaTime: 16841
+16841.00,16864.86
+distance: 24.274327
+revCount: 2427
+deltaTime: 16961
+16961.00,16976.61
+distance: 24.336133
+revCount: 2434
+deltaTime: 17127
+17127.00,17086.97
+distance: 24.397938
+revCount: 2440
+deltaTime: 17145
+17145.00,17169.29
+distance: 24.459744
+revCount: 2446
+deltaTime: 17276
+17276.00,17291.90
+distance: 24.521550
+revCount: 2452
+deltaTime: 17407
+17407.00,17366.32
+distance: 24.583356
+revCount: 2458
+deltaTime: 17311
+17311.00,17335.53
+distance: 24.645161
+revCount: 2465
+deltaTime: 17229
+17229.00,17244.86
+distance: 24.706967
+revCount: 2471
+deltaTime: 17160
+17160.00,17119.89
+distance: 24.771846
+revCount: 2477
+deltaTime: 16915
+16915.00,16939.47
+distance: 24.833908
+revCount: 2483
+deltaTime: 16779
+16779.00,16795.33
+distance: 24.895970
+revCount: 2490
+deltaTime: 16658
+16658.00,16617.55
+distance: 24.958032
+revCount: 2496
+deltaTime: 16430
+16430.00,16453.91
+distance: 25.020094
+revCount: 2502
+deltaTime: 16303
+16303.00,16318.87
+distance: 25.082156
+revCount: 2508
+deltaTime: 16160
+16160.00,16120.76
+distance: 25.144217
+revCount: 2514
+deltaTime: 15985
+15985.00,16008.26
+distance: 25.206279
+revCount: 2521
+deltaTime: 15893
+15893.00,15908.47
+distance: 25.268341
+revCount: 2527
+deltaTime: 15940
+15940.00,15901.29
+distance: 25.330403
+revCount: 2533
+deltaTime: 15907
+15907.00,15930.14
+distance: 25.392465
+revCount: 2539
+deltaTime: 15946
+15946.00,15961.52
+distance: 25.454527
+revCount: 2545
+deltaTime: 16059
+16059.00,16020.01
+distance: 25.516589
+revCount: 2552
+deltaTime: 16021
+16021.00,16044.31
+distance: 25.578650
+revCount: 2558
+deltaTime: 16110
+16110.00,16125.68
+distance: 25.640712
+revCount: 2564
+deltaTime: 16249
+16249.00,16209.54
+distance: 25.702774
+revCount: 2570
+deltaTime: 16274
+16274.00,16297.68
+distance: 25.764836
+revCount: 2576
+deltaTime: 16369
+16369.00,16384.93
+distance: 25.826898
+revCount: 2583
+deltaTime: 16523
+16523.00,16482.88
+distance: 25.888960
+revCount: 2589
+deltaTime: 16546
+16546.00,16570.07
+distance: 25.951022
+revCount: 2595
+deltaTime: 16650
+16650.00,16666.20
+distance: 26.013083
+revCount: 2601
+deltaTime: 16802
+16802.00,16761.20
+distance: 26.075145
+revCount: 2608
+deltaTime: 16836
+16836.00,16860.50
+deltaTime: 14
+handleForces: [5.428826,15.426902,29.110151,45.512337,62.835587,80.092850,93.554100,102.731956,108.394180,110.706619,109.391884,102.922417,92.069771,78.388939,64.023956,49.260586,35.960766,25.306992,18.747585,14.166498,9.982929,6.464150]
+distance: 26.137207
+revCount: 2614
+driveDuration: 0.359368
+recoveryDuration: 0.204493
+dragFactor: 72
+power: 147
+deltaTime: 16950
+16950.00,16966.50
+distance: 26.199269
+revCount: 2620
+deltaTime: 17096
+17096.00,17054.49
+distance: 26.261331
+revCount: 2626
+deltaTime: 17144
+17144.00,17168.94
+distance: 26.323393
+revCount: 2632
+deltaTime: 17254
+17254.00,17270.79
+distance: 26.385455
+revCount: 2639
+deltaTime: 17415
+17415.00,17372.71
+distance: 26.447517
+revCount: 2645
+deltaTime: 17419
+17419.00,17444.34
+distance: 26.509578
+revCount: 2651
+deltaTime: 17367
+17367.00,17383.90
+distance: 26.571640
+revCount: 2657
+deltaTime: 17289
+17289.00,17247.02
+distance: 26.633702
+revCount: 2663
+deltaTime: 17051
+17051.00,17075.81
+distance: 26.691298
+revCount: 2669
+deltaTime: 16892
+16892.00,16908.33
+distance: 26.752864
+revCount: 2675
+deltaTime: 16796
+16796.00,16755.55
+distance: 26.814430
+revCount: 2681
+deltaTime: 16563
+16563.00,16586.88
+distance: 26.875995
+revCount: 2688
+deltaTime: 16432
+16432.00,16447.88
+distance: 26.937561
+revCount: 2694
+deltaTime: 16366
+16366.00,16326.58
+distance: 26.999127
+revCount: 2700
+deltaTime: 16174
+16174.00,16197.32
+distance: 27.060692
+revCount: 2706
+deltaTime: 16085
+16085.00,16100.55
+distance: 27.122258
+revCount: 2712
+deltaTime: 16019
+16019.00,15980.42
+distance: 27.183824
+revCount: 2718
+deltaTime: 15872
+15872.00,15894.89
+distance: 27.245389
+revCount: 2725
+deltaTime: 15831
+15831.00,15846.30
+distance: 27.306955
+revCount: 2731
+deltaTime: 15877
+15877.00,15838.76
+distance: 27.368521
+revCount: 2737
+deltaTime: 15871
+15871.00,15893.88
+distance: 27.430086
+revCount: 2743
+deltaTime: 15927
+15927.00,15942.39
+distance: 27.491652
+revCount: 2749
+deltaTime: 16089
+16089.00,16050.25
+distance: 27.553218
+revCount: 2755
+deltaTime: 16097
+16097.00,16120.21
+distance: 27.614783
+revCount: 2761
+deltaTime: 16213
+16213.00,16228.67
+distance: 27.676349
+revCount: 2768
+deltaTime: 16359
+16359.00,16319.60
+distance: 27.737915
+revCount: 2774
+deltaTime: 16390
+16390.00,16413.63
+distance: 27.799480
+revCount: 2780
+deltaTime: 16496
+16496.00,16511.94
+distance: 27.861046
+revCount: 2786
+deltaTime: 16650
+16650.00,16609.90
+deltaTime: 15
+handleForces: [7.607321,19.544216,34.465252,51.777397,69.634567,86.093094,97.726402,102.715912,103.339790,102.409149,100.518936,97.869865,93.215027,86.138168,75.824402,62.992516,49.038078,34.504669,21.478746,11.732653]
+distance: 27.922612
+revCount: 2792
+driveDuration: 0.324962
+recoveryDuration: 0.154979
+dragFactor: 70
+power: 140
+deltaTime: 16671
+16671.00,16695.04
+distance: 27.984177
+revCount: 2798
+deltaTime: 16798
+16798.00,16814.23
+distance: 28.045743
+revCount: 2805
+deltaTime: 16942
+16942.00,16901.20
+distance: 28.107309
+revCount: 2811
+deltaTime: 16979
+16979.00,17003.48
+distance: 28.168874
+revCount: 2817
+deltaTime: 17096
+17096.00,17112.52
+distance: 28.230440
+revCount: 2823
+deltaTime: 17250
+17250.00,17208.46
+distance: 28.292006
+revCount: 2829
+deltaTime: 17288
+17288.00,17312.93
+distance: 28.353571
+revCount: 2835
+deltaTime: 17382
+17382.00,17398.80
+distance: 28.415137
+revCount: 2842
+deltaTime: 17457
+17457.00,17414.96
+distance: 28.476703
+revCount: 2848
+deltaTime: 17302
+17302.00,17326.95
+distance: 28.538268
+revCount: 2854
+deltaTime: 17188
+17188.00,17204.61
+distance: 28.599834
+revCount: 2860
+deltaTime: 17102
+17102.00,17060.81
+distance: 28.665716
+revCount: 2867
+deltaTime: 16876
+16876.00,16901.37
+distance: 28.727642
+revCount: 2873
+deltaTime: 16755
+16755.00,16769.97
+distance: 28.789567
+revCount: 2879
+deltaTime: 16663
+16663.00,16623.05
+distance: 28.851493
+revCount: 2885
+deltaTime: 16468
+16468.00,16492.77
+distance: 28.913418
+revCount: 2891
+deltaTime: 16349
+16349.00,16363.61
+distance: 28.975343
+revCount: 2898
+deltaTime: 16214
+16214.00,16175.12
+distance: 29.037269
+revCount: 2904
+deltaTime: 16085
+16085.00,16109.19
+distance: 29.099194
+revCount: 2910
+deltaTime: 16056
+16056.00,16070.35
+distance: 29.161119
+revCount: 2916
+deltaTime: 16139
+16139.00,16100.30
+distance: 29.223045
+revCount: 2922
+deltaTime: 16123
+16123.00,16147.25
+distance: 29.284970
+revCount: 2928
+deltaTime: 16173
+16173.00,16187.45
+distance: 29.346896
+revCount: 2935
+deltaTime: 16302
+16302.00,16262.91
+distance: 29.408821
+revCount: 2941
+deltaTime: 16283
+16283.00,16307.49
+distance: 29.470746
+revCount: 2947
+deltaTime: 16394
+16394.00,16408.65
+distance: 29.532672
+revCount: 2953
+deltaTime: 16532
+16532.00,16492.36
+distance: 29.594597
+revCount: 2959
+deltaTime: 16584
+16584.00,16608.95
+distance: 29.656523
+revCount: 2966
+deltaTime: 16661
+16661.00,16675.89
+distance: 29.718448
+revCount: 2972
+deltaTime: 16840
+16840.00,16799.62
+distance: 29.780373
+revCount: 2978
+deltaTime: 16853
+16853.00,16878.35
+distance: 29.842299
+revCount: 2984
+deltaTime: 16974
+16974.00,16989.17
+deltaTime: 16
+handleForces: [11.971499,24.502258,40.150257,56.148449,71.969276,85.116615,93.401405,98.095947,100.539879,100.931091,96.160759,87.608635,76.209702,62.812393,48.628357,34.415119,24.065228,16.711689,11.848850,8.027595]
+distance: 29.904224
+revCount: 2990
+driveDuration: 0.329354
+recoveryDuration: 0.205447
+dragFactor: 71
+power: 143
+deltaTime: 17120
+17120.00,17078.95
+distance: 29.966149
+revCount: 2997
+deltaTime: 17170
+17170.00,17195.83
+distance: 30.028075
+revCount: 3003
+deltaTime: 17275
+17275.00,17290.43
+distance: 30.090000
+revCount: 3009
+deltaTime: 17437
+17437.00,17395.19
+distance: 30.151926
+revCount: 3015
+deltaTime: 17479
+17479.00,17505.29
+distance: 30.213851
+revCount: 3021
+deltaTime: 17592
+17592.00,17607.72
+distance: 30.275776
+revCount: 3028
+deltaTime: 17763
+17763.00,17720.41
+distance: 30.337702
+revCount: 3034
+deltaTime: 17684
+17684.00,17710.60
+distance: 30.399627
+revCount: 3040
+deltaTime: 17580
+17580.00,17595.71
+distance: 30.461553
+revCount: 3046
+deltaTime: 17491
+17491.00,17449.06
+distance: 30.522694
+revCount: 3052
+deltaTime: 17233
+17233.00,17258.20
+distance: 30.584541
+revCount: 3058
+deltaTime: 17082
+17082.00,17098.12
+distance: 30.646388
+revCount: 3065
+deltaTime: 16986
+16986.00,16945.13
+distance: 30.708235
+revCount: 3071
+deltaTime: 16729
+16729.00,16753.47
+distance: 30.770082
+revCount: 3077
+deltaTime: 16599
+16599.00,16614.67
+distance: 30.831929
+revCount: 3083
+deltaTime: 16523
+16523.00,16483.24
+distance: 30.893776
+revCount: 3089
+deltaTime: 16310
+16310.00,16333.85
+distance: 30.955623
+revCount: 3096
+deltaTime: 16229
+16229.00,16244.32
+distance: 31.017470
+revCount: 3102
+deltaTime: 16147
+16147.00,16108.15
+distance: 31.079317
+revCount: 3108
+deltaTime: 16042
+16042.00,16065.46
+distance: 31.141164
+revCount: 3114
+deltaTime: 15983
+15983.00,15998.08
+distance: 31.203011
+revCount: 3120
+deltaTime: 16069
+16069.00,16030.33
+distance: 31.264858
+revCount: 3126
+deltaTime: 16015
+16015.00,16038.42
+distance: 31.326705
+revCount: 3133
+deltaTime: 16107
+16107.00,16122.20
+distance: 31.388552
+revCount: 3139
+deltaTime: 16241
+16241.00,16201.92
+distance: 31.450399
+revCount: 3145
+deltaTime: 16283
+16283.00,16306.81
+distance: 31.512247
+revCount: 3151
+deltaTime: 16384
+16384.00,16399.46
+distance: 31.574094
+revCount: 3157
+deltaTime: 16540
+16540.00,16500.20
+distance: 31.635941
+revCount: 3164
+deltaTime: 16567
+16567.00,16591.23
+distance: 31.697788
+revCount: 3170
+deltaTime: 16679
+16679.00,16694.74
+distance: 31.759635
+revCount: 3176
+deltaTime: 16839
+16839.00,16798.48
+deltaTime: 17
+handleForces: [3.252192,12.445338,26.112000,42.497948,59.779961,77.344673,91.471313,99.980705,103.571358,103.902306,103.651031,101.582756,97.943077,92.007133,83.564110,73.028908,60.090946,45.807617,32.230309,20.381161,11.347140]
+distance: 31.821482
+revCount: 3182
+driveDuration: 0.345578
+recoveryDuration: 0.174544
+dragFactor: 71
+power: 137
+deltaTime: 16860
+16860.00,16884.66
+distance: 31.883329
+revCount: 3188
+deltaTime: 16976
+16976.00,16992.02
+distance: 31.945176
+revCount: 3195
+deltaTime: 17139
+17139.00,17097.76
+distance: 32.007023
+revCount: 3201
+deltaTime: 17165
+17165.00,17190.10
+distance: 32.068870
+revCount: 3207
+deltaTime: 17282
+17282.00,17298.31
+distance: 32.130717
+revCount: 3213
+deltaTime: 17449
+17449.00,17407.01
+distance: 32.192564
+revCount: 3219
+deltaTime: 17476
+17476.00,17501.56
+distance: 32.254411
+revCount: 3225
+deltaTime: 17600
+17600.00,17616.61
+distance: 32.316258
+revCount: 3232
+deltaTime: 17709
+17709.00,17666.39
+distance: 32.378105
+revCount: 3238
+deltaTime: 17553
+17553.00,17578.67
+distance: 32.439952
+revCount: 3244
+deltaTime: 17405
+17405.00,17421.43
+distance: 32.501799
+revCount: 3250
+deltaTime: 17265
+17265.00,17223.46
+distance: 32.565264
+revCount: 3257
+deltaTime: 17000
+17000.00,17025.83
+distance: 32.627246
+revCount: 3263
+deltaTime: 16818
+16818.00,16833.88
+distance: 32.689228
+revCount: 3269
+deltaTime: 16715
+16715.00,16673.71
+distance: 32.751210
+revCount: 3275
+deltaTime: 16448
+16448.00,16473.10
+distance: 32.813192
+revCount: 3281
+deltaTime: 16270
+16270.00,16285.36
+distance: 32.875174
+revCount: 3288
+deltaTime: 16146
+16146.00,16106.11
+distance: 32.937156
+revCount: 3294
+deltaTime: 15998
+15998.00,16022.42
+distance: 32.999138
+revCount: 3300
+deltaTime: 15935
+15935.00,15950.05
+distance: 33.061120
+revCount: 3306
+deltaTime: 15964
+15964.00,15924.56
+distance: 33.123102
+revCount: 3312
+deltaTime: 15915
+15915.00,15939.29
+distance: 33.185084
+revCount: 3319
+deltaTime: 15948
+15948.00,15963.06
+distance: 33.247065
+revCount: 3325
+deltaTime: 16077
+16077.00,16037.28
+distance: 33.309047
+revCount: 3331
+deltaTime: 16052
+16052.00,16076.50
+distance: 33.371029
+revCount: 3337
+deltaTime: 16142
+16142.00,16157.24
+distance: 33.433011
+revCount: 3343
+deltaTime: 16291
+16291.00,16250.75
+distance: 33.494993
+revCount: 3349
+deltaTime: 16311
+16311.00,16335.89
+distance: 33.556975
+revCount: 3356
+deltaTime: 16426
+16426.00,16441.51
+distance: 33.618957
+revCount: 3362
+deltaTime: 16571
+16571.00,16530.06
+distance: 33.680939
+revCount: 3368
+deltaTime: 16610
+16610.00,16635.35
+distance: 33.742921
+revCount: 3374
+deltaTime: 16707
+16707.00,16722.77
+distance: 33.804903
+revCount: 3380
+deltaTime: 16870
+16870.00,16828.32
+deltaTime: 18
+handleForces: [8.853127,21.978083,39.115417,58.208340,77.299042,94.893234,107.673370,115.368202,119.237930,117.943413,112.734085,104.768791,93.279755,78.499733,61.765400,47.224934,35.490837,25.215622,17.255520,11.428561,7.217988]
+distance: 33.866885
+revCount: 3387
+driveDuration: 0.343204
+recoveryDuration: 0.207873
+dragFactor: 71
+power: 139
+deltaTime: 16910
+16910.00,16935.81
+distance: 33.928866
+revCount: 3393
+deltaTime: 17020
+17020.00,17036.07
+distance: 33.990848
+revCount: 3399
+deltaTime: 17180
+17180.00,17137.56
+distance: 34.052830
+revCount: 3405
+deltaTime: 17223
+17223.00,17249.29
+distance: 34.114812
+revCount: 3411
+deltaTime: 17322
+17322.00,17338.35
+distance: 34.176794
+revCount: 3418
+deltaTime: 17502
+17502.00,17458.76
+distance: 34.238776
+revCount: 3424
+deltaTime: 17488
+17488.00,17514.69
+distance: 34.300758
+revCount: 3430
+deltaTime: 17426
+17426.00,17442.45
+distance: 34.362740
+revCount: 3436
+deltaTime: 17360
+17360.00,17317.11
+distance: 34.424722
+revCount: 3442
+deltaTime: 17115
+17115.00,17141.12
+distance: 34.489577
+revCount: 3449
+deltaTime: 16968
+16968.00,16984.18
+distance: 34.551846
+revCount: 3455
+deltaTime: 16882
+16882.00,16840.84
+distance: 34.614115
+revCount: 3461
+deltaTime: 16631
+16631.00,16655.69
+distance: 34.676384
+revCount: 3468
+deltaTime: 16513
+16513.00,16528.75
+distance: 34.738654
+revCount: 3474
+deltaTime: 16411
+16411.00,16370.98
+distance: 34.800923
+revCount: 3480
+deltaTime: 16225
+16225.00,16249.09
+distance: 34.863192
+revCount: 3486
+deltaTime: 16104
+16104.00,16119.36
+distance: 34.925461
+revCount: 3493
+deltaTime: 16057
+16057.00,16017.85
+distance: 34.987731
+revCount: 3499
+deltaTime: 15859
+15859.00,15882.54
+distance: 35.050000
+revCount: 3505
+deltaTime: 15849
+15849.00,15864.12
+distance: 35.112269
+revCount: 3511
+deltaTime: 15863
+15863.00,15824.32
+distance: 35.174538
+revCount: 3517
+deltaTime: 15824
+15824.00,15847.49
+distance: 35.236807
+revCount: 3524
+deltaTime: 15878
+15878.00,15893.14
+distance: 35.299077
+revCount: 3530
+deltaTime: 16009
+16009.00,15969.96
+distance: 35.361346
+revCount: 3536
+deltaTime: 16052
+16052.00,16075.83
+distance: 35.423615
+revCount: 3542
+deltaTime: 16148
+16148.00,16163.40
+distance: 35.485884
+revCount: 3549
+deltaTime: 16313
+16313.00,16273.22
+distance: 35.548154
+revCount: 3555
+deltaTime: 16317
+16317.00,16341.22
+distance: 35.610423
+revCount: 3561
+deltaTime: 16445
+16445.00,16460.69
+distance: 35.672692
+revCount: 3567
+deltaTime: 16584
+16584.00,16543.56
+distance: 35.734961
+revCount: 3573
+deltaTime: 16625
+16625.00,16649.68
+deltaTime: 19
+handleForces: [8.124015,20.270918,36.225903,53.039989,70.247871,86.093521,97.212410,102.799805,104.508942,104.850113,104.277199,102.959824,99.081230,91.963455,82.972832,71.117577,57.009354,41.632851,27.759363,17.282385,9.138377]
+distance: 35.797230
+revCount: 3580
+driveDuration: 0.341545
+recoveryDuration: 0.172567
+dragFactor: 72
+power: 144
+deltaTime: 16735
+16735.00,16750.96
+distance: 35.859500
+revCount: 3586
+deltaTime: 16891
+16891.00,16849.81
+distance: 35.921769
+revCount: 3592
+deltaTime: 16925
+16925.00,16950.13
+distance: 35.984038
+revCount: 3598
+deltaTime: 17034
+17034.00,17050.25
+distance: 36.046307
+revCount: 3605
+deltaTime: 17202
+17202.00,17160.05
+distance: 36.108577
+revCount: 3611
+deltaTime: 17221
+17221.00,17246.57
+distance: 36.170846
+revCount: 3617
+deltaTime: 17333
+17333.00,17349.53
+distance: 36.233115
+revCount: 3623
+deltaTime: 17475
+17475.00,17432.39
+distance: 36.295384
+revCount: 3630
+deltaTime: 17370
+17370.00,17395.79
+distance: 36.357653
+revCount: 3636
+deltaTime: 17268
+17268.00,17284.47
+distance: 36.419923
+revCount: 3642
+deltaTime: 17172
+17172.00,17130.13
+distance: 36.480195
+revCount: 3648
+deltaTime: 16923
+16923.00,16949.13
+distance: 36.542283
+revCount: 3654
+deltaTime: 16772
+16772.00,16787.66
+distance: 36.604371
+revCount: 3660
+deltaTime: 16653
+16653.00,16611.74
+distance: 36.666459
+revCount: 3667
+deltaTime: 16422
+16422.00,16447.35
+distance: 36.728546
+revCount: 3673
+deltaTime: 16255
+16255.00,16270.18
+distance: 36.790634
+revCount: 3679
+deltaTime: 16119
+16119.00,16079.07
+distance: 36.852722
+revCount: 3685
+deltaTime: 15946
+15946.00,15970.62
+distance: 36.914810
+revCount: 3691
+deltaTime: 15863
+15863.00,15877.81
+distance: 36.976897
+revCount: 3698
+deltaTime: 15896
+15896.00,15856.62
+distance: 37.038985
+revCount: 3704
+deltaTime: 15843
+15843.00,15867.46
+distance: 37.101073
+revCount: 3710
+deltaTime: 15859
+15859.00,15873.81
+distance: 37.163161
+revCount: 3716
+deltaTime: 15958
+15958.00,15918.46
+distance: 37.225248
+revCount: 3723
+deltaTime: 15928
+15928.00,15952.59
+distance: 37.287336
+revCount: 3729
+deltaTime: 16016
+16016.00,16030.95
+distance: 37.349424
+revCount: 3735
+deltaTime: 16137
+16137.00,16097.02
+distance: 37.411511
+revCount: 3741
+deltaTime: 16170
+16170.00,16194.96
+distance: 37.473599
+revCount: 3747
+deltaTime: 16261
+16261.00,16276.18
+distance: 37.535687
+revCount: 3754
+deltaTime: 16431
+16431.00,16390.29
+distance: 37.597775
+revCount: 3760
+deltaTime: 16433
+16433.00,16458.37
+distance: 37.659862
+revCount: 3766
+deltaTime: 16563
+16563.00,16578.47
+distance: 37.721950
+revCount: 3772
+deltaTime: 16702
+16702.00,16660.62
+distance: 37.784038
+revCount: 3778
+deltaTime: 16752
+16752.00,16777.86
+deltaTime: 20
+handleForces: [7.288939,17.822447,32.015663,48.997208,66.691322,84.204788,98.294380,107.653648,113.087433,114.928268,112.615852,106.248177,95.936844,83.096069,68.614059,53.952168,41.300362,30.999763,23.575047,17.044266,11.584090,7.309066]
+distance: 37.846126
+revCount: 3785
+driveDuration: 0.357916
+recoveryDuration: 0.188595
+dragFactor: 72
+power: 145
+deltaTime: 16853
+16853.00,16868.74
+distance: 37.908213
+revCount: 3791
+deltaTime: 17021
+17021.00,16978.83
+distance: 37.970301
+revCount: 3797
+deltaTime: 17044
+17044.00,17070.31
+distance: 38.032389
+revCount: 3803
+deltaTime: 17156
+17156.00,17172.02
+distance: 38.094477
+revCount: 3809
+deltaTime: 17321
+17321.00,17278.09
+distance: 38.156564
+revCount: 3816
+deltaTime: 17302
+17302.00,17328.71
+distance: 38.218652
+revCount: 3822
+deltaTime: 17226
+17226.00,17242.08
+distance: 38.280740
+revCount: 3828
+deltaTime: 17149
+17149.00,17106.51
+distance: 38.342827
+revCount: 3834
+deltaTime: 16916
+16916.00,16942.11
+distance: 38.405139
+revCount: 3841
+deltaTime: 16777
+16777.00,16792.50
+distance: 38.467252
+revCount: 3847
+deltaTime: 16678
+16678.00,16636.12
+distance: 38.529365
+revCount: 3853
+deltaTime: 16447
+16447.00,16473.11
+distance: 38.591477
+revCount: 3859
+deltaTime: 16317
+16317.00,16332.07
+distance: 38.653590
+revCount: 3865
+deltaTime: 16239
+16239.00,16198.22
+distance: 38.715703
+revCount: 3872
+deltaTime: 16038
+16038.00,16063.46
+distance: 38.777815
+revCount: 3878
+deltaTime: 15975
+15975.00,15989.76
+distance: 38.839928
+revCount: 3884
+deltaTime: 15887
+15887.00,15847.10
+distance: 38.902041
+revCount: 3890
+deltaTime: 15724
+15724.00,15748.97
+distance: 38.964153
+revCount: 3896
+deltaTime: 15687
+15687.00,15701.49
+distance: 39.026266
+revCount: 3903
+deltaTime: 15714
+15714.00,15674.54
+distance: 39.088379
+revCount: 3909
+deltaTime: 15688
+15688.00,15712.91
+distance: 39.150491
+revCount: 3915
+deltaTime: 15752
+15752.00,15766.55
+distance: 39.212604
+revCount: 3921
+deltaTime: 15873
+15873.00,15833.14
+distance: 39.274717
+revCount: 3927
+deltaTime: 15911
+15911.00,15936.26
+distance: 39.336829
+revCount: 3934
+deltaTime: 16001
+16001.00,16015.78
+distance: 39.398942
+revCount: 3940
+deltaTime: 16159
+16159.00,16118.42
+distance: 39.461055
+revCount: 3946
+deltaTime: 16183
+16183.00,16208.69
+distance: 39.523167
+revCount: 3952
+deltaTime: 16277
+16277.00,16292.03
+distance: 39.585280
+revCount: 3959
+deltaTime: 16448
+16448.00,16406.69
+distance: 39.647392
+revCount: 3965
+deltaTime: 16466
+16466.00,16492.14
+deltaTime: 21
+handleForces: [10.183518,23.220379,39.017742,56.078808,73.367378,89.326767,100.004639,104.708160,106.106934,105.918892,104.936577,102.756989,98.717041,92.021553,82.140732,69.649086,55.743931,41.114460,27.416233,16.487133,9.354503]
+distance: 39.709505
+revCount: 3971
+driveDuration: 0.338231
+recoveryDuration: 0.153984
+dragFactor: 72
+power: 146
+deltaTime: 16576
+16576.00,16591.31
+distance: 39.771618
+revCount: 3977
+deltaTime: 16732
+16732.00,16689.98
+distance: 39.833730
+revCount: 3983
+deltaTime: 16755
+16755.00,16781.60
+distance: 39.895843
+revCount: 3990
+deltaTime: 16876
+16876.00,16891.59
+distance: 39.957956
+revCount: 3996
+deltaTime: 17022
+17022.00,16979.25
+distance: 40.020068
+revCount: 4002
+deltaTime: 17063
+17063.00,17090.09
+distance: 40.082181
+revCount: 4008
+deltaTime: 17083
+17083.00,17098.78
+distance: 40.144294
+revCount: 4014
+deltaTime: 17062
+17062.00,17019.15
+distance: 40.206406
+revCount: 4021
+deltaTime: 16828
+16828.00,16854.72
+distance: 40.268519
+revCount: 4027
+deltaTime: 16703
+16703.00,16718.43
+distance: 40.327281
+revCount: 4033
+deltaTime: 16611
+16611.00,16568.42
+distance: 40.389058
+revCount: 4039
+deltaTime: 16390
+16390.00,16416.53
+distance: 40.450836
+revCount: 4045
+deltaTime: 16252
+16252.00,16267.35
+distance: 40.512613
+revCount: 4051
+deltaTime: 16159
+16159.00,16117.58
+distance: 40.574391
+revCount: 4057
+deltaTime: 15932
+15932.00,15957.79
+distance: 40.636169
+revCount: 4064
+deltaTime: 15817
+15817.00,15831.94
+distance: 40.697946
+revCount: 4070
+deltaTime: 15752
+15752.00,15711.62
+distance: 40.759724
+revCount: 4076
+deltaTime: 15556
+15556.00,15581.18
+distance: 40.821501
+revCount: 4082
+deltaTime: 15511
+15511.00,15525.65
+distance: 40.883279
+revCount: 4088
+deltaTime: 15552
+15552.00,15512.14
+distance: 40.945056
+revCount: 4095
+deltaTime: 15586
+15586.00,15611.23
+distance: 41.006834
+revCount: 4101
+deltaTime: 15632
+15632.00,15646.77
+distance: 41.068611
+revCount: 4107
+deltaTime: 15744
+15744.00,15703.65
+distance: 41.130389
+revCount: 4113
+deltaTime: 15761
+15761.00,15786.51
+distance: 41.192167
+revCount: 4119
+deltaTime: 15851
+15851.00,15865.97
+distance: 41.253944
+revCount: 4125
+deltaTime: 16003
+16003.00,15961.98
+distance: 41.315722
+revCount: 4132
+deltaTime: 16026
+16026.00,16051.94
+distance: 41.377499
+revCount: 4138
+deltaTime: 16123
+16123.00,16138.23
+distance: 41.439277
+revCount: 4144
+deltaTime: 16280
+16280.00,16238.27
+distance: 41.501054
+revCount: 4150
+deltaTime: 16303
+16303.00,16329.39
+distance: 41.562832
+revCount: 4156
+deltaTime: 16411
+16411.00,16426.50
+deltaTime: 22
+handleForces: [12.810704,26.670948,42.283169,59.684727,77.049904,92.185150,102.156296,107.119431,109.594292,110.671623,110.658180,107.970779,100.248634,86.534660,71.130898,55.383106,39.619122,24.968676,14.521322,9.845636,6.694158]
+distance: 41.624609
+revCount: 4162
+driveDuration: 0.335239
+recoveryDuration: 0.168710
+dragFactor: 71
+power: 148
+deltaTime: 16572
+16572.00,16529.52
+distance: 41.686387
+revCount: 4169
+deltaTime: 16592
+16592.00,16618.86
+distance: 41.748165
+revCount: 4175
+deltaTime: 16705
+16705.00,16720.78
+distance: 41.809942
+revCount: 4181
+deltaTime: 16862
+16862.00,16818.78
+distance: 41.871720
+revCount: 4187
+deltaTime: 16894
+16894.00,16921.34
+distance: 41.933497
+revCount: 4193
+deltaTime: 16999
+16999.00,17015.06
+distance: 41.995275
+revCount: 4200
+deltaTime: 17042
+17042.00,16998.32
+distance: 42.057052
+revCount: 4206
+deltaTime: 16834
+16834.00,16861.25
+distance: 42.118830
+revCount: 4212
+deltaTime: 16699
+16699.00,16714.77
+distance: 42.179322
+revCount: 4218
+deltaTime: 16599
+16599.00,16556.04
+distance: 42.240957
+revCount: 4224
+deltaTime: 16362
+16362.00,16388.68
+distance: 42.302592
+revCount: 4230
+deltaTime: 16240
+16240.00,16255.55
+distance: 42.364227
+revCount: 4236
+deltaTime: 16138
+16138.00,16096.23
+distance: 42.425861
+revCount: 4243
+deltaTime: 15946
+15946.00,15972.00
+distance: 42.487496
+revCount: 4249
+deltaTime: 15844
+15844.00,15859.17
+distance: 42.549131
+revCount: 4255
+deltaTime: 15803
+15803.00,15762.10
+distance: 42.610766
+revCount: 4261
+deltaTime: 15616
+15616.00,15641.46
+distance: 42.672400
+revCount: 4267
+deltaTime: 15563
+15563.00,15577.90
+distance: 42.734035
+revCount: 4273
+deltaTime: 15538
+15538.00,15497.79
+distance: 42.795670
+revCount: 4280
+deltaTime: 15369
+15369.00,15394.06
+distance: 42.857305
+revCount: 4286
+deltaTime: 15415
+15415.00,15429.76
+distance: 42.918939
+revCount: 4292
+deltaTime: 15536
+15536.00,15495.79
+distance: 42.980574
+revCount: 4298
+deltaTime: 15533
+15533.00,15558.33
+distance: 43.042209
+revCount: 4304
+deltaTime: 15657
+15657.00,15671.99
+distance: 43.103844
+revCount: 4310
+deltaTime: 15785
+15785.00,15744.15
+distance: 43.165478
+revCount: 4317
+deltaTime: 15813
+15813.00,15838.79
+distance: 43.227113
+revCount: 4323
+deltaTime: 15923
+15923.00,15938.25
+distance: 43.288748
+revCount: 4329
+deltaTime: 16070
+16070.00,16028.41
+distance: 43.350383
+revCount: 4335
+deltaTime: 16086
+16086.00,16112.23
+deltaTime: 23
+handleForces: [4.927100,15.999296,31.541561,49.033081,67.342651,85.558502,99.404839,106.353493,107.410400,106.646500,104.793518,101.782135,98.663788,94.570755,88.196152,76.248360,62.354332,47.795029,32.855724,18.793289]
+distance: 43.412018
+revCount: 4341
+driveDuration: 0.316810
+recoveryDuration: 0.151194
+dragFactor: 70
+power: 151
+deltaTime: 16199
+16199.00,16214.51
+distance: 43.473652
+revCount: 4347
+deltaTime: 16356
+16356.00,16313.67
+distance: 43.535287
+revCount: 4354
+deltaTime: 16378
+16378.00,16404.71
+distance: 43.596922
+revCount: 4360
+deltaTime: 16484
+16484.00,16499.78
+distance: 43.658557
+revCount: 4366
+deltaTime: 16645
+16645.00,16601.92
+distance: 43.720191
+revCount: 4372
+deltaTime: 16665
+16665.00,16692.17
+distance: 43.781826
+revCount: 4378
+deltaTime: 16780
+16780.00,16796.07
+distance: 43.843461
+revCount: 4384
+deltaTime: 16870
+16870.00,16826.34
+distance: 43.905096
+revCount: 4391
+deltaTime: 16745
+16745.00,16772.30
+distance: 43.966730
+revCount: 4397
+deltaTime: 16642
+16642.00,16657.93
+distance: 44.028365
+revCount: 4403
+deltaTime: 16562
+16562.00,16519.14
+distance: 44.089566
+revCount: 4409
+deltaTime: 16377
+16377.00,16404.35
+distance: 44.151161
+revCount: 4415
+deltaTime: 16257
+16257.00,16272.30
+distance: 44.212757
+revCount: 4421
+deltaTime: 16196
+16196.00,16153.70
+distance: 44.274352
+revCount: 4427
+deltaTime: 15985
+15985.00,16011.70
+distance: 44.335947
+revCount: 4434
+deltaTime: 15869
+15869.00,15883.94
+distance: 44.397543
+revCount: 4440
+deltaTime: 15790
+15790.00,15748.76
+distance: 44.459138
+revCount: 4446
+deltaTime: 15613
+15613.00,15639.08
+distance: 44.520733
+revCount: 4452
+deltaTime: 15545
+15545.00,15559.63
+distance: 44.582329
+revCount: 4458
+deltaTime: 15505
+15505.00,15464.51
+distance: 44.643924
+revCount: 4464
+deltaTime: 15386
+15386.00,15411.70
+distance: 44.705519
+revCount: 4471
+deltaTime: 15408
+15408.00,15422.50
+distance: 44.767115
+revCount: 4477
+deltaTime: 15512
+15512.00,15471.49
+distance: 44.828710
+revCount: 4483
+deltaTime: 15528
+15528.00,15553.93
+distance: 44.890305
+revCount: 4489
+deltaTime: 15570
+15570.00,15584.66
+distance: 44.951901
+revCount: 4495
+deltaTime: 15705
+15705.00,15663.99
+distance: 45.013496
+revCount: 4501
+deltaTime: 15739
+15739.00,15765.29
+distance: 45.075091
+revCount: 4508
+deltaTime: 15827
+15827.00,15841.90
+distance: 45.136687
+revCount: 4514
+deltaTime: 15981
+15981.00,15939.27
+distance: 45.198282
+revCount: 4520
+deltaTime: 16005
+16005.00,16031.73
+distance: 45.259877
+revCount: 4526
+deltaTime: 16107
+16107.00,16122.16
+distance: 45.321472
+revCount: 4532
+deltaTime: 16266
+16266.00,16223.52
+deltaTime: 24
+handleForces: [10.207576,22.296801,37.204308,53.347122,69.519783,83.735359,93.804337,99.540283,102.502159,104.029900,103.834183,102.391502,98.849945,90.852173,78.396942,64.552452,50.967678,37.640430,24.600128,14.887795,9.466199]
+distance: 45.383068
+revCount: 4538
+driveDuration: 0.332158
+recoveryDuration: 0.182293
+dragFactor: 70
+power: 154
+deltaTime: 16292
+16292.00,16319.21
+distance: 45.444663
+revCount: 4544
+deltaTime: 16401
+16401.00,16416.44
+distance: 45.506258
+revCount: 4551
+deltaTime: 16550
+16550.00,16506.78
+distance: 45.567854
+revCount: 4557
+deltaTime: 16583
+16583.00,16610.70
+distance: 45.629449
+revCount: 4563
+deltaTime: 16703
+16703.00,16718.72
+distance: 45.691044
+revCount: 4569
+deltaTime: 16849
+16849.00,16805.00
+distance: 45.752640
+revCount: 4575
+deltaTime: 16801
+16801.00,16829.06
+distance: 45.814235
+revCount: 4581
+deltaTime: 16725
+16725.00,16740.74
+distance: 45.875830
+revCount: 4588
+deltaTime: 16635
+16635.00,16591.56
+distance: 45.937426
+revCount: 4594
+deltaTime: 16419
+16419.00,16446.42
+distance: 46.000345
+revCount: 4600
+deltaTime: 16294
+16294.00,16309.68
+distance: 46.062073
+revCount: 4606
+deltaTime: 16191
+16191.00,16148.76
+distance: 46.123800
+revCount: 4612
+deltaTime: 15999
+15999.00,16025.34
+distance: 46.185528
+revCount: 4619
+deltaTime: 15884
+15884.00,15899.28
+distance: 46.247256
+revCount: 4625
+deltaTime: 15823
+15823.00,15781.72
+distance: 46.308984
+revCount: 4631
+deltaTime: 15649
+15649.00,15674.77
+distance: 46.370711
+revCount: 4637
+deltaTime: 15573
+15573.00,15587.98
+distance: 46.432439
+revCount: 4643
+deltaTime: 15537
+15537.00,15496.47
+distance: 46.494167
+revCount: 4649
+deltaTime: 15384
+15384.00,15409.33
+distance: 46.555894
+revCount: 4656
+deltaTime: 15298
+15298.00,15312.72
+distance: 46.617622
+revCount: 4662
+deltaTime: 15337
+15337.00,15296.99
+distance: 46.679350
+revCount: 4668
+deltaTime: 15336
+15336.00,15361.25
+distance: 46.741078
+revCount: 4674
+deltaTime: 15402
+15402.00,15416.82
+distance: 46.802805
+revCount: 4680
+deltaTime: 15562
+15562.00,15521.40
+distance: 46.864533
+revCount: 4686
+deltaTime: 15590
+15590.00,15615.67
+distance: 46.926261
+revCount: 4693
+deltaTime: 15682
+15682.00,15697.09
+distance: 46.987989
+revCount: 4699
+deltaTime: 15843
+15843.00,15801.67
+distance: 47.049716
+revCount: 4705
+deltaTime: 15856
+15856.00,15882.11
+distance: 47.111444
+revCount: 4711
+deltaTime: 15967
+15967.00,15982.36
+distance: 47.173172
+revCount: 4717
+deltaTime: 16117
+16117.00,16074.95
+deltaTime: 25
+handleForces: [11.802161,26.060455,43.322105,61.197216,78.894112,93.597610,102.332367,105.257561,105.210770,103.678429,101.542671,99.452324,97.494713,92.601379,82.601936,69.582481,54.868179,39.142632,23.078524,10.508006]
+distance: 47.234899
+revCount: 4723
+driveDuration: 0.314285
+recoveryDuration: 0.165979
+dragFactor: 70
+power: 156
+deltaTime: 16136
+16136.00,16162.57
+distance: 47.296627
+revCount: 4730
+deltaTime: 16253
+16253.00,16268.64
+distance: 47.358355
+revCount: 4736
+deltaTime: 16424
+16424.00,16381.15
+distance: 47.420083
+revCount: 4742
+deltaTime: 16425
+16425.00,16452.05
+distance: 47.481810
+revCount: 4748
+deltaTime: 16550
+16550.00,16565.92
+distance: 47.543538
+revCount: 4754
+deltaTime: 16700
+16700.00,16656.43
+distance: 47.605266
+revCount: 4761
+deltaTime: 16733
+16733.00,16760.55
+distance: 47.666993
+revCount: 4767
+deltaTime: 16780
+16780.00,16796.15
+distance: 47.728721
+revCount: 4773
+deltaTime: 16771
+16771.00,16727.25
+distance: 47.790449
+revCount: 4779
+deltaTime: 16586
+16586.00,16613.31
+distance: 47.852177
+revCount: 4785
+deltaTime: 16466
+16466.00,16481.84
+distance: 47.916452
+revCount: 4792
+deltaTime: 16392
+16392.00,16347.84
+distance: 47.978411
+revCount: 4798
+deltaTime: 16182
+16182.00,16210.24
+distance: 48.040371
+revCount: 4804
+deltaTime: 16082
+16082.00,16097.26
+distance: 48.102330
+revCount: 4810
+deltaTime: 15984
+15984.00,15940.94
+distance: 48.164289
+revCount: 4816
+deltaTime: 15795
+15795.00,15822.56
+distance: 48.226249
+revCount: 4823
+deltaTime: 15682
+15682.00,15696.88
+distance: 48.288208
+revCount: 4829
+deltaTime: 15611
+15611.00,15568.95
+distance: 48.350167
+revCount: 4835
+deltaTime: 15470
+15470.00,15497.00
+distance: 48.412127
+revCount: 4841
+deltaTime: 15385
+15385.00,15399.60
+distance: 48.474086
+revCount: 4847
+deltaTime: 15428
+15428.00,15386.44
+distance: 48.536045
+revCount: 4854
+deltaTime: 15422
+15422.00,15448.91
+distance: 48.598005
+revCount: 4860
+deltaTime: 15453
+15453.00,15467.66
+distance: 48.659964
+revCount: 4866
+deltaTime: 15598
+15598.00,15555.98
+distance: 48.721923
+revCount: 4872
+deltaTime: 15592
+15592.00,15619.21
+distance: 48.783883
+revCount: 4878
+deltaTime: 15677
+15677.00,15691.87
+distance: 48.845842
+revCount: 4885
+deltaTime: 15835
+15835.00,15792.34
+distance: 48.907801
+revCount: 4891
+deltaTime: 15849
+15849.00,15876.66
+distance: 48.969760
+revCount: 4897
+deltaTime: 15946
+15946.00,15961.13
+distance: 49.031720
+revCount: 4903
+deltaTime: 16112
+16112.00,16068.60
+distance: 49.093679
+revCount: 4909
+deltaTime: 16128
+16128.00,16156.15
+distance: 49.155638
+revCount: 4916
+deltaTime: 16233
+16233.00,16248.40
+deltaTime: 26
+handleForces: [10.097466,22.916180,38.678158,55.403999,72.253090,87.150475,97.191811,102.460411,105.264946,106.295097,106.071312,103.875305,98.344154,87.499405,73.898239,58.878044,44.304039,30.304855,18.836748,12.299925,7.902390]
+distance: 49.217598
+revCount: 4922
+driveDuration: 0.331842
+recoveryDuration: 0.181861
+dragFactor: 71
+power: 160
+deltaTime: 16392
+16392.00,16347.84
+distance: 49.279557
+revCount: 4928
+deltaTime: 16416
+16416.00,16444.65
+distance: 49.341516
+revCount: 4934
+deltaTime: 16531
+16531.00,16546.68
+distance: 49.403476
+revCount: 4940
+deltaTime: 16682
+16682.00,16637.06
+distance: 49.465435
+revCount: 4947
+deltaTime: 16720
+16720.00,16749.18
+distance: 49.527394
+revCount: 4953
+deltaTime: 16819
+16819.00,16834.96
+distance: 49.589354
+revCount: 4959
+deltaTime: 16884
+16884.00,16838.52
+distance: 49.651313
+revCount: 4965
+deltaTime: 16704
+16704.00,16733.15
+distance: 49.713272
+revCount: 4971
+deltaTime: 16584
+16584.00,16599.73
+distance: 49.773263
+revCount: 4977
+deltaTime: 16495
+16495.00,16450.21
+distance: 49.835004
+revCount: 4984
+deltaTime: 16283
+16283.00,16311.43
+distance: 49.896745
+revCount: 4990
+deltaTime: 16164
+16164.00,16179.67
+distance: 49.958485
+revCount: 4996
+deltaTime: 16089
+16089.00,16045.31
+distance: 50.020226
+revCount: 5002
+deltaTime: 15906
+15906.00,15933.78
+distance: 50.081967
+revCount: 5008
+deltaTime: 15805
+15805.00,15820.32
+distance: 50.143707
+revCount: 5014
+deltaTime: 15754
+15754.00,15711.22
+distance: 50.205448
+revCount: 5021
+deltaTime: 15593
+15593.00,15620.23
+distance: 50.267188
+revCount: 5027
+deltaTime: 15526
+15526.00,15541.05
+distance: 50.328929
+revCount: 5033
+deltaTime: 15475
+15475.00,15432.98
+distance: 50.390670
+revCount: 5039
+deltaTime: 15418
+15418.00,15444.92
+distance: 50.452410
+revCount: 5045
+deltaTime: 15426
+15426.00,15440.95
+distance: 50.514151
+revCount: 5051
+deltaTime: 15534
+15534.00,15491.82
+distance: 50.575892
+revCount: 5058
+deltaTime: 15606
+15606.00,15633.25
+distance: 50.637632
+revCount: 5064
+deltaTime: 15668
+15668.00,15683.19
+distance: 50.699373
+revCount: 5070
+deltaTime: 15841
+15841.00,15797.98
+distance: 50.761113
+revCount: 5076
+deltaTime: 15859
+15859.00,15886.69
+distance: 50.822854
+revCount: 5082
+deltaTime: 15963
+15963.00,15978.47
+distance: 50.884595
+revCount: 5088
+deltaTime: 16127
+16127.00,16083.21
+distance: 50.946335
+revCount: 5095
+deltaTime: 16138
+16138.00,16166.18
+deltaTime: 27
+handleForces: [4.470315,14.411094,28.649117,45.536224,63.079067,80.068901,93.530792,100.829018,102.948280,102.741051,101.500511,99.783783,97.204567,92.264114,83.681343,72.312820,57.703777,42.057613,27.028126,14.849737]
+distance: 51.008076
+revCount: 5101
+driveDuration: 0.316643
+recoveryDuration: 0.149727
+dragFactor: 70
+power: 156
+deltaTime: 16256
+16256.00,16271.76
+distance: 51.069817
+revCount: 5107
+deltaTime: 16404
+16404.00,16359.45
+distance: 51.131557
+revCount: 5113
+deltaTime: 16442
+16442.00,16470.71
+distance: 51.193298
+revCount: 5119
+deltaTime: 16540
+16540.00,16556.03
+distance: 51.255038
+revCount: 5126
+deltaTime: 16706
+16706.00,16660.63
+distance: 51.316779
+revCount: 5132
+deltaTime: 16724
+16724.00,16753.20
+distance: 51.378520
+revCount: 5138
+deltaTime: 16842
+16842.00,16858.33
+distance: 51.440260
+revCount: 5144
+deltaTime: 16992
+16992.00,16945.86
+distance: 51.502001
+revCount: 5150
+deltaTime: 16908
+16908.00,16937.53
+distance: 51.563742
+revCount: 5156
+deltaTime: 16857
+16857.00,16873.34
+distance: 51.625482
+revCount: 5163
+deltaTime: 16797
+16797.00,16751.39
+distance: 51.691680
+revCount: 5169
+deltaTime: 16606
+16606.00,16634.91
+distance: 51.753826
+revCount: 5175
+deltaTime: 16475
+16475.00,16491.41
+distance: 51.815972
+revCount: 5182
+deltaTime: 16399
+16399.00,16354.12
+distance: 51.878118
+revCount: 5188
+deltaTime: 16191
+16191.00,16219.19
+distance: 51.940264
+revCount: 5194
+deltaTime: 16084
+16084.00,16100.02
+distance: 52.002410
+revCount: 5200
+deltaTime: 16009
+16009.00,15965.18
+distance: 52.064555
+revCount: 5206
+deltaTime: 15835
+15835.00,15862.57
+distance: 52.126701
+revCount: 5213
+deltaTime: 15705
+15705.00,15720.64
+distance: 52.188847
+revCount: 5219
+deltaTime: 15678
+15678.00,15635.09
+distance: 52.250993
+revCount: 5225
+deltaTime: 15632
+15632.00,15659.21
+distance: 52.313139
+revCount: 5231
+deltaTime: 15654
+15654.00,15669.59
+distance: 52.375285
+revCount: 5238
+deltaTime: 15776
+15776.00,15732.82
+distance: 52.437431
+revCount: 5244
+deltaTime: 15761
+15761.00,15788.44
+distance: 52.499576
+revCount: 5250
+deltaTime: 15840
+15840.00,15855.78
+distance: 52.561722
+revCount: 5256
+deltaTime: 15965
+15965.00,15921.30
+distance: 52.623868
+revCount: 5262
+deltaTime: 15990
+15990.00,16017.84
+distance: 52.686014
+revCount: 5269
+deltaTime: 16088
+16088.00,16104.02
+distance: 52.748160
+revCount: 5275
+deltaTime: 16238
+16238.00,16193.56
+distance: 52.810306
+revCount: 5281
+deltaTime: 16266
+16266.00,16294.32
+distance: 52.872452
+revCount: 5287
+deltaTime: 16371
+16371.00,16387.31
+distance: 52.934597
+revCount: 5293
+deltaTime: 16523
+16523.00,16477.78
+distance: 52.996743
+revCount: 5300
+deltaTime: 16559
+16559.00,16587.83
+deltaTime: 28
+handleForces: [4.724258,13.584254,26.907045,41.843533,58.028561,74.446625,87.699608,96.134674,100.666161,102.954086,104.212570,102.955315,96.706367,86.311295,73.950645,59.749371,44.690079,30.782494,20.835657,14.672267,10.238715,7.310431]
+distance: 53.058889
+revCount: 5306
+driveDuration: 0.353663
+recoveryDuration: 0.183433
+dragFactor: 72
+power: 157
+deltaTime: 16662
+16662.00,16678.60
+distance: 53.121035
+revCount: 5312
+deltaTime: 16827
+16827.00,16780.95
+distance: 53.183181
+revCount: 5318
+deltaTime: 16857
+16857.00,16886.35
+distance: 53.245327
+revCount: 5325
+deltaTime: 16971
+16971.00,16987.90
+distance: 53.307473
+revCount: 5331
+deltaTime: 17129
+17129.00,17082.12
+distance: 53.369618
+revCount: 5337
+deltaTime: 17162
+17162.00,17191.88
+distance: 53.431764
+revCount: 5343
+deltaTime: 17208
+17208.00,17225.14
+distance: 53.493910
+revCount: 5349
+deltaTime: 17175
+17175.00,17127.99
+distance: 53.556056
+revCount: 5356
+deltaTime: 16955
+16955.00,16984.52
+distance: 53.618202
+revCount: 5362
+deltaTime: 16817
+16817.00,16833.75
+distance: 53.679511
+revCount: 5368
+deltaTime: 16719
+16719.00,16673.90
+distance: 53.741573
+revCount: 5374
+deltaTime: 16507
+16507.00,16535.07
+distance: 53.803635
+revCount: 5380
+deltaTime: 16371
+16371.00,16387.33
+distance: 53.865698
+revCount: 5387
+deltaTime: 16316
+16316.00,16271.98
+distance: 53.927760
+revCount: 5393
+deltaTime: 16103
+16103.00,16130.38
+distance: 53.989822
+revCount: 5399
+deltaTime: 16024
+16024.00,16039.98
+distance: 54.051884
+revCount: 5405
+deltaTime: 15968
+15968.00,15924.92
+distance: 54.113946
+revCount: 5411
+deltaTime: 15828
+15828.00,15854.91
+distance: 54.176009
+revCount: 5418
+deltaTime: 15717
+15717.00,15732.68
+distance: 54.238071
+revCount: 5424
+deltaTime: 15717
+15717.00,15674.60
+distance: 54.300133
+revCount: 5430
+deltaTime: 15713
+15713.00,15739.72
+distance: 54.362195
+revCount: 5436
+deltaTime: 15775
+15775.00,15790.73
+distance: 54.424257
+revCount: 5442
+deltaTime: 15952
+15952.00,15908.97
+distance: 54.486320
+revCount: 5449
+deltaTime: 15959
+15959.00,15986.14
+distance: 54.548382
+revCount: 5455
+deltaTime: 16075
+16075.00,16091.03
+distance: 54.610444
+revCount: 5461
+deltaTime: 16227
+16227.00,16183.22
+distance: 54.672506
+revCount: 5467
+deltaTime: 16258
+16258.00,16285.64
+distance: 54.734568
+revCount: 5473
+deltaTime: 16367
+16367.00,16383.32
+distance: 54.796631
+revCount: 5480
+deltaTime: 16520
+16520.00,16475.43
+deltaTime: 29
+handleForces: [11.181173,24.918463,41.147636,58.354145,75.588219,90.390846,99.376373,102.424042,102.473709,101.110550,99.087349,97.198708,93.503143,84.911232,71.974815,57.805656,42.570843,26.971300,13.121984]
+distance: 54.858693
+revCount: 5486
+driveDuration: 0.306059
+recoveryDuration: 0.169773
+dragFactor: 72
+power: 150
+deltaTime: 16550
+16550.00,16578.14
+distance: 54.920755
+revCount: 5492
+deltaTime: 16657
+16657.00,16673.61
+distance: 54.982817
+revCount: 5498
+deltaTime: 16818
+16818.00,16772.63
+distance: 55.044879
+revCount: 5504
+deltaTime: 16846
+16846.00,16874.64
+distance: 55.106942
+revCount: 5511
+deltaTime: 16958
+16958.00,16974.91
+distance: 55.169004
+revCount: 5517
+deltaTime: 17114
+17114.00,17067.83
+distance: 55.231066
+revCount: 5523
+deltaTime: 17145
+17145.00,17174.15
+distance: 55.293128
+revCount: 5529
+deltaTime: 17256
+17256.00,17273.21
+distance: 55.355190
+revCount: 5536
+deltaTime: 17336
+17336.00,17289.23
+distance: 55.417252
+revCount: 5542
+deltaTime: 17169
+17169.00,17198.19
+distance: 55.479315
+revCount: 5548
+deltaTime: 17068
+17068.00,17085.02
+distance: 55.541377
+revCount: 5554
+deltaTime: 16950
+16950.00,16904.27
+distance: 55.603374
+revCount: 5560
+deltaTime: 16718
+16718.00,16746.15
+distance: 55.665431
+revCount: 5567
+deltaTime: 16575
+16575.00,16591.20
+distance: 55.727488
+revCount: 5573
+deltaTime: 16498
+16498.00,16454.24
+distance: 55.789545
+revCount: 5579
+deltaTime: 16268
+16268.00,16295.25
+distance: 55.851602
+revCount: 5585
+deltaTime: 16142
+16142.00,16157.77
+distance: 55.913658
+revCount: 5591
+deltaTime: 16013
+16013.00,15970.53
+distance: 55.975715
+revCount: 5598
+deltaTime: 15833
+15833.00,15859.52
+distance: 56.037772
+revCount: 5604
+deltaTime: 15766
+15766.00,15781.41
+distance: 56.099829
+revCount: 5610
+deltaTime: 15813
+15813.00,15771.06
+distance: 56.161886
+revCount: 5616
+deltaTime: 15775
+15775.00,15801.43
+distance: 56.223942
+revCount: 5622
+deltaTime: 15799
+15799.00,15814.44
+distance: 56.285999
+revCount: 5629
+deltaTime: 15904
+15904.00,15861.82
+distance: 56.348056
+revCount: 5635
+deltaTime: 15872
+15872.00,15898.59
+distance: 56.410113
+revCount: 5641
+deltaTime: 15955
+15955.00,15970.59
+distance: 56.472170
+revCount: 5647
+deltaTime: 16103
+16103.00,16060.29
+distance: 56.534226
+revCount: 5653
+deltaTime: 16108
+16108.00,16134.99
+distance: 56.596283
+revCount: 5660
+deltaTime: 16224
+16224.00,16239.85
+distance: 56.658340
+revCount: 5666
+deltaTime: 16365
+16365.00,16321.59
+distance: 56.720397
+revCount: 5672
+deltaTime: 16405
+16405.00,16432.48
+distance: 56.782454
+revCount: 5678
+deltaTime: 16501
+16501.00,16517.12
+distance: 56.844510
+revCount: 5684
+deltaTime: 16656
+16656.00,16611.82
+distance: 56.906567
+revCount: 5691
+deltaTime: 16701
+16701.00,16728.98
+deltaTime: 30
+handleForces: [12.411124,25.293917,41.170036,58.634010,76.044266,90.643677,100.196236,105.926720,109.057732,110.061325,107.771172,101.510216,91.332436,78.759171,64.613556,50.136608,37.639999,27.848406,21.134787,15.693587,10.789865,6.558990]
+distance: 56.968624
+revCount: 5697
+driveDuration: 0.356010
+recoveryDuration: 0.203861
+dragFactor: 72
+power: 148
+deltaTime: 16814
+16814.00,16830.43
+distance: 57.030681
+revCount: 5703
+deltaTime: 16962
+16962.00,16917.01
+distance: 57.092738
+revCount: 5709
+deltaTime: 17021
+17021.00,17049.52
+distance: 57.154794
+revCount: 5715
+deltaTime: 17111
+17111.00,17127.72
+distance: 57.216851
+revCount: 5722
+deltaTime: 17286
+17286.00,17240.15
+distance: 57.278908
+revCount: 5728
+deltaTime: 17196
+17196.00,17224.81
+distance: 57.340965
+revCount: 5734
+deltaTime: 17084
+17084.00,17100.69
+distance: 57.403022
+revCount: 5740
+deltaTime: 17005
+17005.00,16959.90
+distance: 57.464947
+revCount: 5746
+deltaTime: 16778
+16778.00,16805.11
+distance: 57.526987
+revCount: 5753
+deltaTime: 16645
+16645.00,16660.98
+distance: 57.589028
+revCount: 5759
+deltaTime: 16557
+16557.00,16514.35
+distance: 57.651068
+revCount: 5765
+deltaTime: 16342
+16342.00,16368.40
+distance: 57.713108
+revCount: 5771
+deltaTime: 16222
+16222.00,16237.58
+distance: 57.775149
+revCount: 5778
+deltaTime: 16167
+16167.00,16125.36
+distance: 57.837189
+revCount: 5784
+deltaTime: 15976
+15976.00,16001.81
+distance: 57.899229
+revCount: 5790
+deltaTime: 15901
+15901.00,15916.27
+distance: 57.961270
+revCount: 5796
+deltaTime: 15846
+15846.00,15805.18
+distance: 58.023310
+revCount: 5802
+deltaTime: 15655
+15655.00,15680.29
+distance: 58.085351
+revCount: 5809
+deltaTime: 15666
+15666.00,15681.04
+distance: 58.147391
+revCount: 5815
+deltaTime: 15729
+15729.00,15688.49
+distance: 58.209431
+revCount: 5821
+deltaTime: 15747
+15747.00,15772.44
+distance: 58.271472
+revCount: 5827
+deltaTime: 15840
+15840.00,15855.21
+distance: 58.333512
+revCount: 5833
+deltaTime: 15991
+15991.00,15949.81
+distance: 58.395552
+revCount: 5840
+deltaTime: 16018
+16018.00,16043.88
+distance: 58.457593
+revCount: 5846
+deltaTime: 16120
+16120.00,16135.48
+distance: 58.519633
+revCount: 5852
+deltaTime: 16274
+16274.00,16232.08
+distance: 58.581673
+revCount: 5858
+deltaTime: 16302
+16302.00,16328.34
+distance: 58.643714
+revCount: 5864
+deltaTime: 16420
+16420.00,16435.77
+deltaTime: 31
+handleForces: [4.179543,14.676516,29.618704,46.091682,63.292591,79.973633,93.440742,100.580521,102.600220,102.598839,101.800690,100.906120,98.868965,94.411644,85.334053,73.147316,58.136784,42.079517,26.672676,13.692114]
+distance: 58.705754
+revCount: 5871
+driveDuration: 0.322229
+recoveryDuration: 0.136446
+dragFactor: 71
+power: 148
+deltaTime: 16563
+16563.00,16520.34
+distance: 58.767795
+revCount: 5877
+deltaTime: 16603
+16603.00,16629.82
+distance: 58.829835
+revCount: 5883
+deltaTime: 16709
+16709.00,16725.04
+distance: 58.891875
+revCount: 5889
+deltaTime: 16862
+16862.00,16818.57
+distance: 58.953916
+revCount: 5895
+deltaTime: 16900
+16900.00,16927.30
+distance: 59.015956
+revCount: 5902
+deltaTime: 17009
+17009.00,17025.33
+distance: 59.077996
+revCount: 5908
+deltaTime: 17165
+17165.00,17120.79
+distance: 59.140037
+revCount: 5914
+deltaTime: 17159
+17159.00,17186.72
+distance: 59.202077
+revCount: 5920
+deltaTime: 17156
+17156.00,17172.47
+distance: 59.264117
+revCount: 5926
+deltaTime: 17099
+17099.00,17054.96
+distance: 59.326158
+revCount: 5933
+deltaTime: 16923
+16923.00,16950.34
+distance: 59.388365
+revCount: 5939
+deltaTime: 16804
+16804.00,16819.75
+distance: 59.450420
+revCount: 5945
+deltaTime: 16732
+16732.00,16689.74
+distance: 59.512476
+revCount: 5951
+deltaTime: 16516
+16516.00,16542.23
+distance: 59.574531
+revCount: 5957
+deltaTime: 16393
+16393.00,16408.36
+distance: 59.636587
+revCount: 5964
+deltaTime: 16294
+16294.00,16252.85
+distance: 59.698642
+revCount: 5970
+deltaTime: 16095
+16095.00,16120.57
+distance: 59.760698
+revCount: 5976
+deltaTime: 15985
+15985.00,15999.98
+distance: 59.822753
+revCount: 5982
+deltaTime: 15958
+15958.00,15917.70
+distance: 59.884809
+revCount: 5988
+deltaTime: 15772
+15772.00,15797.05
+distance: 59.946864
+revCount: 5995
+deltaTime: 15835
+15835.00,15849.84
+distance: 60.008920
+revCount: 6001
+deltaTime: 15914
+15914.00,15873.81
+distance: 60.070975
+revCount: 6007
+deltaTime: 15923
+15923.00,15948.29
+distance: 60.133031
+revCount: 6013
+deltaTime: 15983
+15983.00,15997.98
+distance: 60.195086
+revCount: 6020
+deltaTime: 16117
+16117.00,16076.29
+distance: 60.257142
+revCount: 6026
+deltaTime: 16127
+16127.00,16152.62
+distance: 60.319197
+revCount: 6032
+deltaTime: 16219
+16219.00,16234.20
+distance: 60.381253
+revCount: 6038
+deltaTime: 16388
+16388.00,16346.61
+distance: 60.443308
+revCount: 6044
+deltaTime: 16403
+16403.00,16429.05
+distance: 60.505364
+revCount: 6051
+deltaTime: 16523
+16523.00,16538.49
+distance: 60.567419
+revCount: 6057
+deltaTime: 16673
+16673.00,16630.89
+distance: 60.629475
+revCount: 6063
+deltaTime: 16718
+16718.00,16744.56
+deltaTime: 32
+handleForces: [7.222713,17.421171,30.947096,45.625771,61.161846,76.240387,88.357864,95.769569,99.803482,102.372635,103.023087,101.083282,94.354858,82.208916,68.158401,53.821186,39.423321,26.150148,16.689011,11.769575,8.191274]
+distance: 60.691530
+revCount: 6069
+driveDuration: 0.341359
+recoveryDuration: 0.186126
+dragFactor: 72
+power: 149
+deltaTime: 16819
+16819.00,16834.76
+distance: 60.753586
+revCount: 6075
+deltaTime: 16977
+16977.00,16934.12
+distance: 60.815641
+revCount: 6082
+deltaTime: 17009
+17009.00,17036.02
+distance: 60.877697
+revCount: 6088
+deltaTime: 17126
+17126.00,17142.05
+distance: 60.939753
+revCount: 6094
+deltaTime: 17285
+17285.00,17241.34
+distance: 61.001808
+revCount: 6100
+deltaTime: 17318
+17318.00,17345.51
+distance: 61.063864
+revCount: 6106
+deltaTime: 17392
+17392.00,17408.30
+distance: 61.125919
+revCount: 6113
+deltaTime: 17392
+17392.00,17348.07
+distance: 61.187975
+revCount: 6119
+deltaTime: 17223
+17223.00,17250.36
+distance: 61.250030
+revCount: 6125
+deltaTime: 17096
+17096.00,17112.02
+distance: 61.314076
+revCount: 6131
+deltaTime: 17009
+17009.00,16966.04
+distance: 61.376331
+revCount: 6138
+deltaTime: 16799
+16799.00,16825.78
+distance: 61.438585
+revCount: 6144
+deltaTime: 16667
+16667.00,16682.53
+distance: 61.500840
+revCount: 6150
+deltaTime: 16571
+16571.00,16529.14
+distance: 61.563094
+revCount: 6156
+deltaTime: 16373
+16373.00,16399.10
+distance: 61.625349
+revCount: 6163
+deltaTime: 16249
+16249.00,16264.14
+distance: 61.687603
+revCount: 6169
+deltaTime: 16186
+16186.00,16145.11
+distance: 61.749858
+revCount: 6175
+deltaTime: 15958
+15958.00,15983.44
+distance: 61.812112
+revCount: 6181
+deltaTime: 15914
+15914.00,15928.83
+distance: 61.874367
+revCount: 6187
+deltaTime: 15873
+15873.00,15832.91
+distance: 61.936622
+revCount: 6194
+deltaTime: 15817
+15817.00,15842.22
+distance: 61.998876
+revCount: 6200
+deltaTime: 15883
+15883.00,15897.80
+distance: 62.061131
+revCount: 6206
+deltaTime: 15977
+15977.00,15936.64
+distance: 62.123385
+revCount: 6212
+deltaTime: 16036
+16036.00,16061.57
+distance: 62.185640
+revCount: 6219
+deltaTime: 16113
+16113.00,16128.01
+distance: 62.247894
+revCount: 6225
+deltaTime: 16294
+16294.00,16252.84
+distance: 62.310149
+revCount: 6231
+deltaTime: 16301
+16301.00,16326.99
+distance: 62.372403
+revCount: 6237
+deltaTime: 16429
+16429.00,16444.31
+distance: 62.434658
+revCount: 6243
+deltaTime: 16564
+16564.00,16522.16
+distance: 62.496912
+revCount: 6250
+deltaTime: 16613
+16613.00,16639.49
+deltaTime: 33
+handleForces: [7.902521,18.773947,32.970081,48.624084,64.880959,79.921387,90.803993,97.012413,100.283134,102.010483,102.969765,102.465347,99.250076,92.807091,81.798691,68.133720,52.877735,37.021404,23.082340,12.194082]
+distance: 62.559167
+revCount: 6256
+driveDuration: 0.325600
+recoveryDuration: 0.171650
+dragFactor: 72
+power: 146
+deltaTime: 16713
+16713.00,16728.57
+distance: 62.621422
+revCount: 6262
+deltaTime: 16867
+16867.00,16824.39
+distance: 62.683676
+revCount: 6268
+deltaTime: 16901
+16901.00,16927.94
+distance: 62.745931
+revCount: 6275
+deltaTime: 17009
+17009.00,17024.85
+distance: 62.808185
+revCount: 6281
+deltaTime: 17175
+17175.00,17131.62
+distance: 62.870440
+revCount: 6287
+deltaTime: 17197
+17197.00,17224.42
+distance: 62.932694
+revCount: 6293
+deltaTime: 17325
+17325.00,17341.14
+distance: 62.994949
+revCount: 6299
+deltaTime: 17472
+17472.00,17427.87
+distance: 63.057203
+revCount: 6306
+deltaTime: 17384
+17384.00,17411.71
+distance: 63.119458
+revCount: 6312
+deltaTime: 17314
+17314.00,17330.13
+distance: 63.181713
+revCount: 6318
+deltaTime: 17237
+17237.00,17193.46
+distance: 63.241788
+revCount: 6324
+deltaTime: 17005
+17005.00,17032.21
+distance: 63.303845
+revCount: 6330
+deltaTime: 16870
+16870.00,16885.53
+distance: 63.365901
+revCount: 6337
+deltaTime: 16767
+16767.00,16724.73
+distance: 63.427958
+revCount: 6343
+deltaTime: 16552
+16552.00,16578.49
+distance: 63.490014
+revCount: 6349
+deltaTime: 16407
+16407.00,16422.11
+distance: 63.552071
+revCount: 6355
+deltaTime: 16300
+16300.00,16258.91
+distance: 63.614127
+revCount: 6361
+deltaTime: 16081
+16081.00,16106.74
+distance: 63.676184
+revCount: 6368
+deltaTime: 15988
+15988.00,16002.72
+distance: 63.738240
+revCount: 6374
+deltaTime: 15997
+15997.00,15956.67
+distance: 63.800297
+revCount: 6380
+deltaTime: 15976
+15976.00,16001.57
+distance: 63.862353
+revCount: 6386
+deltaTime: 15992
+15992.00,16006.72
+distance: 63.924410
+revCount: 6392
+deltaTime: 16088
+16088.00,16047.44
+distance: 63.986466
+revCount: 6399
+deltaTime: 16063
+16063.00,16088.71
+distance: 64.048523
+revCount: 6405
+deltaTime: 16135
+16135.00,16149.86
+distance: 64.110579
+revCount: 6411
+deltaTime: 16290
+16290.00,16248.93
+distance: 64.172636
+revCount: 6417
+deltaTime: 16305
+16305.00,16331.09
+distance: 64.234692
+revCount: 6423
+deltaTime: 16427
+16427.00,16442.12
+distance: 64.296749
+revCount: 6430
+deltaTime: 16575
+16575.00,16533.21
+distance: 64.358805
+revCount: 6436
+deltaTime: 16617
+16617.00,16643.59
+distance: 64.420862
+revCount: 6442
+deltaTime: 16716
+16716.00,16731.39
+distance: 64.482918
+revCount: 6448
+deltaTime: 16882
+16882.00,16839.44
+deltaTime: 34
+handleForces: [5.506913,14.578174,27.114101,42.808495,59.620586,76.084885,89.484070,98.454391,104.221008,107.180183,107.553032,103.680954,94.583260,82.921661,69.134331,54.596153,40.584057,28.714510,20.990227,14.817996,9.593400]
+distance: 64.544975
+revCount: 6454
+driveDuration: 0.344021
+recoveryDuration: 0.188560
+dragFactor: 72
+power: 144
+deltaTime: 16923
+16923.00,16950.08
+distance: 64.607031
+revCount: 6461
+deltaTime: 17029
+17029.00,17044.68
+distance: 64.669088
+revCount: 6467
+deltaTime: 17180
+17180.00,17136.69
+distance: 64.731144
+revCount: 6473
+deltaTime: 17232
+17232.00,17259.58
+distance: 64.793201
+revCount: 6479
+deltaTime: 17335
+17335.00,17350.96
+distance: 64.855257
+revCount: 6486
+deltaTime: 17497
+17497.00,17452.89
+distance: 64.917314
+revCount: 6492
+deltaTime: 17542
+17542.00,17570.07
+distance: 64.979370
+revCount: 6498
+deltaTime: 17580
+17580.00,17596.19
+distance: 65.041427
+revCount: 6504
+deltaTime: 17588
+17588.00,17543.66
+distance: 65.103483
+revCount: 6510
+deltaTime: 17374
+17374.00,17401.80
+distance: 65.165539
+revCount: 6517
+deltaTime: 17253
+17253.00,17268.89
+distance: 65.231445
+revCount: 6523
+deltaTime: 17160
+17160.00,17117.71
+distance: 65.293851
+revCount: 6529
+deltaTime: 16919
+16919.00,16944.68
+distance: 65.356258
+revCount: 6536
+deltaTime: 16779
+16779.00,16794.89
+distance: 65.418664
+revCount: 6542
+deltaTime: 16692
+16692.00,16650.86
+distance: 65.481070
+revCount: 6548
+deltaTime: 16472
+16472.00,16497.00
+distance: 65.543477
+revCount: 6554
+deltaTime: 16333
+16333.00,16348.47
+distance: 65.605883
+revCount: 6561
+deltaTime: 16266
+16266.00,16225.91
+distance: 65.668290
+revCount: 6567
+deltaTime: 16100
+16100.00,16124.43
+distance: 65.730696
+revCount: 6573
+deltaTime: 16040
+16040.00,16055.19
+distance: 65.793102
+revCount: 6579
+deltaTime: 16085
+16085.00,16045.36
+distance: 65.855509
+revCount: 6586
+deltaTime: 15986
+15986.00,16010.26
+distance: 65.917915
+revCount: 6592
+deltaTime: 16045
+16045.00,16060.19
+distance: 65.980321
+revCount: 6598
+deltaTime: 16164
+16164.00,16124.16
+distance: 66.042728
+revCount: 6604
+deltaTime: 16207
+16207.00,16231.60
+distance: 66.105134
+revCount: 6611
+deltaTime: 16309
+16309.00,16324.44
+distance: 66.167541
+revCount: 6617
+deltaTime: 16465
+16465.00,16424.42
+distance: 66.229947
+revCount: 6623
+deltaTime: 16495
+16495.00,16520.03
+distance: 66.292353
+revCount: 6629
+deltaTime: 16614
+16614.00,16629.73
+distance: 66.354760
+revCount: 6635
+deltaTime: 16761
+16761.00,16719.69
+distance: 66.417166
+revCount: 6642
+deltaTime: 16794
+16794.00,16819.49
+deltaTime: 35
+handleForces: [9.860070,21.350988,36.584332,52.388557,68.836075,83.722763,94.193466,100.081528,103.017639,104.595825,103.623169,100.408928,94.145241,85.759865,74.839134,60.815365,45.923466,32.194897,21.073082,11.765446]
+distance: 66.479573
+revCount: 6648
+driveDuration: 0.328658
+recoveryDuration: 0.190569
+dragFactor: 73
+power: 143
+deltaTime: 16913
+16913.00,16929.02
+distance: 66.541979
+revCount: 6654
+deltaTime: 17060
+17060.00,17017.96
+distance: 66.604385
+revCount: 6660
+deltaTime: 17101
+17101.00,17126.95
+distance: 66.666792
+revCount: 6667
+deltaTime: 17222
+17222.00,17238.31
+distance: 66.729198
+revCount: 6673
+deltaTime: 17384
+17384.00,17341.16
+distance: 66.791604
+revCount: 6679
+deltaTime: 17410
+17410.00,17436.42
+distance: 66.854011
+revCount: 6685
+deltaTime: 17526
+17526.00,17542.60
+distance: 66.916417
+revCount: 6692
+deltaTime: 17616
+17616.00,17572.58
+distance: 66.978824
+revCount: 6698
+deltaTime: 17457
+17457.00,17483.49
+distance: 67.041230
+revCount: 6704
+deltaTime: 17336
+17336.00,17352.42
+distance: 67.103636
+revCount: 6710
+deltaTime: 17249
+17249.00,17206.49
+distance: 67.165171
+revCount: 6717
+deltaTime: 17009
+17009.00,17035.39
+distance: 67.227498
+revCount: 6723
+deltaTime: 16875
+16875.00,16889.97
+distance: 67.289825
+revCount: 6729
+deltaTime: 16763
+16763.00,16722.12
+distance: 67.352152
+revCount: 6735
+deltaTime: 16533
+16533.00,16558.65
+distance: 67.414479
+revCount: 6741
+deltaTime: 16367
+16367.00,16381.52
+distance: 67.476806
+revCount: 6748
+deltaTime: 16256
+16256.00,16216.36
+distance: 67.539133
+revCount: 6754
+deltaTime: 16023
+16023.00,16047.86
+distance: 67.601460
+revCount: 6760
+deltaTime: 15978
+15978.00,15992.17
+distance: 67.663787
+revCount: 6766
+deltaTime: 15977
+15977.00,15938.04
+distance: 67.726114
+revCount: 6773
+deltaTime: 15922
+15922.00,15946.70
+distance: 67.788442
+revCount: 6779
+deltaTime: 15949
+15949.00,15963.15
+distance: 67.850769
+revCount: 6785
+deltaTime: 16015
+16015.00,15975.95
+distance: 67.913096
+revCount: 6791
+deltaTime: 16007
+16007.00,16031.84
+distance: 67.975423
+revCount: 6798
+deltaTime: 16058
+16058.00,16072.24
+distance: 68.037750
+revCount: 6804
+deltaTime: 16207
+16207.00,16167.48
+distance: 68.100077
+revCount: 6810
+deltaTime: 16219
+16219.00,16244.16
+distance: 68.162404
+revCount: 6816
+deltaTime: 16328
+16328.00,16342.48
+distance: 68.224731
+revCount: 6822
+deltaTime: 16472
+16472.00,16431.83
+distance: 68.287058
+revCount: 6829
+deltaTime: 16508
+16508.00,16533.61
+distance: 68.349385
+revCount: 6835
+deltaTime: 16607
+16607.00,16621.73
+distance: 68.411713
+revCount: 6841
+deltaTime: 16763
+16763.00,16722.12
+distance: 68.474040
+revCount: 6847
+deltaTime: 16802
+16802.00,16828.07
+deltaTime: 36
+handleForces: [11.233141,23.890081,38.934788,55.280056,72.031197,87.084839,97.803520,104.523079,109.310104,112.512703,111.778336,106.274269,97.354118,85.194260,71.613708,56.792122,44.054012,34.213383,25.887409,19.351109,13.363330,8.583115]
+distance: 68.536367
+revCount: 6854
+driveDuration: 0.359653
+recoveryDuration: 0.190242
+dragFactor: 72
+power: 142
+deltaTime: 16901
+16901.00,16915.99
+distance: 68.598694
+revCount: 6860
+deltaTime: 17066
+17066.00,17024.39
+distance: 68.661021
+revCount: 6866
+deltaTime: 17092
+17092.00,17118.52
+distance: 68.723348
+revCount: 6872
+deltaTime: 17215
+17215.00,17230.27
+distance: 68.785675
+revCount: 6879
+deltaTime: 17363
+17363.00,17320.66
+distance: 68.848002
+revCount: 6885
+deltaTime: 17328
+17328.00,17354.89
+distance: 68.910329
+revCount: 6891
+deltaTime: 17265
+17265.00,17280.31
+distance: 68.972656
+revCount: 6897
+deltaTime: 17164
+17164.00,17122.15
+distance: 69.034984
+revCount: 6903
+deltaTime: 16946
+16946.00,16972.29
+distance: 69.091364
+revCount: 6909
+deltaTime: 16808
+16808.00,16823.50
+distance: 69.153031
+revCount: 6915
+deltaTime: 16704
+16704.00,16663.21
+distance: 69.214697
+revCount: 6921
+deltaTime: 16486
+16486.00,16511.05
+distance: 69.276363
+revCount: 6928
+deltaTime: 16353
+16353.00,16368.08
+distance: 69.338030
+revCount: 6934
+deltaTime: 16292
+16292.00,16252.22
+distance: 69.399696
+revCount: 6940
+deltaTime: 16098
+16098.00,16122.46
+distance: 69.461363
+revCount: 6946
+deltaTime: 15973
+15973.00,15987.73
+distance: 69.523029
+revCount: 6952
+deltaTime: 15946
+15946.00,15907.06
+distance: 69.584695
+revCount: 6958
+deltaTime: 15776
+15776.00,15799.97
+distance: 69.646362
+revCount: 6965
+deltaTime: 15760
+15760.00,15774.53
+distance: 69.708028
+revCount: 6971
+deltaTime: 15842
+15842.00,15803.32
+distance: 69.769695
+revCount: 6977
+deltaTime: 15802
+15802.00,15826.01
+distance: 69.831361
+revCount: 6983
+deltaTime: 15898
+15898.00,15912.66
+distance: 69.893027
+revCount: 6989
+deltaTime: 16005
+16005.00,15965.92
+distance: 69.954694
+revCount: 6995
+deltaTime: 16073
+16073.00,16097.43
+distance: 70.016360
+revCount: 7002
+deltaTime: 16147
+16147.00,16161.89
+distance: 70.078026
+revCount: 7008
+deltaTime: 16317
+16317.00,16277.16
+distance: 70.139693
+revCount: 7014
+deltaTime: 16341
+16341.00,16365.83
+distance: 70.201359
+revCount: 7020
+deltaTime: 16455
+16455.00,16470.17
+distance: 70.263026
+revCount: 7026
+deltaTime: 16601
+16601.00,16560.47
+deltaTime: 37
+handleForces: [11.783464,24.675999,39.558762,56.453850,73.446548,88.450523,98.445892,102.386063,103.298271,103.333084,102.343521,99.572739,94.531227,85.847641,74.402390,61.113400,46.461060,32.269882,19.592552,11.266729]
+distance: 70.324692
+revCount: 7032
+driveDuration: 0.323642
+recoveryDuration: 0.154335
+dragFactor: 70
+power: 141
+deltaTime: 16633
+16633.00,16658.28
+distance: 70.386358
+revCount: 7039
+deltaTime: 16746
+16746.00,16761.44
+distance: 70.448025
+revCount: 7045
+deltaTime: 16902
+16902.00,16860.73
+distance: 70.509691
+revCount: 7051
+deltaTime: 16935
+16935.00,16960.74
+distance: 70.571358
+revCount: 7057
+deltaTime: 17053
+17053.00,17068.72
+distance: 70.633024
+revCount: 7063
+deltaTime: 17221
+17221.00,17178.95
+distance: 70.694690
+revCount: 7069
+deltaTime: 17240
+17240.00,17266.20
+distance: 70.756357
+revCount: 7076
+deltaTime: 17350
+17350.00,17366.00
+distance: 70.818023
+revCount: 7082
+deltaTime: 17442
+17442.00,17399.41
+distance: 70.879690
+revCount: 7088
+deltaTime: 17294
+17294.00,17320.28
+distance: 70.941356
+revCount: 7094
+deltaTime: 17215
+17215.00,17230.87
+distance: 71.003022
+revCount: 7100
+deltaTime: 17165
+17165.00,17123.09
+distance: 71.069779
+revCount: 7107
+deltaTime: 16934
+16934.00,16960.03
+distance: 71.131870
+revCount: 7113
+deltaTime: 16819
+16819.00,16834.77
+distance: 71.193960
+revCount: 7119
+deltaTime: 16724
+16724.00,16682.37
+distance: 71.256051
+revCount: 7126
+deltaTime: 16514
+16514.00,16539.62
+distance: 71.318142
+revCount: 7132
+deltaTime: 16378
+16378.00,16393.36
+distance: 71.380232
+revCount: 7138
+deltaTime: 16254
+16254.00,16213.54
+distance: 71.442323
+revCount: 7144
+deltaTime: 16139
+16139.00,16164.04
+distance: 71.504413
+revCount: 7150
+deltaTime: 16121
+16121.00,16136.12
+distance: 71.566504
+revCount: 7157
+deltaTime: 16231
+16231.00,16190.60
+distance: 71.628594
+revCount: 7163
+deltaTime: 16179
+16179.00,16204.10
+distance: 71.690685
+revCount: 7169
+deltaTime: 16230
+16230.00,16245.22
+distance: 71.752776
+revCount: 7175
+deltaTime: 16335
+16335.00,16294.34
+distance: 71.814866
+revCount: 7181
+deltaTime: 16323
+16323.00,16348.33
+distance: 71.876957
+revCount: 7188
+deltaTime: 16404
+16404.00,16419.38
+distance: 71.939047
+revCount: 7194
+deltaTime: 16539
+16539.00,16497.83
+distance: 72.001138
+revCount: 7200
+deltaTime: 16587
+16587.00,16612.74
+distance: 72.063229
+revCount: 7206
+deltaTime: 16684
+16684.00,16699.64
+distance: 72.125319
+revCount: 7213
+deltaTime: 16846
+16846.00,16804.07
+distance: 72.187410
+revCount: 7219
+deltaTime: 16869
+16869.00,16895.17
+distance: 72.249500
+revCount: 7225
+deltaTime: 16981
+16981.00,16996.92
+distance: 72.311591
+revCount: 7231
+deltaTime: 17139
+17139.00,17096.34
+deltaTime: 38
+handleForces: [9.963474,21.546118,35.527111,50.475307,65.856308,79.883865,89.627380,95.983994,100.643723,101.290100,95.894066,86.087471,74.397766,61.023281,47.258415,34.770962,26.775644,21.577211,16.712042,12.361514,8.375048]
+distance: 72.373682
+revCount: 7237
+driveDuration: 0.347220
+recoveryDuration: 0.205188
+dragFactor: 72
+power: 146
+deltaTime: 17173
+17173.00,17199.65
+distance: 72.435772
+revCount: 7244
+deltaTime: 17291
+17291.00,17307.21
+distance: 72.497863
+revCount: 7250
+deltaTime: 17447
+17447.00,17403.57
+distance: 72.559953
+revCount: 7256
+deltaTime: 17484
+17484.00,17511.13
+distance: 72.622044
+revCount: 7262
+deltaTime: 17608
+17608.00,17624.51
+distance: 72.684134
+revCount: 7268
+deltaTime: 17729
+17729.00,17684.87
+distance: 72.746225
+revCount: 7275
+deltaTime: 17584
+17584.00,17611.28
+distance: 72.808316
+revCount: 7281
+deltaTime: 17463
+17463.00,17479.37
+distance: 72.870406
+revCount: 7287
+deltaTime: 17373
+17373.00,17329.75
+distance: 72.929598
+revCount: 7293
+deltaTime: 17116
+17116.00,17142.80
+distance: 72.991366
+revCount: 7299
+deltaTime: 16992
+16992.00,17007.81
+distance: 73.053135
+revCount: 7305
+deltaTime: 16882
+16882.00,16839.87
+distance: 73.114903
+revCount: 7311
+deltaTime: 16661
+16661.00,16687.08
+distance: 73.176672
+revCount: 7318
+deltaTime: 16529
+16529.00,16544.38
+distance: 73.238440
+revCount: 7324
+deltaTime: 16455
+16455.00,16413.93
+distance: 73.300209
+revCount: 7330
+deltaTime: 16229
+16229.00,16254.41
+distance: 73.361977
+revCount: 7336
+deltaTime: 16155
+16155.00,16170.03
+distance: 73.423746
+revCount: 7342
+deltaTime: 16107
+16107.00,16066.80
+distance: 73.485514
+revCount: 7349
+deltaTime: 16030
+16030.00,16055.09
+distance: 73.547283
+revCount: 7355
+deltaTime: 16020
+16020.00,16034.90
+distance: 73.609051
+revCount: 7361
+deltaTime: 16109
+16109.00,16068.80
+distance: 73.670819
+revCount: 7367
+deltaTime: 16102
+16102.00,16127.21
+distance: 73.732588
+revCount: 7373
+deltaTime: 16199
+16199.00,16214.07
+distance: 73.794356
+revCount: 7379
+deltaTime: 16352
+16352.00,16311.19
+distance: 73.856125
+revCount: 7386
+deltaTime: 16389
+16389.00,16414.66
+distance: 73.917893
+revCount: 7392
+deltaTime: 16490
+16490.00,16505.34
+distance: 73.979662
+revCount: 7398
+deltaTime: 16653
+16653.00,16611.44
+distance: 74.041430
+revCount: 7404
+deltaTime: 16669
+16669.00,16695.10
+distance: 74.103199
+revCount: 7410
+deltaTime: 16795
+16795.00,16810.62
+deltaTime: 39
+handleForces: [8.094427,19.830500,34.092194,50.477428,67.376350,83.184532,94.030014,99.550735,102.030510,102.920586,102.457451,99.744148,94.419151,86.109589,75.554985,62.426208,47.844269,33.701099,21.738152,12.578230]
+distance: 74.164967
+revCount: 7416
+driveDuration: 0.328966
+recoveryDuration: 0.157147
+dragFactor: 71
+power: 136
+deltaTime: 16944
+16944.00,16901.71
+distance: 74.226736
+revCount: 7423
+deltaTime: 16987
+16987.00,17013.59
+distance: 74.288504
+revCount: 7429
+deltaTime: 17091
+17091.00,17106.90
+distance: 74.350273
+revCount: 7435
+deltaTime: 17251
+17251.00,17207.95
+distance: 74.412041
+revCount: 7441
+deltaTime: 17293
+17293.00,17320.07
+distance: 74.473810
+revCount: 7447
+deltaTime: 17409
+17409.00,17425.19
+distance: 74.535578
+revCount: 7454
+deltaTime: 17578
+17578.00,17534.13
+distance: 74.597347
+revCount: 7460
+deltaTime: 17607
+17607.00,17634.56
+distance: 74.659115
+revCount: 7466
+deltaTime: 17720
+17720.00,17736.48
+distance: 74.720883
+revCount: 7472
+deltaTime: 17757
+17757.00,17712.68
+distance: 74.782652
+revCount: 7478
+deltaTime: 17554
+17554.00,17581.48
+distance: 74.844420
+revCount: 7484
+deltaTime: 17406
+17406.00,17422.19
+distance: 74.911254
+revCount: 7491
+deltaTime: 17281
+17281.00,17238.18
+distance: 74.973444
+revCount: 7497
+deltaTime: 17013
+17013.00,17039.43
+distance: 75.035635
+revCount: 7504
+deltaTime: 16852
+16852.00,16867.47
+distance: 75.097825
+revCount: 7510
+deltaTime: 16751
+16751.00,16709.60
+distance: 75.160016
+revCount: 7516
+deltaTime: 16500
+16500.00,16525.63
+distance: 75.222206
+revCount: 7522
+deltaTime: 16336
+16336.00,16351.00
+distance: 75.284397
+revCount: 7528
+deltaTime: 16248
+16248.00,16207.84
+distance: 75.346587
+revCount: 7535
+deltaTime: 16114
+16114.00,16139.03
+distance: 75.408778
+revCount: 7541
+deltaTime: 16111
+16111.00,16125.79
+distance: 75.470969
+revCount: 7547
+deltaTime: 16163
+16163.00,16123.05
+distance: 75.533159
+revCount: 7553
+deltaTime: 16160
+16160.00,16185.10
+distance: 75.595350
+revCount: 7560
+deltaTime: 16186
+16186.00,16200.86
+distance: 75.657540
+revCount: 7566
+deltaTime: 16320
+16320.00,16279.67
+distance: 75.719731
+revCount: 7572
+deltaTime: 16298
+16298.00,16323.32
+distance: 75.781921
+revCount: 7578
+deltaTime: 16382
+16382.00,16397.04
+distance: 75.844112
+revCount: 7584
+deltaTime: 16540
+16540.00,16499.12
+distance: 75.906302
+revCount: 7591
+deltaTime: 16560
+16560.00,16585.72
+distance: 75.968493
+revCount: 7597
+deltaTime: 16676
+16676.00,16691.31
+distance: 76.030683
+revCount: 7603
+deltaTime: 16823
+16823.00,16781.42
+distance: 76.092874
+revCount: 7609
+deltaTime: 16864
+16864.00,16890.19
+distance: 76.155065
+revCount: 7616
+deltaTime: 16963
+16963.00,16978.57
+distance: 76.217255
+revCount: 7622
+deltaTime: 17140
+17140.00,17097.64
+deltaTime: 40
+handleForces: [3.542270,13.763494,29.272913,46.329742,64.715813,83.081413,97.486801,106.342850,111.068527,112.848305,109.892693,102.503716,92.131439,79.119507,64.158432,48.870743,36.550953,27.519779,20.442354,14.944221,10.665749,7.184289]
+distance: 76.279446
+revCount: 7628
+driveDuration: 0.364227
+recoveryDuration: 0.208591
+dragFactor: 72
+power: 140
+deltaTime: 17167
+17167.00,17193.67
+distance: 76.341636
+revCount: 7634
+deltaTime: 17273
+17273.00,17288.86
+distance: 76.403827
+revCount: 7640
+deltaTime: 17447
+17447.00,17403.88
+distance: 76.466017
+revCount: 7647
+deltaTime: 17485
+17485.00,17512.16
+distance: 76.528208
+revCount: 7653
+deltaTime: 17597
+17597.00,17613.16
+distance: 76.590398
+revCount: 7659
+deltaTime: 17773
+17773.00,17729.07
+distance: 76.652589
+revCount: 7665
+deltaTime: 17731
+17731.00,17758.54
+distance: 76.714779
+revCount: 7671
+deltaTime: 17659
+17659.00,17675.21
+distance: 76.776970
+revCount: 7678
+deltaTime: 17574
+17574.00,17530.57
+distance: 76.839160
+revCount: 7684
+deltaTime: 17344
+17344.00,17370.94
+distance: 76.902226
+revCount: 7690
+deltaTime: 17189
+17189.00,17205.62
+distance: 76.964504
+revCount: 7696
+deltaTime: 17100
+17100.00,17057.44
+distance: 77.026781
+revCount: 7703
+deltaTime: 16871
+16871.00,16896.68
+distance: 77.089059
+revCount: 7709
+deltaTime: 16737
+16737.00,16753.18
+distance: 77.151337
+revCount: 7715
+deltaTime: 16694
+16694.00,16652.45
+distance: 77.213615
+revCount: 7721
+deltaTime: 16446
+16446.00,16471.03
+distance: 77.275893
+revCount: 7728
+deltaTime: 16356
+16356.00,16371.81
+distance: 77.338171
+revCount: 7734
+deltaTime: 16321
+16321.00,16280.38
+distance: 77.400449
+revCount: 7740
+deltaTime: 16223
+16223.00,16247.69
+distance: 77.462727
+revCount: 7746
+deltaTime: 16239
+16239.00,16254.70
+distance: 77.525005
+revCount: 7753
+deltaTime: 16324
+16324.00,16283.37
+distance: 77.587283
+revCount: 7759
+deltaTime: 16321
+16321.00,16345.84
+distance: 77.649561
+revCount: 7765
+deltaTime: 16406
+16406.00,16421.86
+distance: 77.711839
+revCount: 7771
+deltaTime: 16563
+16563.00,16521.78
+distance: 77.774117
+revCount: 7777
+deltaTime: 16588
+16588.00,16613.25
+distance: 77.836395
+revCount: 7784
+deltaTime: 16702
+16702.00,16718.15
+distance: 77.898673
+revCount: 7790
+deltaTime: 16861
+16861.00,16819.03
+distance: 77.960951
+revCount: 7796
+deltaTime: 16881
+16881.00,16906.69
+distance: 78.023229
+revCount: 7802
+deltaTime: 16998
+16998.00,17014.43
+distance: 78.085507
+revCount: 7809
+deltaTime: 17152
+17152.00,17109.31
+deltaTime: 41
+handleForces: [9.746975,22.169645,37.704582,54.264492,70.882751,85.354317,94.498779,98.731689,99.723763,99.565224,97.287971,92.316544,84.388283,73.802444,61.517361,47.509682,33.962547,22.382864,13.706962,7.691103]
+distance: 78.147785
+revCount: 7815
+driveDuration: 0.332935
+recoveryDuration: 0.175071
+dragFactor: 72
+power: 139
+deltaTime: 17186
+17186.00,17212.16
+distance: 78.210063
+revCount: 7821
+deltaTime: 17307
+17307.00,17323.73
+distance: 78.272341
+revCount: 7827
+deltaTime: 17467
+17467.00,17423.53
+distance: 78.334619
+revCount: 7833
+deltaTime: 17491
+17491.00,17517.62
+distance: 78.396897
+revCount: 7840
+deltaTime: 17614
+17614.00,17631.03
+distance: 78.459175
+revCount: 7846
+deltaTime: 17784
+17784.00,17739.74
+distance: 78.521453
+revCount: 7852
+deltaTime: 17804
+17804.00,17831.10
+distance: 78.583731
+revCount: 7858
+deltaTime: 17871
+17871.00,17888.28
+distance: 78.646009
+revCount: 7865
+deltaTime: 17865
+17865.00,17820.54
+distance: 78.708287
+revCount: 7871
+deltaTime: 17644
+17644.00,17670.86
+distance: 78.770565
+revCount: 7877
+deltaTime: 17495
+17495.00,17511.91
+distance: 78.829207
+revCount: 7883
+deltaTime: 17394
+17394.00,17350.51
+distance: 78.891154
+revCount: 7889
+deltaTime: 17161
+17161.00,17188.15
+distance: 78.953102
+revCount: 7895
+deltaTime: 17011
+17011.00,17026.61
+distance: 79.015049
+revCount: 7902
+deltaTime: 16922
+16922.00,16879.69
+distance: 79.076996
+revCount: 7908
+deltaTime: 16689
+16689.00,16715.41
+distance: 79.138944
+revCount: 7914
+deltaTime: 16547
+16547.00,16562.19
+distance: 79.200891
+revCount: 7920
+deltaTime: 16453
+16453.00,16411.87
+distance: 79.262839
+revCount: 7926
+deltaTime: 16309
+16309.00,16334.81
+distance: 79.324786
+revCount: 7932
+deltaTime: 16310
+16310.00,16324.97
+distance: 79.386734
+revCount: 7939
+deltaTime: 16399
+16399.00,16358.00
+distance: 79.448681
+revCount: 7945
+deltaTime: 16371
+16371.00,16396.90
+distance: 79.510628
+revCount: 7951
+deltaTime: 16445
+16445.00,16460.09
+distance: 79.572576
+revCount: 7957
+deltaTime: 16578
+16578.00,16536.55
+distance: 79.634523
+revCount: 7963
+deltaTime: 16581
+16581.00,16607.24
+distance: 79.696471
+revCount: 7970
+deltaTime: 16693
+16693.00,16708.32
+distance: 79.758418
+revCount: 7976
+deltaTime: 16855
+16855.00,16812.86
+distance: 79.820365
+revCount: 7982
+deltaTime: 16881
+16881.00,16907.71
+distance: 79.882313
+revCount: 7988
+deltaTime: 16991
+16991.00,17006.59
+distance: 79.944260
+revCount: 7994
+deltaTime: 17156
+17156.00,17113.11
+distance: 80.006208
+revCount: 8001
+deltaTime: 17186
+17186.00,17213.19
+deltaTime: 42
+handleForces: [9.532499,21.123312,35.422310,51.424232,67.656403,82.428032,93.057800,98.700203,101.459282,103.213066,101.779381,95.817352,85.739639,73.049599,58.617641,42.960876,29.409422,19.472618,12.822880,8.183445]
+distance: 80.068155
+revCount: 8007
+driveDuration: 0.334905
+recoveryDuration: 0.193565
+dragFactor: 71
+power: 133
+deltaTime: 17310
+17310.00,17325.89
+distance: 80.130102
+revCount: 8013
+deltaTime: 17468
+17468.00,17424.33
+distance: 80.192050
+revCount: 8019
+deltaTime: 17515
+17515.00,17542.71
+distance: 80.253997
+revCount: 8025
+deltaTime: 17630
+17630.00,17646.18
+distance: 80.315945
+revCount: 8032
+deltaTime: 17800
+17800.00,17755.50
+distance: 80.377892
+revCount: 8038
+deltaTime: 17831
+17831.00,17859.21
+distance: 80.439840
+revCount: 8044
+deltaTime: 17861
+17861.00,17877.39
+distance: 80.501787
+revCount: 8050
+deltaTime: 17835
+17835.00,17790.41
+distance: 80.563734
+revCount: 8056
+deltaTime: 17612
+17612.00,17639.87
+distance: 80.625682
+revCount: 8063
+deltaTime: 17470
+17470.00,17486.03
+distance: 80.693029
+revCount: 8069
+deltaTime: 17377
+17377.00,17333.64
+distance: 80.755516
+revCount: 8076
+deltaTime: 17143
+17143.00,17170.10
+distance: 80.818004
+revCount: 8082
+deltaTime: 17007
+17007.00,17022.55
+distance: 80.880491
+revCount: 8088
+deltaTime: 16912
+16912.00,16869.80
+distance: 80.942979
+revCount: 8094
+deltaTime: 16713
+16713.00,16739.42
+distance: 81.005466
+revCount: 8101
+deltaTime: 16570
+16570.00,16585.15
+distance: 81.067953
+revCount: 8107
+deltaTime: 16509
+16509.00,16467.81
+distance: 81.130441
+revCount: 8113
+deltaTime: 16322
+16322.00,16347.80
+distance: 81.192928
+revCount: 8119
+deltaTime: 16301
+16301.00,16315.91
+distance: 81.255415
+revCount: 8126
+deltaTime: 16337
+16337.00,16296.24
+distance: 81.317903
+revCount: 8132
+deltaTime: 16317
+16317.00,16342.80
+distance: 81.380390
+revCount: 8138
+deltaTime: 16369
+16369.00,16383.97
+distance: 81.442878
+revCount: 8144
+deltaTime: 16521
+16521.00,16479.78
+distance: 81.505365
+revCount: 8151
+deltaTime: 16533
+16533.00,16559.14
+distance: 81.567852
+revCount: 8157
+deltaTime: 16660
+16660.00,16675.23
+distance: 81.630340
+revCount: 8163
+deltaTime: 16794
+16794.00,16752.10
+distance: 81.692827
+revCount: 8169
+deltaTime: 16843
+16843.00,16869.63
+distance: 81.755315
+revCount: 8176
+deltaTime: 16937
+16937.00,16952.49
+distance: 81.817802
+revCount: 8182
+deltaTime: 17106
+17106.00,17063.32
+distance: 81.880289
+revCount: 8188
+deltaTime: 17137
+17137.00,17164.09
+deltaTime: 43
+handleForces: [10.205256,22.866224,38.953846,54.846458,70.955452,84.626099,93.380905,97.536125,99.228432,99.925316,99.440132,95.756187,88.565506,78.462852,65.806633,51.643284,36.767422,24.266443,15.079339,8.711962]
+distance: 81.942777
+revCount: 8194
+driveDuration: 0.334381
+recoveryDuration: 0.176343
+dragFactor: 73
+power: 136
+deltaTime: 17255
+17255.00,17270.78
+distance: 82.005264
+revCount: 8201
+deltaTime: 17428
+17428.00,17384.51
+distance: 82.067752
+revCount: 8207
+deltaTime: 17450
+17450.00,17477.59
+distance: 82.130239
+revCount: 8213
+deltaTime: 17575
+17575.00,17591.07
+distance: 82.192726
+revCount: 8219
+deltaTime: 17755
+17755.00,17710.70
+distance: 82.255214
+revCount: 8226
+deltaTime: 17775
+17775.00,17803.10
+distance: 82.317701
+revCount: 8232
+deltaTime: 17899
+17899.00,17915.37
+distance: 82.380188
+revCount: 8238
+deltaTime: 18050
+18050.00,18004.96
+distance: 82.442676
+revCount: 8244
+deltaTime: 17931
+17931.00,17959.35
+distance: 82.505163
+revCount: 8251
+deltaTime: 17804
+17804.00,17820.28
+distance: 82.567651
+revCount: 8257
+deltaTime: 17686
+17686.00,17641.87
+distance: 82.629485
+revCount: 8263
+deltaTime: 17418
+17418.00,17445.67
+distance: 82.691913
+revCount: 8269
+deltaTime: 17250
+17250.00,17266.41
+distance: 82.754341
+revCount: 8275
+deltaTime: 17134
+17134.00,17090.48
+distance: 82.816769
+revCount: 8282
+deltaTime: 16881
+16881.00,16907.81
+distance: 82.879197
+revCount: 8288
+deltaTime: 16732
+16732.00,16747.92
+distance: 82.941625
+revCount: 8294
+deltaTime: 16608
+16608.00,16565.82
+distance: 83.004053
+revCount: 8300
+deltaTime: 16399
+16399.00,16425.05
+distance: 83.066481
+revCount: 8307
+deltaTime: 16299
+16299.00,16314.51
+distance: 83.128909
+revCount: 8313
+deltaTime: 16292
+16292.00,16250.62
+distance: 83.191337
+revCount: 8319
+deltaTime: 16201
+16201.00,16226.73
+distance: 83.253765
+revCount: 8325
+deltaTime: 16233
+16233.00,16248.45
+distance: 83.316193
+revCount: 8332
+deltaTime: 16312
+16312.00,16270.57
+distance: 83.378621
+revCount: 8338
+deltaTime: 16341
+16341.00,16366.96
+distance: 83.441049
+revCount: 8344
+deltaTime: 16392
+16392.00,16407.60
+distance: 83.503477
+revCount: 8350
+deltaTime: 16564
+16564.00,16521.93
+distance: 83.565905
+revCount: 8357
+deltaTime: 16568
+16568.00,16594.32
+distance: 83.628334
+revCount: 8363
+deltaTime: 16689
+16689.00,16704.88
+distance: 83.690762
+revCount: 8369
+deltaTime: 16840
+16840.00,16797.23
+distance: 83.753190
+revCount: 8375
+deltaTime: 16884
+16884.00,16910.82
+distance: 83.815618
+revCount: 8382
+deltaTime: 16985
+16985.00,17001.16
+distance: 83.878046
+revCount: 8388
+deltaTime: 17157
+17157.00,17113.42
+deltaTime: 44
+handleForces: [6.103649,17.028860,31.950689,49.196896,66.816582,83.962769,97.200562,105.013412,108.741035,109.855103,108.636307,104.468575,97.191620,86.538620,73.602943,59.056438,44.738132,32.137753,22.152348,14.542896,8.841752]
+distance: 83.940474
+revCount: 8394
+driveDuration: 0.350166
+recoveryDuration: 0.194574
+dragFactor: 73
+power: 135
+deltaTime: 17191
+17191.00,17218.31
+distance: 84.002902
+revCount: 8400
+deltaTime: 17296
+17296.00,17312.46
+distance: 84.065330
+revCount: 8407
+deltaTime: 17477
+17477.00,17432.61
+distance: 84.127758
+revCount: 8413
+deltaTime: 17500
+17500.00,17527.80
+distance: 84.190186
+revCount: 8419
+deltaTime: 17626
+17626.00,17642.77
+distance: 84.252614
+revCount: 8425
+deltaTime: 17801
+17801.00,17755.79
+distance: 84.315042
+revCount: 8432
+deltaTime: 17797
+17797.00,17825.27
+distance: 84.377470
+revCount: 8438
+deltaTime: 17766
+17766.00,17782.90
+distance: 84.439898
+revCount: 8444
+deltaTime: 17677
+17677.00,17632.10
+distance: 84.502326
+revCount: 8450
+deltaTime: 17445
+17445.00,17472.71
+distance: 84.565601
+revCount: 8457
+deltaTime: 17282
+17282.00,17299.06
+distance: 84.628113
+revCount: 8463
+deltaTime: 17195
+17195.00,17151.01
+distance: 84.690626
+revCount: 8469
+deltaTime: 16963
+16963.00,16989.65
+distance: 84.753139
+revCount: 8475
+deltaTime: 16830
+16830.00,16846.62
+distance: 84.815652
+revCount: 8482
+deltaTime: 16734
+16734.00,16691.18
+distance: 84.878164
+revCount: 8488
+deltaTime: 16539
+16539.00,16564.99
+distance: 84.940677
+revCount: 8494
+deltaTime: 16413
+16413.00,16429.20
+distance: 85.003190
+revCount: 8500
+deltaTime: 16410
+16410.00,16368.01
+distance: 85.065702
+revCount: 8507
+deltaTime: 16286
+16286.00,16311.59
+distance: 85.128215
+revCount: 8513
+deltaTime: 16307
+16307.00,16323.10
+distance: 85.190728
+revCount: 8519
+deltaTime: 16390
+16390.00,16348.07
+distance: 85.253240
+revCount: 8525
+deltaTime: 16397
+16397.00,16422.76
+distance: 85.315753
+revCount: 8532
+deltaTime: 16483
+16483.00,16499.27
+distance: 85.378266
+revCount: 8538
+deltaTime: 16658
+16658.00,16615.38
+distance: 85.440779
+revCount: 8544
+deltaTime: 16673
+16673.00,16699.20
+distance: 85.503291
+revCount: 8550
+deltaTime: 16784
+16784.00,16800.57
+distance: 85.565804
+revCount: 8557
+deltaTime: 16948
+16948.00,16904.64
+distance: 85.628317
+revCount: 8563
+deltaTime: 16975
+16975.00,17001.67
+distance: 85.690829
+revCount: 8569
+deltaTime: 17095
+17095.00,17111.88
+deltaTime: 45
+handleForces: [6.943463,18.016819,33.328976,49.837292,66.536903,82.144493,93.507423,99.309891,100.887779,100.895721,98.652817,93.711388,85.900337,75.017441,61.909824,47.307114,33.526657,22.053936,13.073277]
+distance: 85.753342
+revCount: 8575
+driveDuration: 0.317370
+recoveryDuration: 0.175597
+dragFactor: 73
+power: 138
+deltaTime: 17240
+17240.00,17195.89
+distance: 85.815855
+revCount: 8582
+deltaTime: 17287
+17287.00,17314.16
+distance: 85.878367
+revCount: 8588
+deltaTime: 17397
+17397.00,17414.18
+distance: 85.940880
+revCount: 8594
+deltaTime: 17556
+17556.00,17511.08
+distance: 86.003393
+revCount: 8600
+deltaTime: 17585
+17585.00,17612.63
+distance: 86.065906
+revCount: 8607
+deltaTime: 17716
+17716.00,17733.49
+distance: 86.128418
+revCount: 8613
+deltaTime: 17891
+17891.00,17845.22
+distance: 86.190931
+revCount: 8619
+deltaTime: 17902
+17902.00,17930.13
+distance: 86.253444
+revCount: 8625
+deltaTime: 18004
+18004.00,18021.78
+distance: 86.315956
+revCount: 8632
+deltaTime: 18047
+18047.00,18000.83
+distance: 86.378469
+revCount: 8638
+deltaTime: 17841
+17841.00,17869.03
+distance: 86.440982
+revCount: 8644
+deltaTime: 17706
+17706.00,17723.48
+distance: 86.497137
+revCount: 8650
+deltaTime: 17631
+17631.00,17586.44
+distance: 86.559120
+revCount: 8656
+deltaTime: 17432
+17432.00,17459.79
+distance: 86.621103
+revCount: 8662
+deltaTime: 17288
+17288.00,17303.93
+distance: 86.683086
+revCount: 8668
+deltaTime: 17194
+17194.00,17150.74
+distance: 86.745069
+revCount: 8675
+deltaTime: 16976
+16976.00,17003.06
+distance: 86.807052
+revCount: 8681
+deltaTime: 16815
+16815.00,16830.49
+distance: 86.869035
+revCount: 8687
+deltaTime: 16740
+16740.00,16697.89
+distance: 86.931018
+revCount: 8693
+deltaTime: 16547
+16547.00,16573.38
+distance: 86.993001
+revCount: 8699
+deltaTime: 16493
+16493.00,16508.20
+distance: 87.054984
+revCount: 8705
+deltaTime: 16540
+16540.00,16498.39
+distance: 87.116967
+revCount: 8712
+deltaTime: 16505
+16505.00,16531.31
+distance: 87.178950
+revCount: 8718
+deltaTime: 16540
+16540.00,16555.24
+distance: 87.240933
+revCount: 8724
+deltaTime: 16645
+16645.00,16603.13
+distance: 87.302916
+revCount: 8730
+deltaTime: 16636
+16636.00,16662.52
+distance: 87.364899
+revCount: 8736
+deltaTime: 16711
+16711.00,16726.40
+distance: 87.426882
+revCount: 8743
+deltaTime: 16853
+16853.00,16810.60
+distance: 87.488865
+revCount: 8749
+deltaTime: 16885
+16885.00,16911.92
+distance: 87.550848
+revCount: 8755
+deltaTime: 17000
+17000.00,17015.66
+distance: 87.612831
+revCount: 8761
+deltaTime: 17156
+17156.00,17112.84
+distance: 87.674814
+revCount: 8767
+deltaTime: 17185
+17185.00,17212.40
+distance: 87.736796
+revCount: 8774
+deltaTime: 17298
+17298.00,17313.94
+distance: 87.798779
+revCount: 8780
+deltaTime: 17452
+17452.00,17408.10
+deltaTime: 46
+handleForces: [6.310930,15.776354,28.419340,42.884720,57.170635,71.334198,82.926155,89.659378,93.002899,95.685768,97.108276,95.586395,89.566231,79.990143,68.382973,55.817108,43.094116,32.107189,23.815020,17.701368,12.658711,8.300058]
+distance: 87.860762
+revCount: 8786
+driveDuration: 0.372465
+recoveryDuration: 0.212167
+dragFactor: 71
+power: 131
+deltaTime: 17493
+17493.00,17520.89
+distance: 87.922745
+revCount: 8792
+deltaTime: 17606
+17606.00,17622.22
+distance: 87.984728
+revCount: 8798
+deltaTime: 17770
+17770.00,17725.30
+distance: 88.046711
+revCount: 8805
+deltaTime: 17811
+17811.00,17839.40
+distance: 88.108694
+revCount: 8811
+deltaTime: 17925
+17925.00,17941.52
+distance: 88.170677
+revCount: 8817
+deltaTime: 18100
+18100.00,18054.47
+distance: 88.232660
+revCount: 8823
+deltaTime: 18074
+18074.00,18102.82
+distance: 88.294643
+revCount: 8829
+deltaTime: 17977
+17977.00,17993.56
+distance: 88.356626
+revCount: 8836
+deltaTime: 17871
+17871.00,17826.04
+distance: 88.418609
+revCount: 8842
+deltaTime: 17612
+17612.00,17640.08
+distance: 88.479500
+revCount: 8848
+deltaTime: 17456
+17456.00,17471.95
+distance: 88.541374
+revCount: 8854
+deltaTime: 17357
+17357.00,17313.97
+distance: 88.603247
+revCount: 8860
+deltaTime: 17105
+17105.00,17131.78
+distance: 88.665121
+revCount: 8867
+deltaTime: 16963
+16963.00,16978.50
+distance: 88.726995
+revCount: 8873
+deltaTime: 16881
+16881.00,16839.15
+distance: 88.788868
+revCount: 8879
+deltaTime: 16627
+16627.00,16653.04
+distance: 88.850742
+revCount: 8885
+deltaTime: 16535
+16535.00,16550.10
+distance: 88.912616
+revCount: 8891
+deltaTime: 16466
+16466.00,16425.17
+distance: 88.974490
+revCount: 8897
+deltaTime: 16346
+16346.00,16371.60
+distance: 89.036363
+revCount: 8904
+deltaTime: 16284
+16284.00,16298.88
+distance: 89.098237
+revCount: 8910
+deltaTime: 16332
+16332.00,16291.51
+distance: 89.160111
+revCount: 8916
+deltaTime: 16266
+16266.00,16291.47
+distance: 89.221985
+revCount: 8922
+deltaTime: 16339
+16339.00,16353.93
+distance: 89.283858
+revCount: 8928
+deltaTime: 16491
+16491.00,16450.11
+distance: 89.345732
+revCount: 8935
+deltaTime: 16521
+16521.00,16546.87
+distance: 89.407606
+revCount: 8941
+deltaTime: 16629
+16629.00,16644.19
+distance: 89.469480
+revCount: 8947
+deltaTime: 16801
+16801.00,16759.34
+distance: 89.531353
+revCount: 8953
+deltaTime: 16813
+16813.00,16839.33
+distance: 89.593227
+revCount: 8959
+deltaTime: 16938
+16938.00,16953.47
+distance: 89.655101
+revCount: 8966
+deltaTime: 17097
+17097.00,17054.61
+deltaTime: 47
+handleForces: [9.347273,22.407076,37.959499,54.483791,71.260185,86.205460,95.757423,99.915947,101.122307,101.237740,99.918266,96.757851,91.827072,84.668381,75.212372,63.537800,49.908680,36.514816,24.393341,14.068473]
+distance: 89.716975
+revCount: 8972
+driveDuration: 0.334209
+recoveryDuration: 0.178262
+dragFactor: 71
+power: 128
+deltaTime: 17133
+17133.00,17159.83
+distance: 89.778848
+revCount: 8978
+deltaTime: 17248
+17248.00,17263.76
+distance: 89.840722
+revCount: 8984
+deltaTime: 17413
+17413.00,17369.83
+distance: 89.902596
+revCount: 8990
+deltaTime: 17452
+17452.00,17479.33
+distance: 89.964470
+revCount: 8996
+deltaTime: 17579
+17579.00,17595.06
+distance: 90.026343
+revCount: 9003
+deltaTime: 17736
+17736.00,17692.03
+distance: 90.088217
+revCount: 9009
+deltaTime: 17762
+17762.00,17789.81
+distance: 90.150091
+revCount: 9015
+deltaTime: 17899
+17899.00,17915.35
+distance: 90.211965
+revCount: 9021
+deltaTime: 18050
+18050.00,18005.25
+distance: 90.273838
+revCount: 9027
+deltaTime: 17899
+17899.00,17927.03
+distance: 90.335712
+revCount: 9034
+deltaTime: 17757
+17757.00,17773.22
+distance: 90.397586
+revCount: 9040
+deltaTime: 17620
+17620.00,17576.31
+distance: 90.468357
+revCount: 9047
+deltaTime: 17333
+17333.00,17360.87
+distance: 90.530973
+revCount: 9053
+deltaTime: 17173
+17173.00,17188.29
+distance: 90.593588
+revCount: 9059
+deltaTime: 17081
+17081.00,17038.36
+distance: 90.656203
+revCount: 9066
+deltaTime: 16808
+16808.00,16834.99
+distance: 90.718818
+revCount: 9072
+deltaTime: 16652
+16652.00,16666.83
+distance: 90.781434
+revCount: 9078
+deltaTime: 16525
+16525.00,16483.75
+distance: 90.844049
+revCount: 9084
+deltaTime: 16343
+16343.00,16369.24
+distance: 90.906664
+revCount: 9091
+deltaTime: 16238
+16238.00,16252.46
+distance: 90.969279
+revCount: 9097
+deltaTime: 16251
+16251.00,16210.44
+distance: 91.031894
+revCount: 9103
+deltaTime: 16178
+16178.00,16203.98
+distance: 91.094510
+revCount: 9109
+deltaTime: 16214
+16214.00,16228.44
+distance: 91.157125
+revCount: 9116
+deltaTime: 16313
+16313.00,16272.28
+distance: 91.219740
+revCount: 9122
+deltaTime: 16303
+16303.00,16329.18
+distance: 91.282355
+revCount: 9128
+deltaTime: 16357
+16357.00,16371.57
+distance: 91.344971
+revCount: 9134
+deltaTime: 16509
+16509.00,16467.79
+distance: 91.407586
+revCount: 9141
+deltaTime: 16527
+16527.00,16553.54
+distance: 91.470201
+revCount: 9147
+deltaTime: 16638
+16638.00,16652.82
+distance: 91.532816
+revCount: 9153
+deltaTime: 16797
+16797.00,16755.07
+distance: 91.595432
+revCount: 9160
+deltaTime: 16817
+16817.00,16844.00
+distance: 91.658047
+revCount: 9166
+deltaTime: 16926
+16926.00,16941.07
+distance: 91.720662
+revCount: 9172
+deltaTime: 17101
+17101.00,17058.31
+distance: 91.783277
+revCount: 9178
+deltaTime: 17119
+17119.00,17146.49
+deltaTime: 48
+handleForces: [6.013340,18.268402,35.573174,53.443390,71.623077,88.849213,101.471596,108.599236,111.597794,111.519554,109.296143,104.585060,95.989861,83.745789,69.546196,55.528976,42.759071,31.618227,22.923332,16.336817,11.624604,7.936581]
+distance: 91.845893
+revCount: 9185
+driveDuration: 0.366219
+recoveryDuration: 0.211542
+dragFactor: 73
+power: 136
+deltaTime: 17247
+17247.00,17262.36
+distance: 91.908508
+revCount: 9191
+deltaTime: 17408
+17408.00,17364.55
+distance: 91.971123
+revCount: 9197
+deltaTime: 17441
+17441.00,17469.00
+distance: 92.033738
+revCount: 9203
+deltaTime: 17557
+17557.00,17572.63
+distance: 92.096353
+revCount: 9210
+deltaTime: 17733
+17733.00,17688.74
+distance: 92.158969
+revCount: 9216
+deltaTime: 17759
+17759.00,17787.51
+distance: 92.221584
+revCount: 9222
+deltaTime: 17795
+17795.00,17810.85
+distance: 92.284199
+revCount: 9228
+deltaTime: 17763
+17763.00,17718.66
+distance: 92.346814
+revCount: 9235
+deltaTime: 17514
+17514.00,17542.12
+distance: 92.409430
+revCount: 9241
+deltaTime: 17355
+17355.00,17370.45
+distance: 92.468362
+revCount: 9247
+deltaTime: 17239
+17239.00,17195.04
+distance: 92.530609
+revCount: 9253
+deltaTime: 17013
+17013.00,17040.99
+distance: 92.592856
+revCount: 9259
+deltaTime: 16846
+16846.00,16861.24
+distance: 92.655103
+revCount: 9266
+deltaTime: 16779
+16779.00,16736.22
+distance: 92.717350
+revCount: 9272
+deltaTime: 16528
+16528.00,16555.19
+distance: 92.779597
+revCount: 9278
+deltaTime: 16394
+16394.00,16408.83
+distance: 92.841844
+revCount: 9284
+deltaTime: 16366
+16366.00,16324.27
+distance: 92.904091
+revCount: 9290
+deltaTime: 16200
+16200.00,16226.65
+distance: 92.966338
+revCount: 9297
+deltaTime: 16178
+16178.00,16192.63
+distance: 93.028585
+revCount: 9303
+deltaTime: 16224
+16224.00,16182.63
+distance: 93.090832
+revCount: 9309
+deltaTime: 16190
+16190.00,16216.64
+distance: 93.153079
+revCount: 9315
+deltaTime: 16272
+16272.00,16286.72
+distance: 93.215326
+revCount: 9322
+deltaTime: 16434
+16434.00,16392.10
+distance: 93.277573
+revCount: 9328
+deltaTime: 16450
+16450.00,16477.06
+distance: 93.339820
+revCount: 9334
+deltaTime: 16563
+16563.00,16577.98
+distance: 93.402067
+revCount: 9340
+deltaTime: 16723
+16723.00,16680.36
+distance: 93.464314
+revCount: 9346
+deltaTime: 16747
+16747.00,16774.55
+distance: 93.526561
+revCount: 9353
+deltaTime: 16863
+16863.00,16878.25
+distance: 93.588808
+revCount: 9359
+deltaTime: 17013
+17013.00,16969.62
+deltaTime: 49
+handleForces: [12.024508,25.321461,41.265923,58.498440,75.635773,90.208466,99.713509,104.267441,104.924156,103.888657,100.751541,95.576492,87.301552,75.783180,61.965054,47.133369,33.340031,21.142258,11.944937]
+distance: 93.651055
+revCount: 9365
+driveDuration: 0.314968
+recoveryDuration: 0.175582
+dragFactor: 72
+power: 137
+deltaTime: 17055
+17055.00,17083.06
+distance: 93.713302
+revCount: 9371
+deltaTime: 17166
+17166.00,17181.53
+distance: 93.775549
+revCount: 9378
+deltaTime: 17324
+17324.00,17279.83
+distance: 93.837796
+revCount: 9384
+deltaTime: 17360
+17360.00,17388.56
+distance: 93.900043
+revCount: 9390
+deltaTime: 17468
+17468.00,17483.80
+distance: 93.962290
+revCount: 9396
+deltaTime: 17640
+17640.00,17595.02
+distance: 94.024537
+revCount: 9402
+deltaTime: 17671
+17671.00,17700.07
+distance: 94.086784
+revCount: 9409
+deltaTime: 17794
+17794.00,17810.09
+distance: 94.149031
+revCount: 9415
+deltaTime: 17972
+17972.00,17926.18
+distance: 94.211278
+revCount: 9421
+deltaTime: 17982
+17982.00,18011.59
+distance: 94.273525
+revCount: 9427
+deltaTime: 17978
+17978.00,17994.26
+distance: 94.335772
+revCount: 9434
+deltaTime: 17841
+17841.00,17795.51
+distance: 94.398019
+revCount: 9440
+deltaTime: 17507
+17507.00,17535.80
+distance: 94.458013
+revCount: 9446
+deltaTime: 17300
+17300.00,17315.72
+distance: 94.520087
+revCount: 9452
+deltaTime: 17176
+17176.00,17132.51
+distance: 94.582161
+revCount: 9458
+deltaTime: 16905
+16905.00,16932.37
+distance: 94.644234
+revCount: 9464
+deltaTime: 16725
+16725.00,16740.27
+distance: 94.706308
+revCount: 9471
+deltaTime: 16635
+16635.00,16592.88
+distance: 94.768382
+revCount: 9477
+deltaTime: 16401
+16401.00,16427.55
+distance: 94.830456
+revCount: 9483
+deltaTime: 16315
+16315.00,16329.89
+distance: 94.892529
+revCount: 9489
+deltaTime: 16248
+16248.00,16206.86
+distance: 94.954603
+revCount: 9495
+deltaTime: 16148
+16148.00,16174.14
+distance: 95.016677
+revCount: 9502
+deltaTime: 16146
+16146.00,16160.74
+distance: 95.078750
+revCount: 9508
+deltaTime: 16277
+16277.00,16235.79
+distance: 95.140824
+revCount: 9514
+deltaTime: 16290
+16290.00,16316.37
+distance: 95.202898
+revCount: 9520
+deltaTime: 16408
+16408.00,16422.98
+distance: 95.264972
+revCount: 9526
+deltaTime: 16558
+16558.00,16516.08
+distance: 95.327045
+revCount: 9533
+deltaTime: 16589
+16589.00,16615.86
+distance: 95.389119
+revCount: 9539
+deltaTime: 16680
+16680.00,16695.23
+distance: 95.451193
+revCount: 9545
+deltaTime: 16851
+16851.00,16808.34
+distance: 95.513266
+revCount: 9551
+deltaTime: 16877
+16877.00,16904.32
+deltaTime: 50
+handleForces: [5.146978,16.953642,34.785973,54.705051,74.435097,93.428886,108.213799,115.338242,115.062302,112.156868,108.028450,101.595856,91.645943,77.952065,61.592590,45.192089,29.809772,16.781305]
+distance: 95.575340
+revCount: 9558
+driveDuration: 0.298518
+recoveryDuration: 0.228780
+dragFactor: 72
+power: 134
+deltaTime: 16986
+16986.00,17001.51
+distance: 95.637414
+revCount: 9564
+deltaTime: 17147
+17147.00,17103.59
+distance: 95.699488
+revCount: 9570
+deltaTime: 17181
+17181.00,17208.81
+distance: 95.761561
+revCount: 9576
+deltaTime: 17291
+17291.00,17306.78
+distance: 95.823635
+revCount: 9582
+deltaTime: 17455
+17455.00,17410.81
+distance: 95.885709
+revCount: 9589
+deltaTime: 17494
+17494.00,17522.32
+distance: 95.947782
+revCount: 9595
+deltaTime: 17603
+17603.00,17619.07
+distance: 96.009856
+revCount: 9601
+deltaTime: 17771
+17771.00,17726.01
+distance: 96.071930
+revCount: 9607
+deltaTime: 17807
+17807.00,17835.83
+distance: 96.134004
+revCount: 9613
+deltaTime: 17920
+17920.00,17936.36
+distance: 96.196077
+revCount: 9620
+deltaTime: 18084
+18084.00,18038.22
+distance: 96.258151
+revCount: 9626
+deltaTime: 18124
+18124.00,18153.34
+distance: 96.320225
+revCount: 9632
+deltaTime: 18240
+18240.00,18256.65
+distance: 96.382298
+revCount: 9638
+deltaTime: 18412
+18412.00,18365.38
+distance: 96.444372
+revCount: 9644
+deltaTime: 18444
+18444.00,18473.86
+distance: 96.506446
+revCount: 9651
+deltaTime: 18569
+18569.00,18585.95
+distance: 96.568520
+revCount: 9657
+deltaTime: 18744
+18744.00,18696.54
+distance: 96.630593
+revCount: 9663
+deltaTime: 18783
+18783.00,18813.41
+distance: 96.692667
+revCount: 9669
+deltaTime: 18900
+18900.00,18917.25
+distance: 96.754741
+revCount: 9675
+deltaTime: 19080
+19080.00,19031.69
+distance: 96.816815
+revCount: 9682
+deltaTime: 19123
+19123.00,19153.96
+distance: 96.878888
+revCount: 9688
+deltaTime: 19242
+19242.00,19259.57
+distance: 96.940962
+revCount: 9694
+deltaTime: 19435
+19435.00,19385.79
+distance: 97.003036
+revCount: 9700
+deltaTime: 19466
+19466.00,19497.51
+distance: 97.065109
+revCount: 9707
+deltaTime: 19592
+19592.00,19609.89
+distance: 97.127183
+revCount: 9713
+deltaTime: 19786
+19786.00,19735.91
+distance: 97.189257
+revCount: 9719
+deltaTime: 19836
+19836.00,19868.11
+distance: 97.251331
+revCount: 9725
+deltaTime: 19970
+19970.00,19988.23
+distance: 97.313404
+revCount: 9731
+deltaTime: 20168
+20168.00,20116.94
+distance: 97.375478
+revCount: 9738
+deltaTime: 20206
+20206.00,20238.71
+distance: 97.437552
+revCount: 9744
+deltaTime: 20344
+20344.00,20362.57
+distance: 97.499625
+revCount: 9750
+deltaTime: 20537
+20537.00,20485.00
+distance: 97.561699
+revCount: 9756
+deltaTime: 20590
+20590.00,20623.33
+distance: 97.623773
+revCount: 9762
+deltaTime: 20724
+20724.00,20742.92
+distance: 97.685847
+revCount: 9769
+deltaTime: 20928
+20928.00,20875.02
+distance: 97.747920
+revCount: 9775
+deltaTime: 20986
+20986.00,21019.97
+distance: 97.809994
+revCount: 9781
+deltaTime: 21125
+21125.00,21144.28
+distance: 97.872068
+revCount: 9787
+deltaTime: 21329
+21329.00,21275.00
+distance: 97.934141
+revCount: 9793
+deltaTime: 21388
+21388.00,21422.62
+distance: 97.996215
+revCount: 9800
+deltaTime: 21527
+21527.00,21546.65
+distance: 98.058289
+revCount: 9806
+deltaTime: 21735
+21735.00,21679.97
+distance: 98.120363
+revCount: 9812
+deltaTime: 21788
+21788.00,21823.27
+distance: 98.182436
+revCount: 9818
+deltaTime: 21931
+21931.00,21951.02
+distance: 98.244510
+revCount: 9824
+deltaTime: 22148
+22148.00,22091.93
+distance: 98.306584
+revCount: 9831
+deltaTime: 22204
+22204.00,22239.95
+distance: 98.368657
+revCount: 9837
+deltaTime: 22363
+22363.00,22383.41
+distance: 98.430731
+revCount: 9843
+deltaTime: 22571
+22571.00,22513.86
+distance: 98.492805
+revCount: 9849
+deltaTime: 22631
+22631.00,22667.64
+distance: 98.554879
+revCount: 9855
+deltaTime: 22776
+22776.00,22796.79
+distance: 98.616952
+revCount: 9862
+deltaTime: 23009
+23009.00,22950.75
+distance: 98.679026
+revCount: 9868
+deltaTime: 23063
+23063.00,23100.34
+distance: 98.741100
+revCount: 9874
+deltaTime: 23229
+23229.00,23250.21
+distance: 98.803174
+revCount: 9880
+deltaTime: 23452
+23452.00,23392.62
+distance: 98.865247
+revCount: 9887
+deltaTime: 23525
+23525.00,23563.08
+distance: 98.927321
+revCount: 9893
+deltaTime: 23676
+23676.00,23697.61
+distance: 98.989395
+revCount: 9899
+deltaTime: 23912
+23912.00,23851.46
+distance: 99.051468
+revCount: 9905
+deltaTime: 23983
+23983.00,24021.83
+distance: 99.113542
+revCount: 9911
+deltaTime: 24138
+24138.00,24160.04
+distance: 99.175616
+revCount: 9918
+deltaTime: 24382
+24382.00,24320.27
+distance: 99.237690
+revCount: 9924
+deltaTime: 24459
+24459.00,24498.60
+distance: 99.299763
+revCount: 9930
+deltaTime: 24626
+24626.00,24648.48
+distance: 99.361837
+revCount: 9936
+deltaTime: 24872
+24872.00,24809.03
+distance: 99.423911
+revCount: 9942
+deltaTime: 24940
+24940.00,24980.38
+distance: 99.485984
+revCount: 9949
+deltaTime: 25120
+25120.00,25142.93
+distance: 99.548058
+revCount: 9955
+deltaTime: 25376
+25376.00,25311.75
+distance: 99.610132
+revCount: 9961
+deltaTime: 25436
+25436.00,25477.18
+distance: 99.672206
+revCount: 9967
+deltaTime: 25619
+25619.00,25642.39
+distance: 99.734279
+revCount: 9973
+deltaTime: 25879
+25879.00,25813.48
+distance: 99.796353
+revCount: 9980
+deltaTime: 25938
+25938.00,25979.99
+distance: 99.858427
+revCount: 9986
+deltaTime: 26112
+26112.00,26135.84
+distance: 99.920500
+revCount: 9992
+deltaTime: 26389
+26389.00,26322.19
+distance: 99.982574
+revCount: 9998
+deltaTime: 26454
+26454.00,26496.83
+distance: 100.044648
+revCount: 10004
+deltaTime: 26642
+26642.00,26666.32
+distance: 100.106722
+revCount: 10011
+deltaTime: 26915
+26915.00,26846.86
+distance: 100.168795
+revCount: 10017
+deltaTime: 26993
+26993.00,27036.70
+distance: 100.230869
+revCount: 10023
+deltaTime: 27198
+27198.00,27222.83
+distance: 100.292943
+revCount: 10029
+deltaTime: 27472
+27472.00,27402.45
+distance: 100.355016
+revCount: 10036
+deltaTime: 27553
+27553.00,27597.61
+distance: 100.417090
+revCount: 10042
+deltaTime: 27757
+27757.00,27782.34
+distance: 100.479164
+revCount: 10048
+deltaTime: 28038
+28038.00,27967.01
+distance: 100.541238
+revCount: 10054
+deltaTime: 28132
+28132.00,28177.54
+distance: 100.603311
+revCount: 10060
+deltaTime: 28348
+28348.00,28373.88
+distance: 100.665385
+revCount: 10067
+deltaTime: 28618
+28618.00,28545.55
+distance: 100.727459
+revCount: 10073
+deltaTime: 28722
+28722.00,28768.50
+distance: 100.789532
+revCount: 10079
+deltaTime: 28910
+28910.00,28936.39
+distance: 100.851606
+revCount: 10085
+deltaTime: 29229
+29229.00,29155.00
+distance: 100.913680
+revCount: 10091
+deltaTime: 29312
+29312.00,29359.45
+distance: 100.975754
+revCount: 10098
+deltaTime: 29539
+29539.00,29565.97
+distance: 101.037827
+revCount: 10104
+deltaTime: 29833
+29833.00,29757.47
+distance: 101.099901
+revCount: 10110
+deltaTime: 29937
+29937.00,29985.46
+distance: 101.161975
+revCount: 10116
+deltaTime: 30156
+30156.00,30183.53
+distance: 101.224049
+revCount: 10122
+deltaTime: 30479
+30479.00,30401.83
+distance: 101.286122
+revCount: 10129
+deltaTime: 30579
+30579.00,30628.50
+distance: 101.348196
+revCount: 10135
+deltaTime: 30807
+30807.00,30835.12
+distance: 101.410270
+revCount: 10141
+deltaTime: 31134
+31134.00,31055.18
+distance: 101.472343
+revCount: 10147
+deltaTime: 31221
+31221.00,31271.54
+distance: 101.534417
+revCount: 10153
+deltaTime: 31468
+31468.00,31496.73
+distance: 101.596491
+revCount: 10160
+deltaTime: 31808
+31808.00,31727.47
+distance: 101.658565
+revCount: 10166
+deltaTime: 31901
+31901.00,31952.64
+distance: 101.720638
+revCount: 10172
+deltaTime: 32153
+32153.00,32182.35
+distance: 101.782712
+revCount: 10178
+deltaTime: 32489
+32489.00,32406.75
+distance: 101.844786
+revCount: 10184
+deltaTime: 32597
+32597.00,32649.77
+distance: 101.906859
+revCount: 10191
+deltaTime: 32846
+32846.00,32875.98
+distance: 101.968933
+revCount: 10197
+deltaTime: 33191
+33191.00,33106.97
+distance: 102.031007
+revCount: 10203
+deltaTime: 33308
+33308.00,33361.92
+distance: 102.093081
+revCount: 10209
+deltaTime: 33577
+33577.00,33607.65
+distance: 102.155154
+revCount: 10216
+deltaTime: 33932
+33932.00,33846.09
+distance: 102.217228
+revCount: 10222
+deltaTime: 34045
+34045.00,34100.12
+distance: 102.279302
+revCount: 10228
+deltaTime: 34308
+34308.00,34339.32
+distance: 102.341375
+revCount: 10234
+deltaTime: 34684
+34684.00,34596.19
+distance: 102.403449
+revCount: 10240
+deltaTime: 34810
+34810.00,34866.35
+distance: 102.465523
+revCount: 10247
+deltaTime: 35090
+35090.00,35122.03
+distance: 102.527597
+revCount: 10253
+deltaTime: 35484
+35484.00,35394.16
+distance: 102.589670
+revCount: 10259
+deltaTime: 35621
+35621.00,35678.67
+distance: 102.651744
+revCount: 10265
+deltaTime: 35911
+35911.00,35943.78
+distance: 102.713818
+revCount: 10271
+deltaTime: 36316
+36316.00,36224.06
+distance: 102.775891
+revCount: 10278
+deltaTime: 36465
+36465.00,36524.03
+distance: 102.837965
+revCount: 10284
+deltaTime: 36762
+36762.00,36795.56
+distance: 102.900039
+revCount: 10290
+deltaTime: 37166
+37166.00,37071.90
+distance: 102.962113
+revCount: 10296
+deltaTime: 37314
+37314.00,37374.41
+distance: 103.024186
+revCount: 10302
+deltaTime: 37628
+37628.00,37662.35
+distance: 103.086260
+revCount: 10309
+deltaTime: 38060
+38060.00,37963.64
+distance: 103.148334
+revCount: 10315
+deltaTime: 38201
+38201.00,38262.84
+distance: 103.210407
+revCount: 10321
+deltaTime: 38539
+38539.00,38574.18
+distance: 103.272481
+revCount: 10327
+deltaTime: 38985
+38985.00,38886.30
+distance: 103.334555
+revCount: 10333
+deltaTime: 39151
+39151.00,39214.38
+distance: 103.396629
+revCount: 10340
+deltaTime: 39489
+39489.00,39525.05
+distance: 103.458702
+revCount: 10346
+deltaTime: 39925
+39925.00,39823.92
+distance: 103.520776
+revCount: 10352
+deltaTime: 40104
+40104.00,40168.92
+distance: 103.582850
+revCount: 10358
+deltaTime: 40439
+40439.00,40475.92
+distance: 103.644924
+revCount: 10364
+deltaTime: 40906
+40906.00,40802.44
+distance: 103.706997
+revCount: 10371
+deltaTime: 41084
+41084.00,41150.51
+distance: 103.769071
+revCount: 10377
+deltaTime: 41453
+41453.00,41490.84
+distance: 103.831145
+revCount: 10383
+deltaTime: 41944
+41944.00,41837.81
+distance: 103.893218
+revCount: 10389
+deltaTime: 42119
+42119.00,42187.19
+distance: 103.955292
+revCount: 10396
+deltaTime: 42510
+42510.00,42548.81
+distance: 104.017366
+revCount: 10402
+deltaTime: 43014
+43014.00,42905.10
+distance: 104.079440
+revCount: 10408
+deltaTime: 43203
+43203.00,43272.94
+distance: 104.141513
+revCount: 10414
+deltaTime: 43589
+43589.00,43628.79
+distance: 104.203587
+revCount: 10420
+deltaTime: 44107
+44107.00,43995.33
+distance: 104.265661
+revCount: 10427
+deltaTime: 44309
+44309.00,44380.73
+distance: 104.327734
+revCount: 10433
+deltaTime: 44722
+44722.00,44762.83
+distance: 104.389808
+revCount: 10439
+deltaTime: 45257
+45257.00,45142.42
+distance: 104.451882
+revCount: 10445
+deltaTime: 45491
+45491.00,45564.64
+distance: 104.513956
+revCount: 10451
+deltaTime: 45918
+45918.00,45959.92
+distance: 104.576029
+revCount: 10458
+deltaTime: 46473
+46473.00,46355.34
+distance: 104.638103
+revCount: 10464
+deltaTime: 46717
+46717.00,46792.63
+distance: 104.700177
+revCount: 10470
+deltaTime: 47148
+47148.00,47191.04
+distance: 104.762250
+revCount: 10476
+deltaTime: 47718
+47718.00,47597.19
+distance: 104.824324
+revCount: 10482
+deltaTime: 47970
+47970.00,48047.66
+distance: 104.886398
+revCount: 10489
+deltaTime: 48423
+48423.00,48467.20
+distance: 104.948472
+revCount: 10495
+deltaTime: 49023
+49023.00,48898.88
+distance: 105.010545
+revCount: 10501
+deltaTime: 49290
+49290.00,49369.80
+distance: 105.072619
+revCount: 10507
+deltaTime: 49766
+49766.00,49811.43
+distance: 105.134693
+revCount: 10513
+deltaTime: 50374
+50374.00,50246.46
+distance: 105.196766
+revCount: 10520
+deltaTime: 50669
+50669.00,50751.03
+distance: 105.258840
+revCount: 10526
+deltaTime: 51176
+51176.00,51222.72
+distance: 105.320914
+revCount: 10532
+deltaTime: 51841
+51841.00,51709.75
+distance: 105.382988
+revCount: 10538
+deltaTime: 52121
+52121.00,52205.38
+distance: 105.445061
+revCount: 10545
+deltaTime: 52649
+52649.00,52697.06
+distance: 105.507135
+revCount: 10551
+deltaTime: 53354
+53354.00,53218.92
+distance: 105.569209
+revCount: 10557
+deltaTime: 53668
+53668.00,53754.88
+distance: 105.631283
+revCount: 10563
+deltaTime: 54209
+54209.00,54258.49
+distance: 105.693356
+revCount: 10569
+deltaTime: 54937
+54937.00,54797.91
+distance: 105.755430
+revCount: 10576
+deltaTime: 55282
+55282.00,55371.50
+distance: 105.817504
+revCount: 10582
+deltaTime: 55863
+55863.00,55914.00
+distance: 105.879577
+revCount: 10588
+deltaTime: 56628
+56628.00,56484.63
+distance: 105.941651
+revCount: 10594
+deltaTime: 57020
+57020.00,57112.31
+distance: 106.003725
+revCount: 10600
+deltaTime: 57647
+57647.00,57699.63
+distance: 106.065799
+revCount: 10607
+deltaTime: 58453
+58453.00,58305.01
+distance: 106.127872
+revCount: 10613
+deltaTime: 58858
+58858.00,58953.28
+distance: 106.189946
+revCount: 10619
+deltaTime: 59514
+59514.00,59568.33
+distance: 106.252020
+revCount: 10625
+deltaTime: 60359
+60359.00,60206.18
+distance: 106.314093
+revCount: 10631
+deltaTime: 60781
+60781.00,60879.40
+distance: 106.376167
+revCount: 10638
+deltaTime: 61502
+61502.00,61558.14
+distance: 106.438241
+revCount: 10644
+deltaTime: 62403
+62403.00,62245.01
+distance: 106.500315
+revCount: 10650
+deltaTime: 62866
+62866.00,62967.77
+distance: 106.562388
+revCount: 10656
+deltaTime: 63597
+63597.00,63655.06
+distance: 106.624462
+revCount: 10662
+deltaTime: 64559
+64559.00,64395.55
+distance: 106.686536
+revCount: 10669
+deltaTime: 65100
+65100.00,65205.39
+distance: 106.748609
+revCount: 10675
+deltaTime: 65892
+65892.00,65952.15
+distance: 106.810683
+revCount: 10681
+deltaTime: 66916
+66916.00,66746.58
+distance: 106.872757
+revCount: 10687
+deltaTime: 67465
+67465.00,67574.22
+distance: 106.934831
+revCount: 10693
+deltaTime: 68322
+68322.00,68384.37
+distance: 106.996904
+revCount: 10700
+deltaTime: 69446
+69446.00,69270.18
+distance: 107.058978
+revCount: 10706
+deltaTime: 70064
+70064.00,70177.43
+distance: 107.121052
+revCount: 10712
+deltaTime: 71020
+71020.00,71084.83
+distance: 107.183125
+revCount: 10718
+deltaTime: 72192
+72192.00,72009.23
+distance: 107.245199
+revCount: 10725
+deltaTime: 72864
+72864.00,72981.96
+distance: 107.307273
+revCount: 10731
+deltaTime: 73854
+73854.00,73921.42
+distance: 107.369347
+revCount: 10737
+deltaTime: 75070
+75070.00,74879.94
+distance: 107.431420
+revCount: 10743
+deltaTime: 75827
+75827.00,75949.76
+distance: 107.493494
+revCount: 10749
+deltaTime: 76890
+76890.00,76960.19
+distance: 107.555568
+revCount: 10756
+deltaTime: 78187
+78187.00,77989.05
+distance: 107.617641
+revCount: 10762
+deltaTime: 79016
+79016.00,79143.92
+deltaTime: 80176
+80176.00,80249.19
+deltaTime: 81597
+81597.00,81390.41
+deltaTime: 82540
+82540.00,82673.62
+deltaTime: 83834
+83834.00,83910.53
+deltaTime: 85387
+85387.00,85170.82
+deltaTime: 86432
+86432.00,86571.92
+deltaTime: 87833
+87833.00,87913.18
+deltaTime: 89547
+89547.00,89320.29
+deltaTime: 90748
+90748.00,90894.91
+deltaTime: 92277
+92277.00,92361.24
+deltaTime: 94194
+94194.00,93955.52
+deltaTime: 95499
+95499.00,95653.60
+deltaTime: 97241
+97241.00,97329.77
+deltaTime: 99317
+99317.00,99065.55
+deltaTime: 100822
+100822.00,100985.22
+deltaTime: 102832
+102832.00,102925.87
+deltaTime: 105118
+105118.00,104851.87
+deltaTime: 106890
+106890.00,107063.04
+deltaTime: 109150
+109150.00,109249.64
+deltaTime: 111774
+111774.00,111491.01
+deltaTime: 113891
+113891.00,114075.38
+deltaTime: 116473
+116473.00,116579.33
+deltaTime: 119486
+119486.00,119183.49
+deltaTime: 122042
+122042.00,122239.57
+deltaTime: 125076
+125076.00,125190.18
+deltaTime: 128702
+128702.00,128376.16
+deltaTime: 131928
+131928.00,132141.58
+deltaTime: 135652
+135652.00,135775.83
+deltaTime: 140025
+140025.00,139670.49
+deltaTime: 143987
+143987.00,144220.10
+deltaTime: 148505
+148505.00,148640.57
+deltaTime: 153839
+153839.00,153449.51
+deltaTime: 158867
+158867.00,159124.19
+deltaTime: 164755
+164755.00,164905.40
+deltaTime: 171903
+171903.00,171467.78
+deltaTime: 179247
+179247.00,179537.18
+deltaTime: 187738
+187738.00,187909.38
+deltaTime: 197964
+197964.00,197462.80
+deltaTime: 209944
+209944.00,210283.88
+deltaTime: 223648
+223648.00,223852.16
+deltaTime: 240575
+240575.00,239965.92
+deltaTime: 262123
+262123.00,262547.35
+deltaTime: 289685
+289685.00,289949.45
+deltaTime: 328124
+328124.00,327293.26
+deltaTime: 392803
+392803.00,393438.90
+deltaTime: 507123
+507123.00,507585.94

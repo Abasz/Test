@@ -1,0 +1,86 @@
+import { MediaMatcher } from "@angular/cdk/layout";
+import { provideHttpClient, withInterceptors } from "@angular/common/http";
+import { inject, isDevMode, provideAppInitializer, provideBrowserGlobalErrorListeners } from "@angular/core";
+import { MAT_SNACK_BAR_DEFAULT_OPTIONS } from "@angular/material/snack-bar";
+import { MAT_TOOLTIP_DEFAULT_OPTIONS, MatTooltipDefaultOptions } from "@angular/material/tooltip";
+import { bootstrapApplication } from "@angular/platform-browser";
+import { provideRouter, withComponentInputBinding } from "@angular/router";
+import { provideServiceWorker } from "@angular/service-worker";
+
+import { AppComponent } from "./app/app.component";
+import { routes } from "./app/app.routes";
+import { SpinnerOverlay } from "./common/overlay/spinner-overlay.service";
+import { DatabaseMigrationService } from "./common/services/database-migration.service";
+import { errorInterceptor } from "./common/services/error.interceptor";
+import { AntHeartRateService } from "./common/services/heart-rate/ant-heart-rate.service";
+import { CustomMediaMatcher } from "./common/utils/media-matcher-override";
+
+bootstrapApplication(AppComponent, {
+    providers: [
+        provideBrowserGlobalErrorListeners(),
+        provideRouter(routes, withComponentInputBinding()),
+        SpinnerOverlay,
+        provideAppInitializer((): Promise<void> => inject(DatabaseMigrationService).initialize()),
+        // workaround to override Angular Material's no animation in case of reduced motion preference
+        { provide: MediaMatcher, useClass: CustomMediaMatcher },
+        provideServiceWorker("ngsw-worker.js", {
+            enabled: !isDevMode(),
+            registrationStrategy: "registerWhenStable:10000",
+        }),
+        provideHttpClient(withInterceptors([errorInterceptor])),
+        {
+            provide: AntHeartRateService,
+            useFactory: (): AntHeartRateService => {
+                if (isSecureContext === true && "usb" in navigator) {
+                    return new AntHeartRateService();
+                }
+
+                return {
+                    discover: (): Promise<void> => {
+                        throw Error("WebUSB API is not available");
+                    },
+                    disconnectDevice: (): Promise<void> => Promise.resolve(),
+                } as unknown as AntHeartRateService;
+            },
+        },
+        {
+            provide: MAT_SNACK_BAR_DEFAULT_OPTIONS,
+            useValue: {
+                duration: 5000,
+                verticalPosition: "top",
+                horizontalPosition: "end",
+            },
+        },
+        {
+            provide: MAT_TOOLTIP_DEFAULT_OPTIONS,
+            useValue: {
+                showDelay: 1000,
+                hideDelay: 0,
+                touchendHideDelay: 1500,
+            } satisfies MatTooltipDefaultOptions,
+        },
+    ],
+}).catch((err: unknown): void => {
+    const ua = navigator.userAgent;
+    const isIOS = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && /Mobile/.test(ua));
+    const browser = (ua.match(/CriOS|Chrome|Safari|Firefox|Edg/) || [])[0];
+
+    const overlay = document.getElementById("global-error-overlay");
+    const msg = document.getElementById("global-error-message");
+    const advice = document.getElementById("global-error-advice");
+    if (overlay && msg && advice) {
+        overlay.classList.add("active");
+        msg.textContent = err instanceof Error ? err.message : String(err);
+        if (isIOS) {
+            advice.innerHTML = `<p><strong>Browser compatibility:</strong></p>
+                <p>You are using iOS (${browser ?? "Unknown"}). Web Bluetooth is <b>not supported</b> in any browser on iOS due to Apple platform restrictions. Please use a supported browser on Android, Windows, Linux, or macOS.</p>`;
+        } else {
+            advice.innerHTML = "";
+        }
+    }
+
+    console.error(
+        "Angular bootstrap failed:",
+        err instanceof Error ? `${err.message}\n${err.stack}` : String(err),
+    );
+});
